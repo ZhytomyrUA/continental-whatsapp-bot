@@ -64,7 +64,6 @@
     "published_at": "2026-11-23T07:33:15+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Pkw Reifen"
@@ -124,37 +123,13 @@
     ]
   },
   {
-    "title": "Continental rechnet mit starkem Reifengeschäft - trend.at",
-    "summary": "Continental rechnet mit starkem Reifengeschäft &nbsp;&nbsp; trend.at",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yY1dscEVXb0hlRVZPUGZJMnFoRGNDNmpuQ29sdXNIT2xjRVRBUXRjRzR0dGp4V0xQd0k0WlRVMTdUcmMtSk5kMW80bGdWUjdiTVo3LUJTeDBrV1k0OEJ6Y1JqUjM1UEtqZVg5MWt1NkpHbFVudXowcVBIZi15VVE?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-01T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|rechnet|reifengeschaft|starkem|trend",
-    "event_id": "400084d669c0e0400bb3112c1245e8805700400c",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental erfindet sich als Reifenhersteller neu - NTG24",
     "summary": "Continental erfindet sich als Reifenhersteller neu &nbsp;&nbsp; NTG24",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdllwMGxoVnIzelhZUEVqSGFWaXktVDVLdFhnYkVZb3JwNlJaaHdQUTF4eWNFQ2RGR1BGSDlseHJQMjAwTzFSLUk1NmdKRzRzUldfeHJOOVN3SDMwbzdhcnY3Z2xqaTFaZlRUdGxhTlNoMlBXWFpJLVhjSEE2U0djOV91UVI3c1VwUXZXUFBHR0U5bTBxQnJWUW1mTQ?oc=5",
     "source": "news.google.com",
     "published_at": "2026-10-13T07:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen Technologie",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
@@ -183,7 +158,6 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -329,40 +303,6 @@
     },
     "event_family": "continental|autohaus|goudswaard|jeder|kompromiss|manager",
     "event_id": "1d2fcc72733b711ee9170daac5cc95c981d669ce",
-    "alternate_sources": []
-  },
-  {
-    "title": "500.000 Reifen auf Lager: Continental baut seinen US-Standort Mount Vernon aus – 76 Millionen Dollar in ein neues Reifenlager - Xpert.Digital - Konrad Wolfenstein",
-    "summary": "500.000 Reifen auf Lager: Continental baut seinen US-Standort Mount Vernon aus – 76 Millionen Dollar in ein neues Reifenlager &nbsp;&nbsp; Xpert.Digital - Konrad Wolfenstein",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SZDBwT0dHMTFCMUJ0LWZUc2JlN2ROWVNFbEwyc0VScTlZN0s0Nk5wUEczNzNDc2Y4MGJPSjRiLTBWYjVFX003TGhYNlZONmFEZWdPbk1NRG9PTVHSAWNBVV95cUxQZXNWb0FyYjhrZ3pLY3lDeWxoaTBCUGxjQ3Y3RW9OakhyNGp5TGZOS3V3NGtlWnpvSUVIS3p3dHVNSHZlcVJoa0hoOFNPQUM5UUw1T3JYZF9TRHNVYkhESDBIX3c?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-26T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Fabrik Deutschland",
-      "Continental Reifen Werk Investition",
-      "Continental Reifen neue Produktion",
-      "Continental Mitarbeiter Werk",
-      "Continental Belegschaft Werk",
-      "Continental Reifen Technologie",
-      "Continental Reifen Innovation",
-      "Continental Pkw Reifen",
-      "Continental Deutschland Werk Investition"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|digital|dollar|konrad|lager|mount",
-    "event_id": "664ccd2d650cd810dd28e48d54ac5b999f90e522",
     "alternate_sources": []
   },
   {
@@ -554,7 +494,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
@@ -592,6 +531,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-24T10:45:48+00:00",
     "matched_queries": [
+      "Continental Reifen neue Produktion",
       "Continental Reifen Technologie"
     ],
     "score": 200,
@@ -721,6 +661,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Reifen Test",
       "Continental Pkw Reifen"
@@ -896,6 +837,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Technologie",
       "Continental Reifen Test",
       "Continental Pkw Reifen"
     ],
@@ -1117,8 +1059,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Fabrik Deutschland",
       "Continental Lkw Reifen",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
