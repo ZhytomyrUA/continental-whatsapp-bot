@@ -64,6 +64,7 @@
     "published_at": "2026-11-23T07:33:15+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Pkw Reifen"
@@ -158,6 +159,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -366,7 +368,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie",
       "Continental Reifen Innovation",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen"
@@ -486,6 +487,33 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental auf Investorenkonferenz der Deutschen Bank: Fokus auf reine Reifenstrategie - Investing.com Deutsch",
+    "summary": "Continental auf Investorenkonferenz der Deutschen Bank: Fokus auf reine Reifenstrategie &nbsp;&nbsp; Investing.com Deutsch",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOODB5QWhuWE9yMkU0bl9pUmc1Y3dNR01NVzU5VmpheTQ1S1luUXM0UnNaTHdjT3I5U19wa0VLajBDU0E0MWg4MVBBWWJZNmI3TkU0S0luRkxNRjM1SnM0Q1JKcVNOUnp5d0l6MDJ3SVhrdGt6VGFkVjE1SFVSYTdKN1JjQ2FJRWRPVks3Zm9iU2RCX0lodWlveHladEVjNlZmN0cyOHpabnVfY0ZIbVpuekJldXRKVmVGNmIzMDNuVHdWaXlRTGVWSE1wa1BEOVFSdE1JSVMwM2Y?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-12T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen neue Produktion",
+      "Continental Pkw Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutsch|deutschen|fokus|investing|investorenkonferenz",
+    "event_id": "4f272d711ba1c081a8d8500ed17c3e4fb733377d",
+    "alternate_sources": []
+  },
+  {
     "title": "Ab Werk auf Continental-Reifen: der neue Mercedes-AMG CLA - Continental AG",
     "summary": "Ab Werk auf Continental-Reifen: der neue Mercedes-AMG CLA &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81cnBESFhPdThWbjV1UTFmU1hMMVh6UWo2aEtsbGtuUUJGOFI1cFQxcW81eEJ2TzRuM2RtNDJRcEV5YVpVMldsZm9HTG9RNDd0M1dWQjdBQmR4MWZVN2ZDWWF1REpTalg1WGY3V1o2NXdORVdIOGE5eQ?oc=5",
@@ -494,6 +522,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
@@ -771,31 +800,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Erst Continental, dann Aumovio, dann RHB: RHB-Robotics übernimmt AMR-Geschäft in Rheinböllen - Logistra.de",
-    "summary": "Erst Continental, dann Aumovio, dann RHB: RHB-Robotics übernimmt AMR-Geschäft in Rheinböllen &nbsp;&nbsp; Logistra.de",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjlmU1lndFBUUjNRVFlGeTFXNVAtOGxIVkViZWM0SG8tWkNHNV9NZTlFVWhoRTJ5SnJRRTk1OGt1WU5fUDRGeU5tcGcwaHE1M0t3dFlrVF9nUXBvTjRsZm9KOXZzc2EzeDN4WUhGcHg2RDdERDk0R1I0b1ZGSmlFbFJJbUZpMHVhMTRVS0V4ZDB5SWdsb29OU1N5enVPYVVoZHNfLTd2QmdQTmllZVVYWUxObHRsY2ZGQ3hFdGNJZUh5dVBR?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-01T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen neue Produktion"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aumovio|geschaft|logistra|rheinbollen|robotics",
-    "event_id": "c241b571adc867dd9f8338be6553400cf990a236",
-    "alternate_sources": []
-  },
-  {
     "title": "\"Der Bereich war aufgebläht\": Wie Aumovio nach der Abspaltung von Continental schrumpft - T-Online",
     "summary": "\"Der Bereich war aufgebläht\": Wie Aumovio nach der Abspaltung von Continental schrumpft &nbsp;&nbsp; T-Online",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcDYwTlZob2xUeXFGbWdYakViamF5dno2S1Bsb1NraEdrNzVIOC1MaTRKb2ZLc1pjQXQyMEVoN0pHQUNzZ3dCWXMyMDdTaHdXaVJRVFdJRUprUHFXWnhlczQxT3JSUkVwSjNBLXVYRjliR3NHbmc0VTBxd0VTQlhkZ1gyeG5yT0lpRjZiSGw2Y3cxVm1TNTlFS0tfaDhBZWFUdUFlOVU5dkZrR290RF9BYWhubEZGenYzRUNFTU16aUU3WU0tdHdwc3h4NjQ0LUIyYm43X3hUcnpEUQ?oc=5",
@@ -803,6 +807,7 @@
     "published_at": "2026-10-03T07:00:00+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Werk Schließung",
       "Continental Reifen neue Produktion",
       "Continental Mitarbeiter Werk",
