@@ -7,7 +7,6 @@
     "published_at": "2026-11-20T14:25:20+00:00",
     "matched_queries": [
       "Continental Reifen Werk Investition",
-      "Continental Reifen Werk Schließung",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 1780,
@@ -24,6 +23,35 @@
     },
     "event_family": "continental|schließung|reifenwerk|beschaftigte|betroffen|deutschland|erwagt|marketscreener",
     "event_id": "b2cdef8e768de39d4c8693066eedfbef22307533",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental plant Schließung seines Reifenwerkes in Südafrika – Deutliche Unterauslastung - Reifenpresse.de",
+    "summary": "Continental plant Schließung seines Reifenwerkes in Südafrika – Deutliche Unterauslastung &nbsp;&nbsp; Reifenpresse.de",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmVVc3VXbGFaMGQwWEpBdXRwN1BENzFFd1FqeWt3M3ZpdTNISjJ4dEJuemY5UDlTZ0RNRFFVeFRUZ0ZsUkd3eDU2NlozMG45Z2lYWTRyS09GdDl1RUhETERJbE54bzc3M2UxNTlKdi12SjZHQmgtcHdWZjc3X1FFdkhyUlg0NDUwLUdPbzlub1A4RnJreWhlNk93Q0NFMkI1eUUtM0dnUk1JV2EtUVBCSUttMHFpS2JWeTQ1MjJnRU9oTTA?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-23T11:49:40+00:00",
+    "matched_queries": [
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen",
+      "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter",
+      "Continental Deutschland Werk Schließung"
+    ],
+    "score": 1780,
+    "category": "FACTORY_PRODUCTION",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": true,
+      "nearby": true,
+      "title_factory": true,
+      "title_action": true,
+      "generic_product": false
+    },
+    "event_family": "continental|schließung|reifenwerk|deutliche|reifenpresse|reifenwerkes|seines",
+    "event_id": "8be9032a70464c2fe8e0f1dba5b9a5e54b04cf33",
     "alternate_sources": []
   },
   {
@@ -57,41 +85,13 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental zeigt sportliche Fahrzeuge und Reifentechnologie auf der Essen Motor Show 2026 - Continental AG",
-    "summary": "Continental zeigt sportliche Fahrzeuge und Reifentechnologie auf der Essen Motor Show 2026 &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjdfdUdLLVFTUlV4N0x1RDFwa0NQU2tJQ1hfZXBCNUJBaHdUUEtjbFdCaGU3MUxSRlg4NEhESnRuSEwzMGswamM4YUY4dl9YNXpvMzV0VVRwOXktck1BSWx3WlUxR09GdnIzb0pRbEJQdXRKbEY4VzdvTEY1aFhhcnkyc005ckNVUGxr?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-23T07:33:15+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Technologie",
-      "Continental Reifen Neuheit",
-      "Continental Pkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|essen|fahrzeuge|motor|reifentechnologie|sportliche",
-    "event_id": "73a1208b22d992e625e5eaeee767a761f7cac6c4",
-    "alternate_sources": []
-  },
-  {
-    "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - DIE ZEIT",
-    "summary": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; DIE ZEIT",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlBNajhOamdaejhjcGZaT0FmSGcyakNxbktiV2hhYVVNUnNFUWRwWU13Sm9GeUc3aS1MMVVWcWIwb29jSEt4V0RoYzVPSDVvSHg2azduYnRsUFVuY1pMUE8zWGUzOURsRHAzN2FYWFZHbDlld3V4QlpqSTdwVWZNdWpndE1UbDJOcnFpbHFUNjBKcEcxaWc?oc=5",
+    "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - Mitteldeutsche Zeitung",
+    "summary": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; Mitteldeutsche Zeitung",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0FsbE81c0ROMEhzNVBEaTRYVUZLOWFxNWlqUkxOLXdYN2RhZVo0Z1poR3UtRjRPT2VVU3BwZmdXbEZZbV9mMWNjY1VicGx5RnpBbWp2YWJjR0pUdVRLQml6Uy1kbkdfVGk2U1dpTEFBRUJ0Z2taTnRsTWhWN3drU1ZwYUtBVnZ0Smx1VFpfcjVqRzI5?oc=5",
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 280,
@@ -106,22 +106,9 @@
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|gewinnprognose|quartal|reifenhersteller|starkem",
-    "event_id": "3fe938f5bd33202caa011fb1e5000ec048508992",
-    "alternate_sources": [
-      {
-        "source": "news.google.com",
-        "title": "Nach starkem Quartal: Continental hebt Gewinnprognose an - autohaus.de",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX2VZWkxtYTlhNGMySzB3UlBZNm5zQ3JhMjhJcXpJRVMwRDNBSHdmdlBKT05jRkxxTXZ1ZGZKeXE5LWl6eTM4Mjl2NnhtOTRKZUpOYmc3bFd6V3hqVFpQaHRPSnczUWtGOTJnTXRPbVFYNnJmd2Nnd2dkQ2xDcWhoUld2dlBqbFNxUHVtVDVfY0pXSnQ5RFo3cE01bmtoU3VhSnRrSmJTaURYZHA0U3Mta2sxRE8?oc=5",
-        "published_at": "2026-11-04T08:00:00+00:00"
-      },
-      {
-        "source": "news.google.com",
-        "title": "Continental hebt nach starkem Quartal Gewinnprognose an - Hamburger Abendblatt",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONktGSmJMaTBTMlhpRFZkUzJhNEdnNEp4bF9ZVnVvS2hjNmJ0N3lHZi1mYWNaanBfS2pFcVBSbDFsOXRKbHB0eWlDUF90bTdmVHNCVm9TQmZXbXBYSzkxTFQ5MXlhN1kza0Z3TG53eDdaNGQzTmJHQ0FYVTktSzVUWEJtanltenFVZVNMRFBIUTAyclEyd2YtYkw3TVQ5SW5NTzVLQUtRWWtmVGk2dXlnaVlxbFU5MEJp?oc=5",
-        "published_at": "2026-11-04T08:00:00+00:00"
-      }
-    ]
+    "event_family": "continental|gewinnprognose|mitteldeutsche|quartal|reifenhersteller|starkem",
+    "event_id": "c93233e55c8571e29a1264c156242d58ca63ea95",
+    "alternate_sources": []
   },
   {
     "title": "Continental erfindet sich als Reifenhersteller neu - NTG24",
@@ -158,7 +145,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
@@ -204,7 +190,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen neue Produktion",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -225,6 +210,32 @@
     },
     "event_family": "continental|efficiency|fahrt|konzeptfahrzeug|mission|volkswagen",
     "event_id": "d22197f8108e662dc44b08c74fca2ce28edb79cd",
+    "alternate_sources": []
+  },
+  {
+    "title": "Reifenhersteller Continental wird Biathlon-Premiumpartner - markenartikel-magazin.de",
+    "summary": "Reifenhersteller Continental wird Biathlon-Premiumpartner &nbsp;&nbsp; markenartikel-magazin.de",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTNmS2toZENVRkp6WElkdWxkcm9UMXM4MnhabW43SENzLU9FWWhBUmgxVHN6cGRaV0R3eDM1X3FaT09TVW50eVl5UnVwM3hZaFFfSmxGekg0dVI2a0xTN05NSkROanpmcjh6eF9RSHJiR0d0MzZGWjdtS3h5bVFfR3djUURRXzBRVUpOdVhFRTVSQQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-10-16T08:13:28+00:00",
+    "matched_queries": [
+      "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|biathlon|magazin|markenartikel|premiumpartner|reifenhersteller",
+    "event_id": "463c048df27fe31f314881d0d2bfd5f2a2fae191",
     "alternate_sources": []
   },
   {
@@ -316,8 +327,7 @@
     "matched_queries": [
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
-      "Continental Reifen Innovation",
-      "Continental Motorsport Reifen"
+      "Continental Reifen Innovation"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -493,7 +503,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-12T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen neue Produktion",
       "Continental Pkw Reifen"
     ],
@@ -520,7 +529,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-19T08:00:00+00:00",
     "matched_queries": [
-      "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
@@ -554,32 +562,6 @@
     ]
   },
   {
-    "title": "Continental setzt auf die richtigen Reifen - NTG24",
-    "summary": "Continental setzt auf die richtigen Reifen &nbsp;&nbsp; NTG24",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZV9ZUWZRNkpESEl1Z0VfVm9rd0U0SXVQUXQzcy1YRlNYbXhVZjl6UElnVGU5WGhfRHdzN2NaZW1xdy1uNzA0ay1wSzVMdVVVQUlTUVFUQ3FzczlIVVFDT0RJc2ZkUDlyYmh5M1VMdHRVeUZWckRXOFIyM0MtaDlzbzZnM0ZRcGIyMTBDcTBRZEhVLXJUeTRjUVA4RFEyR2FxOHd6WEFGQ1ZweWRiYThhRGQ5U3hMWVk?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-24T10:45:48+00:00",
-    "matched_queries": [
-      "Continental Reifen neue Produktion",
-      "Continental Reifen Technologie"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|ntg24|richtigen",
-    "event_id": "ba719e697d05553819f81902f72223acf9d3e3e4",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental: Kriegt der Reifenhersteller die Kurve? - Investor-Verlag",
     "summary": "Continental: Kriegt der Reifenhersteller die Kurve? &nbsp;&nbsp; Investor-Verlag",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnlOeVVJX3ZlYmY2b2Y4Q3ZzeFVzU296dzNDanlHMlV2MU9lV09CRlBwZlhGRzR0d1ZqdFFiNlppVlQ4OUQ4UVg0b0JVSDBNdWVYbnpjT25YUmo5SUlQZTFFcnh3dHlSOWY1M0NPTWlEQ0ZNVnNlOEZQS0szelUyN2NJSE5YZG5DcVBvRWl5Sm0tZ1ZubUV3bzUydjlSbG14ZGoyYU0tYVFIak9GUXlRanAwemxsR25Hb1NDRGUtRzlxWG9nTnlBOUJiaWhmVFl2?oc=5",
@@ -603,6 +585,32 @@
     },
     "event_family": "continental|investor|kriegt|kurve|reifenhersteller|verlag",
     "event_id": "d2ff5e06d6d1d559a49c7d758bfc10d317ba48bb",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental reduziert Rollgeräusche mit zwei Lösungen für Reifen - Foro3D",
+    "summary": "Continental reduziert Rollgeräusche mit zwei Lösungen für Reifen &nbsp;&nbsp; Foro3D",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWhsLXJUTk5VaC1jTUhQRWlrSmkyMnB2STJ4VEpNYk1mYnVhd245cVNwYXBORzlISENneXBsdnRBY1VqMHpvd1gzSDJwOHBVYXQyMnQzdGZMMlZ4akIxaHVDQ2pOZUVRb2M3SHpYQ0xPRUxiMWxnMHYtRnhXZGVLTTRuY0swd2FQYlQyVDlCVEMtSFcxbnBiZlhleEFwT2FmdEJMN0FjOFI0a0FIUFlqTmhn?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-30T22:06:06+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie",
+      "Continental Reifen Neuheit"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|foro3d|losungen|reduziert|rollgerausche",
+    "event_id": "741302a67b4fadba91b049d05e8f0ad691edd3cc",
     "alternate_sources": []
   },
   {
@@ -689,8 +697,6 @@
     "published_at": "2026-10-27T07:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Reifen Test",
       "Continental Pkw Reifen"
@@ -775,16 +781,18 @@
     "alternate_sources": []
   },
   {
-    "title": "Bentley Continental GT im Test von 2003: 560 PS, britischer Luxus – und VW-Technik - Auto Motor und Sport",
-    "summary": "Bentley Continental GT im Test von 2003: 560 PS, britischer Luxus – und VW-Technik &nbsp;&nbsp; Auto Motor und Sport",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTVOelNkbVpqLWxqNUJqX1M1TXlYWG8tUlJLYlNtVzZjbzlEN0FqV0ltR205S3l6cnF3SVBWelNnRTZZSm5UOVJxaDF1NzN5dTQ1Q0VUSldOS0NCVUlPV1F5T19oaGoxLVZaSXpxNTFaaXlpLUFHWEEwWXc4alBpTWpUS20xYXBZa05ROXRCTTVDY1RWZkM0aS1aRWN4SVZwVHdyMDFONDRxRG5EYi0tX28wcUdlQ0dfWnZDVEdBSWlWUQ?oc=5",
+    "title": "Nach starkem Quartal: Continental hebt Gewinnprognose an - autohaus.de",
+    "summary": "Nach starkem Quartal: Continental hebt Gewinnprognose an &nbsp;&nbsp; autohaus.de",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX2VZWkxtYTlhNGMySzB3UlBZNm5zQ3JhMjhJcXpJRVMwRDNBSHdmdlBKT05jRkxxTXZ1ZGZKeXE5LWl6eTM4Mjl2NnhtOTRKZUpOYmc3bFd6V3hqVFpQaHRPSnczUWtGOTJnTXRPbVFYNnJmd2Nnd2dkQ2xDcWhoUld2dlBqbFNxUHVtVDVfY0pXSnQ5RFo3cE01bmtoU3VhSnRrSmJTaURYZHA0U3Mta2sxRE8?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-10-31T07:00:00+00:00",
+    "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Test"
+      "Continental Reifen neue Produktion",
+      "Continental Reifen Technologie",
+      "Continental Motorsport Reifen"
     ],
-    "score": 150,
-    "category": "TIRE_TEST",
+    "score": 230,
+    "category": "COMPANY",
     "korbach_priority": false,
     "factory_evidence": {
       "location": false,
@@ -793,10 +801,10 @@
       "nearby": false,
       "title_factory": false,
       "title_action": false,
-      "generic_product": true
+      "generic_product": false
     },
-    "event_family": "continental|bentley|britischer|luxus|motor|sport",
-    "event_id": "f7305b2edcc80bf7af48723fe36173c82d5a2d32",
+    "event_family": "continental|autohaus|gewinnprognose|quartal|starkem",
+    "event_id": "a1946413166889470437f425b1a7387e497f7bd7",
     "alternate_sources": []
   },
   {
@@ -806,9 +814,6 @@
     "source": "news.google.com",
     "published_at": "2026-10-03T07:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Fabrik Deutschland",
-      "Continental Reifen Werk Schließung",
       "Continental Reifen neue Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Innovation",
@@ -841,8 +846,6 @@
     "published_at": "2026-10-12T07:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Technologie",
       "Continental Reifen Test",
       "Continental Pkw Reifen"
     ],
@@ -1027,6 +1030,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
+    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHdvYTJJa21HdUZLUDN1ODNlZW5JcWF3UF9wd3M1bDYxYlduMDA2aTZpTzdoc2dZVXJxMzhsMW0tVTJvbEhEX2l2dFBVTzVtRzZlMGw2SW9LQ1c1R05CUmZUd2k2bDlkbG5VaG4wRDRwN1NvSjBST2stSS11RVk0UDJwWTc4bnotMmtyR3JCR2g5WWVNMEhSMjJwdTQ4OUN3Wmg5NdIBrAFBVV95cUxNR1QyNVI0R0NvT2VhREJFSFZqVm9DM2VWQWFuZzg1dnNnSlAwT3hmTDVlWVZnYXN4RHRRcEVJLTg5eGlEVGdwbmZQUUhXRzNybkc5SUJReWg2cDZaUFVNSnZHT0R2eDlYV1F2UVotNTRNTlVJSFkyN0I2OFRDcUpjcF9IYVhZN1g2Z3dhS3Q1cXk0NWlGQTdlS2JpenAtd2FnX2xvMXZsQkU4RTZJ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Neuheit"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|1000ps|enfield|royal|varianten",
+    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
+    "alternate_sources": []
+  },
+  {
     "title": "Continental erhöht Ausblick nach gutem dritten Quartal - Continental AG",
     "summary": "Continental erhöht Ausblick nach gutem dritten Quartal &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWtmWVZrQU5oUnpnNjRZa19HU01vSVpXdFdUR2hYeFJzd1paQTU4Z05CTjMyQm9pSlkwVmFIbzBseDd2RGNLNU50RVRMOWpIcUxRVFJHM3R0RWFaNm4ycm0zMWIzYjZ4RnBSVjFtdVhGelFETWQxeVFLZUJScWRMN2ExOERUdkRNY3c?oc=5",
@@ -1084,31 +1112,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Drei Fragen an Oliver Wibbe, Managing Director, Business Process Services Continental Europe – SPS Germany GmbH - Handelsblatt Live",
-    "summary": "Drei Fragen an Oliver Wibbe, Managing Director, Business Process Services Continental Europe – SPS Germany GmbH &nbsp;&nbsp; Handelsblatt Live",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQX1V5R1YySUZyRXp2bUp2STlIazZkS2s1b2VrbEh5ZVF0bUdRckM1VVctNjhOdUVwRFhxbV8xZEsyYnFITzdDRGFERlVBNmNXNVk1S1ZUaVE0UmtIRmd3V3IwaDNIcWluR2FMOEhRQXd2cGVIZWZHRlhId3NLUm83MUE1MzdoeFNSQlpEMWV6bk1mYWZGOHVhc21jaVRoZWxNVGVtRnp0ekR1VktRTmp5VzNvb2tLb1lPN3BIeE9tX0NTSkVsR0dJT0NXeDRvSU1LWnBIaA?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-09T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|business|director|europe|fragen|germany",
-    "event_id": "5eebb5e52d5cba98b0a6b3dfbd35b31775d37ae8",
-    "alternate_sources": []
-  },
-  {
     "title": "Best Brands 2026: Continental feiert Doppelsieg bei sport auto-Leserwahl - Continental AG",
     "summary": "Best Brands 2026: Continental feiert Doppelsieg bei sport auto-Leserwahl &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUkxXcF94dk1wWl9LUmMyTnk0cWNJRnBDTUdFYTFUQjRHTW02andXUTY0VEVUSEpHdmVjUjhCVFR0ZzUzMHFPdEZpU1pWb09CbnBLWkRaNndyelFjMjhFOUV0RWF4ZTNDMTltS2d1NTJDRjhWR3o2T1Npam1oVmhaRUtGWDMzdGt1X1hV?oc=5",
@@ -1116,7 +1119,6 @@
     "published_at": "2026-11-16T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen"
     ],
