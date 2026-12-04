@@ -8,8 +8,6 @@
     "matched_queries": [
       "Continental Reifen Werk Investition",
       "Continental Reifen Werk Schließung",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
       "Continental Deutschland Reifenwerk Mitarbeiter",
       "Continental Deutschland Werk Investition",
       "Continental Deutschland Werk Schließung"
@@ -28,36 +26,6 @@
     },
     "event_family": "continental|schließung|reifenwerk|beschaftigte|betroffen|deutschland|erwagt|marketscreener",
     "event_id": "b2cdef8e768de39d4c8693066eedfbef22307533",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental plant Schließung seines Reifenwerkes in Südafrika – Deutliche Unterauslastung - Reifenpresse.de",
-    "summary": "Continental plant Schließung seines Reifenwerkes in Südafrika – Deutliche Unterauslastung &nbsp;&nbsp; Reifenpresse.de",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmVVc3VXbGFaMGQwWEpBdXRwN1BENzFFd1FqeWt3M3ZpdTNISjJ4dEJuemY5UDlTZ0RNRFFVeFRUZ0ZsUkd3eDU2NlozMG45Z2lYWTRyS09GdDl1RUhETERJbE54bzc3M2UxNTlKdi12SjZHQmgtcHdWZjc3X1FFdkhyUlg0NDUwLUdPbzlub1A4RnJreWhlNk93Q0NFMkI1eUUtM0dnUk1JV2EtUVBCSUttMHFpS2JWeTQ1MjJnRU9oTTA?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-23T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Werk Schließung",
-      "Continental Lkw Reifen",
-      "Continental Motorsport Reifen",
-      "Continental Hannover Reifenwerk Produktion",
-      "Continental Deutschland Reifenwerk Mitarbeiter",
-      "Continental Deutschland Werk Schließung"
-    ],
-    "score": 1780,
-    "category": "FACTORY_PRODUCTION",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": true,
-      "nearby": true,
-      "title_factory": true,
-      "title_action": true,
-      "generic_product": false
-    },
-    "event_family": "continental|schließung|reifenwerk|deutliche|reifenpresse|reifenwerkes|seines",
-    "event_id": "8be9032a70464c2fe8e0f1dba5b9a5e54b04cf33",
     "alternate_sources": []
   },
   {
@@ -121,31 +89,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Price to earnings forward von Continental Aerospace Technologies Holding Ltd. – LS:A3CXUE - TradingView",
-    "summary": "Price to earnings forward von Continental Aerospace Technologies Holding Ltd. – LS:A3CXUE &nbsp;&nbsp; TradingView",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDZOamN4UWo5U3JnS1BZZW16OFp1OUV4Z3FwY202X1RoVjhlSW5kd0p0eGdiaEV5UG9oZHZlMWZ3NzFZTmlSTklPV3c2eTRSeE5DY2lnTlZWSEVnX3ltcFJQV08tbEtKRU1Xc0Q4OUJKRFdCUG9udkVkTFgxeks4ZDNMVlk3MVFsN2ZkREhYLWl3THNCWWdweVNRVUJWdw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-30T12:48:37+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|a3cxue|aerospace|earnings|forward|holding",
-    "event_id": "ba43e478b09f5949185c922cc2a798d43c5709cc",
-    "alternate_sources": []
-  },
-  {
     "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - Mitteldeutsche Zeitung",
     "summary": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; Mitteldeutsche Zeitung",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0FsbE81c0ROMEhzNVBEaTRYVUZLOWFxNWlqUkxOLXdYN2RhZVo0Z1poR3UtRjRPT2VVU3BwZmdXbEZZbV9mMWNjY1VicGx5RnpBbWp2YWJjR0pUdVRLQml6Uy1kbkdfVGk2U1dpTEFBRUJ0Z2taTnRsTWhWN3drU1ZwYUtBVnZ0Smx1VFpfcjVqRzI5?oc=5",
@@ -203,6 +146,7 @@
     "source": "news.google.com",
     "published_at": "2026-10-13T07:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen Technologie",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
@@ -233,6 +177,7 @@
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
+      "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Nachhaltigkeit",
       "Continental Deutschland Werk Investition"
@@ -277,6 +222,7 @@
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen neue Produktion",
+      "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Pkw Reifen",
       "Continental Nachhaltigkeit"
@@ -330,6 +276,7 @@
     "source": "news.google.com",
     "published_at": "2026-10-20T07:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen Technologie",
       "Continental Reifen Test"
     ],
     "score": 200,
@@ -600,6 +547,7 @@
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -699,6 +647,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -813,8 +762,7 @@
     "source": "news.google.com",
     "published_at": "2026-10-26T07:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Test",
-      "Continental Lkw Reifen"
+      "Continental Reifen Test"
     ],
     "score": 200,
     "category": "TIRE_TEST",
@@ -875,6 +823,31 @@
     ]
   },
   {
+    "title": "15 Winterreifen im Test: Dieses No-Name-Modell bremst auf Schnee besser als Pirelli, Continental und Goodyear - Netzwelt",
+    "summary": "15 Winterreifen im Test: Dieses No-Name-Modell bremst auf Schnee besser als Pirelli, Continental und Goodyear &nbsp;&nbsp; Netzwelt",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUxzSjdmNmJMdUlrY3Zjb0xMX3ZNTkN4ampnZlZ0QVJEWVpjRHdfRlQ4b2NzLWdFOGpDUjgtN0JYclJwMlJqcHI0ODFSNkd5SzNZbnZrOTNrTkxBb3ZnLVlkSDlPNS1KSEg4UkpfSEltaDhwT0RneXdPSHlmNmdIaXFYNm9raHYxRzNtMGp1dnlidm5iU0VYVmhfSTlCSm1ZYzcxNVhjTkRuODBhZmJBS29JS2w2eFRDVEpZ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-26T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Test"
+    ],
+    "score": 200,
+    "category": "TIRE_TEST",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": true
+    },
+    "event_family": "continental|besser|bremst|dieses|goodyear|modell",
+    "event_id": "1b016daf90305c8404c39eda09d6567ed6101c5a",
+    "alternate_sources": []
+  },
+  {
     "title": "Bentley Continental GT im Test von 2003: 560 PS, britischer Luxus – und VW-Technik - Auto Motor und Sport",
     "summary": "Bentley Continental GT im Test von 2003: 560 PS, britischer Luxus – und VW-Technik &nbsp;&nbsp; Auto Motor und Sport",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTVOelNkbVpqLWxqNUJqX1M1TXlYWG8tUlJLYlNtVzZjbzlEN0FqV0ltR205S3l6cnF3SVBWelNnRTZZSm5UOVJxaDF1NzN5dTQ1Q0VUSldOS0NCVUlPV1F5T19oaGoxLVZaSXpxNTFaaXlpLUFHWEEwWXc4alBpTWpUS20xYXBZa05ROXRCTTVDY1RWZkM0aS1aRWN4SVZwVHdyMDFONDRxRG5EYi0tX28wcUdlQ0dfWnZDVEdBSWlWUQ?oc=5",
@@ -897,34 +870,6 @@
     },
     "event_family": "continental|bentley|britischer|luxus|motor|sport",
     "event_id": "f7305b2edcc80bf7af48723fe36173c82d5a2d32",
-    "alternate_sources": []
-  },
-  {
-    "title": "Nach starkem Quartal: Continental hebt Gewinnprognose an - autohaus.de",
-    "summary": "Nach starkem Quartal: Continental hebt Gewinnprognose an &nbsp;&nbsp; autohaus.de",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX2VZWkxtYTlhNGMySzB3UlBZNm5zQ3JhMjhJcXpJRVMwRDNBSHdmdlBKT05jRkxxTXZ1ZGZKeXE5LWl6eTM4Mjl2NnhtOTRKZUpOYmc3bFd6V3hqVFpQaHRPSnczUWtGOTJnTXRPbVFYNnJmd2Nnd2dkQ2xDcWhoUld2dlBqbFNxUHVtVDVfY0pXSnQ5RFo3cE01bmtoU3VhSnRrSmJTaURYZHA0U3Mta2sxRE8?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-04T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen neue Produktion",
-      "Continental Reifen Technologie",
-      "Continental Reifen Test",
-      "Continental Motorsport Reifen"
-    ],
-    "score": 230,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|autohaus|gewinnprognose|quartal|starkem",
-    "event_id": "a1946413166889470437f425b1a7387e497f7bd7",
     "alternate_sources": []
   },
   {
@@ -980,6 +925,31 @@
     },
     "event_family": "continental|aumovio|brain|cloud|fabrik|german",
     "event_id": "6a374d81782554a34b7bb610ea162d90d7269c4f",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental MPT91 für Straße und Gelände - Baublatt.at",
+    "summary": "Continental MPT91 für Straße und Gelände &nbsp;&nbsp; Baublatt.at",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Mc3llM1lDYXpXVjcxOEszVjBsU2NGSlRwZW9VMmt5NlJiYVR0ZHY3OUtRd2RZZVZoc1pmNGctRnduQ3pFWjNfQktxbnVfLVVBdjFLSEIyMFlZWGp0OFFna3c2end3bmVFLVA1bm5YcUFmdw?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-10-12T07:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|baublatt|gelande|mpt91|straße",
+    "event_id": "93eaa93bb59cb0454ac29f41cb74d3060542b75b",
     "alternate_sources": []
   },
   {
