@@ -66,7 +66,6 @@
     "source": "news.google.com",
     "published_at": "2026-12-02T08:09:43+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Werk Schließung",
       "Continental Mitarbeiter Werk",
@@ -112,31 +111,6 @@
     },
     "event_family": "continental|gewinnprognose|mitteldeutsche|quartal|reifenhersteller|starkem",
     "event_id": "c93233e55c8571e29a1264c156242d58ca63ea95",
-    "alternate_sources": []
-  },
-  {
-    "title": "Gewinn: Continental Gravity Reifenset - BikeX",
-    "summary": "Gewinn: Continental Gravity Reifenset &nbsp;&nbsp; BikeX",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0JCeF9BSGprR2loUHRLVkVjZmFzUWs3WjFNTlFJVGE5VmxYY29RV2ZKTlBwZU1ZZ29faHVYTThUTnJiWG91aVVjZXR4WURHanNGVlZISXBYSU9WTGJJN0pNQXdNcFA1YVFQby1xbGJKMGd3end0WHZ2ZnZGN0RYUWVWb2p1TUFhQWNGa1NjYXdaaDhpZEE?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-01T00:37:43+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 280,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|bikex|gewinn|gravity|reifenset",
-    "event_id": "4b43006a24903ccde15172c4a47844c1b415f4d7",
     "alternate_sources": []
   },
   {
@@ -276,7 +250,8 @@
     "source": "news.google.com",
     "published_at": "2026-10-20T07:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie"
+      "Continental Reifen Technologie",
+      "Continental Reifen Test"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -518,6 +493,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -545,6 +521,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
