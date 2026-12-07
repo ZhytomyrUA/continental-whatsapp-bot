@@ -66,10 +66,8 @@
     "source": "news.google.com",
     "published_at": "2026-12-02T08:09:43+00:00",
     "matched_queries": [
-      "Continental Reifen Fabrik Deutschland",
-      "Continental Reifen Werk Schließung",
-      "Continental Mitarbeiter Werk",
-      "Continental Deutschland Werk Schließung"
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Schließung"
     ],
     "score": 1730,
     "category": "FACTORY_PRODUCTION",
@@ -111,6 +109,31 @@
     },
     "event_family": "continental|gewinnprognose|mitteldeutsche|quartal|reifenhersteller|starkem",
     "event_id": "c93233e55c8571e29a1264c156242d58ca63ea95",
+    "alternate_sources": []
+  },
+  {
+    "title": "Gewinn: Continental Gravity Reifenset - BikeX",
+    "summary": "Gewinn: Continental Gravity Reifenset &nbsp;&nbsp; BikeX",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0JCeF9BSGprR2loUHRLVkVjZmFzUWs3WjFNTlFJVGE5VmxYY29RV2ZKTlBwZU1ZZ29faHVYTThUTnJiWG91aVVjZXR4WURHanNGVlZISXBYSU9WTGJJN0pNQXdNcFA1YVFQby1xbGJKMGd3end0WHZ2ZnZGN0RYUWVWb2p1TUFhQWNGa1NjYXdaaDhpZEE?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-01T00:37:43+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 280,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|bikex|gewinn|gravity|reifenset",
+    "event_id": "4b43006a24903ccde15172c4a47844c1b415f4d7",
     "alternate_sources": []
   },
   {
@@ -650,6 +673,35 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental erhöht die Motorradreifen Preise - myNETmoto - Motorcycle Tires",
+    "summary": "Continental erhöht die Motorradreifen Preise &nbsp;&nbsp; myNETmoto - Motorcycle Tires",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMk4wV05Ra0JRWUdtU2hCZ3NOamVWbzZkSnZGZDNFZHdHZDFGVWlFZXI5NXlDaFBkZWpwTDU1bTQ4SS1OZF9MQWFtVU9hVnRDcEFNNTJuSWt4bjc0Yjc0VV80RHFHMGVYMUxqMENiR2NmOTlMUVo1NVFKVlZTdU1faWR5dklPOVZoNjNNY2JfOW1PYVRPUnVn0gGfAUFVX3lxTE9pRkNKZVlzeEtzLWZIWEctM0VMRy15ODljTm5FRWdSNTB5d0h5QldxUVhVV09XTmIyM2xQQm52Ul8xX29iVUZVRGF3MC1NSkJBMDJNOE1ydWRjbGVWSFBBWWJLNThDZXFBQmVaUkpiZlhUMURLMTl5c0xwbkpwYm1ESDZucy1ubmY0a0hkTGxOZUdJNng5cVVQcUpqZFNyVQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-06T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Test",
+      "Continental Korbach Produktion",
+      "Continental Korbach Standort"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|erhoht|motorcycle|motorradreifen|mynetmoto|preise",
+    "event_id": "68595b40e74e4ad759b8adc81ab91cfcc10a9556",
+    "alternate_sources": []
+  },
+  {
     "title": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt - Netzwelt",
     "summary": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt &nbsp;&nbsp; Netzwelt",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTRwdFNkN09hWXYzTWJVY3V0UWoyQWNGSVlQYl9aa25QWXZlaHBqeW96QnFsMUZqN1RKQmlpSGktajdyM3JWZU5xRmhjU2FfczFNd0t3UU1DYXltcExzYnhYaURJWDV5bGY2YjBCSVJkNC1ET21QLWtwRUpIRW9ET2VxRmZhZTA4Z01aY2FwdlJ2Z2VqdzhGcy1GNmxURlc1VktYbWpQbDF5UQ?oc=5",
@@ -826,7 +878,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen neue Produktion",
       "Continental Reifen Test",
       "Continental Pkw Reifen"
     ],
