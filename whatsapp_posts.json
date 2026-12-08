@@ -60,32 +60,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental-Aktie stoppt Produktion und prüft Werksschließung - ad-hoc-news.de",
-    "summary": "Continental-Aktie stoppt Produktion und prüft Werksschließung &nbsp;&nbsp; ad-hoc-news.de",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemI4N1QwcHpSQ25JclNDRHFVeHlVQjBfaXJYdlAxekY4MkdfZHZIUnB2WXB6b0ZScnFPOU5oNlY2WXMzWDFIaENPOS1MdXJTaktDSlRfV0wwUDctTDdHUng2SzNvWUdEQUhlR1FPYXpHWHFtc1ppeXBlTDg0RVFVVGw5bktlYmV6Q05HT0ppNFBjU0w0S3ZXWGtqZ1EtTDQ0ZHlHMTRTSk5WZkJJTnlmeERtV09qeC1fbG1Ha05zNUozUW0w?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-02T08:09:43+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Werk Schließung"
-    ],
-    "score": 1730,
-    "category": "FACTORY_PRODUCTION",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": true,
-      "nearby": true,
-      "title_factory": true,
-      "title_action": true,
-      "generic_product": true
-    },
-    "event_family": "continental|schließung|produktion|aktie|pruft|stoppt|werksschließung",
-    "event_id": "9ad5a136b3ff16c3c1083c13b97c4da0a35d362b",
-    "alternate_sources": []
-  },
-  {
     "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - Mitteldeutsche Zeitung",
     "summary": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; Mitteldeutsche Zeitung",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ0FsbE81c0ROMEhzNVBEaTRYVUZLOWFxNWlqUkxOLXdYN2RhZVo0Z1poR3UtRjRPT2VVU3BwZmdXbEZZbV9mMWNjY1VicGx5RnpBbWp2YWJjR0pUdVRLQml6Uy1kbkdfVGk2U1dpTEFBRUJ0Z2taTnRsTWhWN3drU1ZwYUtBVnZ0Smx1VFpfcjVqRzI5?oc=5",
@@ -516,7 +490,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -680,9 +654,11 @@
     "published_at": "2026-12-06T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Test",
       "Continental Korbach Produktion",
+      "Continental Korbach Mitarbeiter",
       "Continental Korbach Standort"
     ],
     "score": 200,
@@ -699,6 +675,65 @@
     },
     "event_family": "continental|erhoht|motorcycle|motorradreifen|mynetmoto|preise",
     "event_id": "68595b40e74e4ad759b8adc81ab91cfcc10a9556",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental wird Partner des Deutschen Skiverbandes - Reifenpresse.de",
+    "summary": "Continental wird Partner des Deutschen Skiverbandes &nbsp;&nbsp; Reifenpresse.de",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0FnNHFwUnZhSW04SjNOWm9VNm0zWlJadlk4TzZ4YThGWGFMeVhaLXZGbF9Fc3hlYmZWTFhWNWZ3UmFnR3pmUUNyTWJOTUtCN0duTXBGc2xROGhkdHZwLW8ta1dtYlVXV0ExeWhDYjd1RnFzX1g0Q0ZLVEozX1lwbjNWMFJJYnBiM3Bja3lzTEo?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-07T11:25:00+00:00",
+    "matched_queries": [
+      "Continental Motorsport Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutschen|partner|reifenpresse|skiverbandes",
+    "event_id": "4a453ca3ae82e95d4d4c861c7f74718995547609",
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Continental wird Partner des Deutschen Skiverbandes - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHJJZFR1LXJXOHRZd2ZkNlhhTXMycm5aS0ltSjkyaTROOWJqZ0VXS3MyWWgzR1FWcFozS0FoUXNmSGhaWUthSU5qemd3ZUhYREx3bjdVSnNENjVKT3Fsb0RQMUNWRVRLcGRFblpkT0RHdlZ0N0paVUtfZ3NuLWJadE83aXVocDdoaEE?oc=5",
+        "published_at": "2026-12-07T08:55:50+00:00"
+      }
+    ]
+  },
+  {
+    "title": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend - Reifenpresse.de",
+    "summary": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend &nbsp;&nbsp; Reifenpresse.de",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlk2ajRTa1pLbFY3UFdVSFZZbmtBTEg4QXFVQ0VweU1qZmNHcVVNTFdSb0k0X01UUVZLblRKMEt1ZlhGbUxBYjB5MndBc0F6NUxwMktIcGwzcWlCMEV5YVFPM3Fsb3ROcVlfRkZEa0g0M3drUjJPR0hQaWdHSlg4Z2ZSaExldjNvaS1RemRUNUZyZHB2SU5Rd3ItdVlPaHVSTThSck5CaE4?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-08T07:54:38+00:00",
+    "matched_queries": [
+      "Continental Nutzfahrzeugreifen",
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|antworten|bietet|branche|druck|presseabend",
+    "event_id": "538f12dde9177da1fe84a10389831bcb3d445638",
     "alternate_sources": []
   },
   {
@@ -1247,6 +1282,32 @@
     },
     "event_family": "continental|richtet|subregion|transnews",
     "event_id": "e9505bb47b8349a25e55f7fc0a7ab7ebfe8e2d22",
+    "alternate_sources": []
+  },
+  {
+    "title": "Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb - Eurotransport",
+    "summary": "Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb &nbsp;&nbsp; Eurotransport",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeHR4QWNpNTcxczNldnBQbWpWRmFGTjBWQkUtT1YzYk04dHNnSU0tRTlUTlFJZV80cmNLN2FsS05LTm5pS2J5SERyaUZPWlpOekhTNkpZOEY1UHJkSHdfLUZiV3JpWkpTVGgwNmVXY0dpTi1zQTAybkZraFZWcW9vdEdKSXZ5WkVtNHZWZ0JoSmx2eGsyNDVROF9vYVZFQ21Yc2I1eEhuTTFIb3hSLW43M1FRTFBHeTQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-07T13:47:46+00:00",
+    "matched_queries": [
+      "Continental Nutzfahrzeugreifen",
+      "Continental Lkw Reifen"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|eurotransport|flottenbetrieb|gefahrenem|kilometer|kosten",
+    "event_id": "42462a995662d543edf5d805da857f6c3120fdd9",
     "alternate_sources": []
   }
 ]
