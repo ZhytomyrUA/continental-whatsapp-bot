@@ -38,8 +38,6 @@
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
       "Continental Reifen Fabrik Deutschland",
-      "Continental Reifen neue Produktion",
-      "Continental Reifen Technologie",
       "Continental Pkw Reifen",
       "Continental Hannover Reifenwerk Produktion"
     ],
@@ -66,8 +64,12 @@
     "source": "news.google.com",
     "published_at": "2026-11-23T08:00:00+00:00",
     "matched_queries": [
+      "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Neuheit"
+      "Continental Reifen Technologie",
+      "Continental Reifen Neuheit",
+      "Continental Pkw Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TECHNOLOGY",
@@ -358,7 +360,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Produktion",
       "Continental Reifen neue Produktion",
-      "Continental Reifen Technologie",
       "Continental Reifen Test",
       "Continental Korbach Produktion",
       "Continental Korbach Mitarbeiter",
@@ -387,8 +388,10 @@
     "source": "news.google.com",
     "published_at": "2026-10-27T07:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie",
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
       "Continental Reifen Neuheit",
+      "Continental Reifen Test",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -439,7 +442,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-01T07:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -547,7 +549,6 @@
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Nachhaltigkeit"
     ],
@@ -731,31 +732,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental wird Partner des Deutschen Skiverbandes - Reifenpresse.de",
-    "summary": "Continental wird Partner des Deutschen Skiverbandes &nbsp;&nbsp; Reifenpresse.de",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0FnNHFwUnZhSW04SjNOWm9VNm0zWlJadlk4TzZ4YThGWGFMeVhaLXZGbF9Fc3hlYmZWTFhWNWZ3UmFnR3pmUUNyTWJOTUtCN0duTXBGc2xROGhkdHZwLW8ta1dtYlVXV0ExeWhDYjd1RnFzX1g0Q0ZLVEozX1lwbjNWMFJJYnBiM3Bja3lzTEo?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-07T11:25:00+00:00",
-    "matched_queries": [
-      "Continental Motorsport Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|deutschen|partner|reifenpresse|skiverbandes",
-    "event_id": "4a453ca3ae82e95d4d4c861c7f74718995547609",
-    "alternate_sources": []
-  },
-  {
     "title": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend - Reifenpresse.de",
     "summary": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlk2ajRTa1pLbFY3UFdVSFZZbmtBTEg4QXFVQ0VweU1qZmNHcVVNTFdSb0k0X01UUVZLblRKMEt1ZlhGbUxBYjB5MndBc0F6NUxwMktIcGwzcWlCMEV5YVFPM3Fsb3ROcVlfRkZEa0g0M3drUjJPR0hQaWdHSlg4Z2ZSaExldjNvaS1RemRUNUZyZHB2SU5Rd3ItdVlPaHVSTThSck5CaE4?oc=5",
@@ -813,6 +789,31 @@
     },
     "event_family": "continental",
     "event_id": "21e705caafb5a7b801560ce95b2707a18eebf35b",
+    "alternate_sources": []
+  },
+  {
+    "title": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell - MarketScreener Deutschland",
+    "summary": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell &nbsp;&nbsp; MarketScreener Deutschland",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlRfQkI1aldSMG1FOVVZLW1sOC1pX09jY0lDajFDbzdVZ3RfMHBXTHlrbHJvazhiVG1MVDVSRDVicERaVnd3RTFBTGdrN1ZEMUwyd01MYjNXd0pyMW5rb00tVGQ2ZHAwRG0yVDc1LWdfTFhvekt4U05xQXhBRk1TOHFBX1c3ZTV5NUZocFZDSlJ3UERwNnIxTHAzRW80eV85Sm5SMkpsdEJMTkM4TXh4dVlQV0lhZEF2NDVYMVpDQmFNRFhvMEFBNA?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-09T08:37:26+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutschland|genehmigt|marketscreener|modell",
+    "event_id": "bfd8d375b2ca691494ee566bf05fe75b5991ed6e",
     "alternate_sources": []
   },
   {
@@ -1097,6 +1098,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit"
     ],
@@ -1149,7 +1151,6 @@
     "published_at": "2026-10-27T07:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Motorsport Reifen"
     ],
@@ -1205,7 +1206,6 @@
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen neue Produktion",
-      "Continental Reifen Technologie",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen"
     ],
@@ -1232,6 +1232,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen neue Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
@@ -1283,7 +1284,7 @@
     "summary": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtN1NHOVZXcGtJTlE4Vmx5UllBc2tIbm9TOTdkX2M3WjVnTFVwZWZ5VUxmVEozYmdYb2VxVjgzTk9XZlA3dnV4Nm5vci0tTWEzdzNSb2tfTzA0cExmZWF1MF9CRFNfWDR5WDZONmdFSVktYllQcWNrdVNPQlUzUQ?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-11-24T07:35:07+00:00",
+    "published_at": "2026-11-24T08:00:00+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
@@ -1369,6 +1370,8 @@
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Fabrik Deutschland",
+      "Continental Reifen neue Produktion",
+      "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
@@ -1394,20 +1397,15 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental verbessert sich im CDP-Klimarating auf Note „A“ - busplaner.de",
-    "summary": "Continental verbessert sich im CDP-Klimarating auf Note „A“ &nbsp;&nbsp; busplaner.de",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkZyOE9FRGVpNElZUVZYTldIelpnbWR1bFNuS1VjV01EWElnLTZPVEtLTnI3MEpTQ3ZaNnBsZUxhYWg0T25OVEhYeE5lazdQY2VWMmVZcWY1LUxuTkVINThRQlg2WVVTWmlkOGJlUzNha1NUSWRpRFVqb1kxQmNicmhNeGpKS1NmbUo1MFZBWDNxUVBOTi1QaFlPckdGaXVDYUE?oc=5",
+    "title": "Continental rückt Gesamtkosten pro Kilometer in den Fokus - TIR transNews",
+    "summary": "Continental rückt Gesamtkosten pro Kilometer in den Fokus &nbsp;&nbsp; TIR transNews",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFc1NXY0cVBwNlAzT080eEliQ05fY3JZblAxaC1RV3dtWVF2dFZFaW5pN25nMWFsMmZyRHlSTVExcy1XenRzMTk2TnloYVFsTnhNWnQxOXJZY2Y0SVo3N1ZCcVpqNEJrMzQxREN5a3hZOVdScnh4SVU1TERVcE9Ta3RudnU0YVU3UDJOSWVwU1g5aDR6T0xJZFliNGs?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-08T09:12:00+00:00",
+    "published_at": "2026-12-10T05:03:07+00:00",
     "matched_queries": [
-      "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Test",
-      "Continental Reifen Innovation",
-      "Continental Nachhaltigkeit",
-      "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
-      "Continental Korbach Standort"
+      "Continental Reifen neue Produktion",
+      "Continental Nutzfahrzeugreifen",
+      "Continental Lkw Reifen"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -1421,8 +1419,8 @@
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|busplaner|klimarating|verbessert",
-    "event_id": "93ae994db9260a71eb0edd0698401cc48d4c2c60",
+    "event_family": "continental|fokus|gesamtkosten|kilometer|ruckt|transnews",
+    "event_id": "15cdaf59d89d637e967d6b398ff563af1922548c",
     "alternate_sources": []
   }
 ]
