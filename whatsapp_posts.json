@@ -1,31 +1,5 @@
 [
   {
-    "title": "Continental AG erwägt Schließung von Reifenwerk in Südafrika; 950 Beschäftigte betroffen - MarketScreener Deutschland",
-    "summary": "Continental AG erwägt Schließung von Reifenwerk in Südafrika; 950 Beschäftigte betroffen &nbsp;&nbsp; MarketScreener Deutschland",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRzlOd2JNWEM3bEtsb3FPV2pfb2FyeU9TMC1OX3hXYnBKOHNfdWVCX3lkeVhiWk9jcHZqOFFvRno1MmhRTjNqdTJGVUtsRTFhRmJvUzBkQ1YyUXdfSTliSWg2dTdLNW5hWVZaQXc5V3Rud1BaOUJUQ1Q4Y2NtZHZjSEg4SEZLX1RqUUI4OG5xUDRyQnNRWUVuWHlYNnNZaTc3Ym5qWXRxZjlyLXZGRHZYUnF3SEpaWlhvaTl2UjUzemN6YUExaURaQV9OQVFFT0NqYnozcWFxSVEzbkdKNFBKWDI1TjNqRjMyMnYwbFBR?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-20T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Werk Schließung",
-      "Continental Reifen Technologie"
-    ],
-    "score": 1780,
-    "category": "FACTORY_PRODUCTION",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": true,
-      "nearby": true,
-      "title_factory": true,
-      "title_action": true,
-      "generic_product": false
-    },
-    "event_family": "continental|schließung|reifenwerk|beschaftigte|betroffen|deutschland|erwagt|marketscreener",
-    "event_id": "b2cdef8e768de39d4c8693066eedfbef22307533",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental steigert Gewinn trotz Umsatzrückgang - Produktion Online",
     "summary": "Continental steigert Gewinn trotz Umsatzrückgang &nbsp;&nbsp; Produktion Online",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMm9yc2Jmb2FVcV9OTjFqZGpUNmtrR1ZFcFBTSzIxZWRWT2FSbllLREExcndfYlUyWlVuQ05SdEY3X0F4SVNqaTZaWWhDZ1VlRU5JemtiWXJBTkZHYm8tQnFKSElIWjVWX1ZrUzJKb3FEMFdIRDV5MUpWVjN5QlR3TDVlX0Q0MW8xbGltTzFYVHdtcXpvMU9VS0tB?oc=5",
@@ -60,10 +34,10 @@
     "published_at": "2026-11-23T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
-      "Continental Reifen Neuheit"
+      "Continental Reifen Neuheit",
+      "Continental Pkw Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TECHNOLOGY",
@@ -114,52 +88,6 @@
     ]
   },
   {
-    "title": "Continental liefert Reifen für Volvo EX60 - Gummibereifung",
-    "summary": "Continental liefert Reifen für Volvo EX60 &nbsp;&nbsp; Gummibereifung",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xc1d3aEVjeDZ1S0owb2lRbXBDYmwtejhoaDBmQUZLY085MnV6V1M5ZFZGU2hXSmFmeENCLS0yc1F0TGhfZE1TRE51eDN1bm5TRk1KTnd6QTVSX29laF9kbWppdjFkVUVYZUw5alFjd1hUUVFRX1ZJ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-15T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Werk Investition",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
-      "Continental Reifen Neuheit",
-      "Continental Nachhaltigkeit",
-      "Continental Deutschland Werk Investition"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": false,
-      "nearby": false,
-      "title_factory": true,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|gummibereifung|liefert|volvo",
-    "event_id": "9082dab02c4bc5a4bb109256be27ad57665e834e",
-    "alternate_sources": [
-      {
-        "source": "news.google.com",
-        "title": "Continental liefert Reifen für Volvo EX60 - Gummibereifung",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xc1d3aEVjeDZ1S0owb2lRbXBDYmwtejhoaDBmQUZLY085MnV6V1M5ZFZGU2hXSmFmeENCLS0yc1F0TGhfZE1TRE51eDN1bm5TRk1KTnd6QTVSX29laF9kbWppdjFkVUVYZUw5alFjd1hUUVFRX1ZJ?oc=5",
-        "published_at": "2026-10-15T07:00:00+00:00"
-      },
-      {
-        "source": "news.google.com",
-        "title": "Ab Werk auf Continental-Reifen: Der neue Volvo EX60 - Continental AG",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81SVFyWENhUkIxeTlzQjZRMWRBek52dGxQaFI5R3YzS1VubWhrQTUxUlMyVGFOcVNFUU5rM1VydEJHYTJ5Y3FxdlJSeGxpbmhiSk96UktHUk5GbG85X2FYdHlpQjg3WXdpM0ZLRk42WGxpc29UUUc2d2J5dw?oc=5",
-        "published_at": "2026-10-14T07:00:00+00:00"
-      }
-    ]
-  },
-  {
     "title": "Volkswagen Konzeptfahrzeug Mission Efficiency fährt auf Continental-Reifen zum Weltrekord - Continental AG",
     "summary": "Volkswagen Konzeptfahrzeug Mission Efficiency fährt auf Continental-Reifen zum Weltrekord &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLUFFYWZlVnZCb2w3N1c0SGFyUVBKMkRWem5qZ29RX1prNVd3eS15ckJOcXFRb2s5eWVVeGVKN2ppM05DdFFIa1BEZFV6V2RmOFFNU1JFd3YtdV9fTjNOSHUzZU00cnZwZ2NmcXFoRVB2R0hSMHhaakFRMTVrdWd3azFGUmcyUXhZeTJaZjdfV1hPbXlLenlQQQ?oc=5",
@@ -193,6 +121,34 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental liefert Reifen für Volvo EX60 - Gummibereifung",
+    "summary": "Continental liefert Reifen für Volvo EX60 &nbsp;&nbsp; Gummibereifung",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xc1d3aEVjeDZ1S0owb2lRbXBDYmwtejhoaDBmQUZLY085MnV6V1M5ZFZGU2hXSmFmeENCLS0yc1F0TGhfZE1TRE51eDN1bm5TRk1KTnd6QTVSX29laF9kbWppdjFkVUVYZUw5alFjd1hUUVFRX1ZJ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-10-15T07:00:00+00:00",
+    "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|gummibereifung|liefert|volvo",
+    "event_id": "e098eea19fbb17939bbfc0212ecf0860e63df46f",
+    "alternate_sources": []
+  },
+  {
     "title": "Reifenhersteller Continental wird Biathlon-Premiumpartner - markenartikel-magazin.de",
     "summary": "Reifenhersteller Continental wird Biathlon-Premiumpartner &nbsp;&nbsp; markenartikel-magazin.de",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTNmS2toZENVRkp6WElkdWxkcm9UMXM4MnhabW43SENzLU9FWWhBUmgxVHN6cGRaV0R3eDM1X3FaT09TVW50eVl5UnVwM3hZaFFfSmxGekg0dVI2a0xTN05NSkROanpmcjh6eF9RSHJiR0d0MzZGWjdtS3h5bVFfR3djUURRXzBRVUpOdVhFRTVSQQ?oc=5",
@@ -200,6 +156,7 @@
     "published_at": "2026-10-16T08:13:28+00:00",
     "matched_queries": [
       "Continental Reifen Technologie",
+      "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
@@ -391,6 +348,7 @@
     "published_at": "2026-10-27T07:00:00+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -558,33 +516,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental auf Investorenkonferenz der Deutschen Bank: Fokus auf reine Reifenstrategie - Investing.com",
-    "summary": "Continental auf Investorenkonferenz der Deutschen Bank: Fokus auf reine Reifenstrategie &nbsp;&nbsp; Investing.com",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOODB5QWhuWE9yMkU0bl9pUmc1Y3dNR01NVzU5VmpheTQ1S1luUXM0UnNaTHdjT3I5U19wa0VLajBDU0E0MWg4MVBBWWJZNmI3TkU0S0luRkxNRjM1SnM0Q1JKcVNOUnp5d0l6MDJ3SVhrdGt6VGFkVjE1SFVSYTdKN1JjQ2FJRWRPVks3Zm9iU2RCX0lodWlveHladEVjNlZmN0cyOHpabnVfY0ZIbVpuekJldXRKVmVGNmIzMDNuVHdWaXlRTGVWSE1wa1BEOVFSdE1JSVMwM2Y?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-12T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen neue Produktion",
-      "Continental Pkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|deutschen|fokus|investing|investorenkonferenz|reifenstrategie",
-    "event_id": "8cbd93825329ee89d9461cf340243daf2da5b6c1",
-    "alternate_sources": []
-  },
-  {
     "title": "Ab Werk auf Continental-Reifen: der neue Mercedes-AMG CLA - Continental AG",
     "summary": "Ab Werk auf Continental-Reifen: der neue Mercedes-AMG CLA &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81cnBESFhPdThWbjV1UTFmU1hMMVh6UWo2aEtsbGtuUUJGOFI1cFQxcW81eEJ2TzRuM2RtNDJRcEV5YVpVMldsZm9HTG9RNDd0M1dWQjdBQmR4MWZVN2ZDWWF1REpTalg1WGY3V1o2NXdORVdIOGE5eQ?oc=5",
@@ -658,7 +589,6 @@
     "published_at": "2026-12-03T10:07:38+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
-      "Continental Pkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -764,6 +694,31 @@
     "alternate_sources": []
   },
   {
+    "title": "13. Dezember: Continental Reifen - Eine Klasse für sich - ORF",
+    "summary": "13. Dezember: Continental Reifen - Eine Klasse für sich &nbsp;&nbsp; ORF",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFhJVzZPRmQyT0FUVFk5R3ZxZFBPc1pqR3dmVFhyOEU5dElaWC1EVExhTmxXSXZfcHBCS0w4cVc4UElBcVBKMVFqTVIzSzBnT2k5eVVNWVVTa0g2ZXRvd0kxYkpIUTVTQUV2TDNNN3h5RktHZVEwXzJrUkFmLWZIdTdB?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-11T02:54:45+00:00",
+    "matched_queries": [
+      "Continental Pkw Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|dezember|klasse",
+    "event_id": "66199f35c36c70980f9b571751a291ee402b864f",
+    "alternate_sources": []
+  },
+  {
     "title": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt - Netzwelt",
     "summary": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt &nbsp;&nbsp; Netzwelt",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTRwdFNkN09hWXYzTWJVY3V0UWoyQWNGSVlQYl9aa25QWXZlaHBqeW96QnFsMUZqN1RKQmlpSGktajdyM3JWZU5xRmhjU2FfczFNd0t3UU1DYXltcExzYnhYaURJWDV5bGY2YjBCSVJkNC1ET21QLWtwRUpIRW9ET2VxRmZhZTA4Z01aY2FwdlJ2Z2VqdzhGcy1GNmxURlc1VktYbWpQbDF5UQ?oc=5",
@@ -815,31 +770,6 @@
     "alternate_sources": []
   },
   {
-    "title": "ADAC kürt Continental zum Testsieger bei Ganzjahresreifen - SuaraGarut.ID",
-    "summary": "ADAC kürt Continental zum Testsieger bei Ganzjahresreifen &nbsp;&nbsp; SuaraGarut.ID",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BQ25wTEU3STJCcHEtYUFrSGx0VkRJU05NcTlrMExDV0dzZ25xYjQxeGZqZFFVWklVemt4YmZVWnBsTTdmSWFCT0piVlFYZC0yamh5dW84NXNWajRkRGN5YTFJaGtaOG8?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-26T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Test"
-    ],
-    "score": 200,
-    "category": "TIRE_TEST",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": true
-    },
-    "event_family": "continental|ganzjahresreifen|suaragarut|testsieger",
-    "event_id": "146e7e5a4409942639a8f6882295b7e8a8cde52e",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental WinterContact TS 870 P ist Testsieger im großen Winterreifentest von AUTO BILD - Continental AG",
     "summary": "Continental WinterContact TS 870 P ist Testsieger im großen Winterreifentest von AUTO BILD &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlc3aFdocmpIeDNETnZQSnFQVDloZTJpeTM2SU1QYWxkUjhIQnJIWFRQaHZoNGk4Sm40dVAzOHVBZGRiTWwtVW54NjYxaTdmdllocVRJWDhSMkVGaHk2REFidm1venJHQi1RRmJzU3FGN1hhWEV6MTRFcmxBQVJ6VGs3ZHo?oc=5",
@@ -871,6 +801,31 @@
     "alternate_sources": []
   },
   {
+    "title": "15 Winterreifen im Test: Dieses No-Name-Modell bremst auf Schnee besser als Pirelli, Continental und Goodyear - Netzwelt",
+    "summary": "15 Winterreifen im Test: Dieses No-Name-Modell bremst auf Schnee besser als Pirelli, Continental und Goodyear &nbsp;&nbsp; Netzwelt",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVUxzSjdmNmJMdUlrY3Zjb0xMX3ZNTkN4ampnZlZ0QVJEWVpjRHdfRlQ4b2NzLWdFOGpDUjgtN0JYclJwMlJqcHI0ODFSNkd5SzNZbnZrOTNrTkxBb3ZnLVlkSDlPNS1KSEg4UkpfSEltaDhwT0RneXdPSHlmNmdIaXFYNm9raHYxRzNtMGp1dnlidm5iU0VYVmhfSTlCSm1ZYzcxNVhjTkRuODBhZmJBS29JS2w2eFRDVEpZ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-26T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Test"
+    ],
+    "score": 200,
+    "category": "TIRE_TEST",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": true
+    },
+    "event_family": "continental|besser|bremst|dieses|goodyear|modell",
+    "event_id": "1b016daf90305c8404c39eda09d6567ed6101c5a",
+    "alternate_sources": []
+  },
+  {
     "title": "Bentley Continental GT im Test von 2003: 560 PS, britischer Luxus – und VW-Technik - Auto Motor und Sport",
     "summary": "Bentley Continental GT im Test von 2003: 560 PS, britischer Luxus – und VW-Technik &nbsp;&nbsp; Auto Motor und Sport",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTVOelNkbVpqLWxqNUJqX1M1TXlYWG8tUlJLYlNtVzZjbzlEN0FqV0ltR205S3l6cnF3SVBWelNnRTZZSm5UOVJxaDF1NzN5dTQ1Q0VUSldOS0NCVUlPV1F5T19oaGoxLVZaSXpxNTFaaXlpLUFHWEEwWXc4alBpTWpUS20xYXBZa05ROXRCTTVDY1RWZkM0aS1aRWN4SVZwVHdyMDFONDRxRG5EYi0tX28wcUdlQ0dfWnZDVEdBSWlWUQ?oc=5",
@@ -893,31 +848,6 @@
     },
     "event_family": "continental|bentley|britischer|luxus|motor|sport",
     "event_id": "f7305b2edcc80bf7af48723fe36173c82d5a2d32",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental wird Premiumsponsor der LaVita IBU Weltcups und Weltmeisterschaften Biathlon - Infront Sports & Media",
-    "summary": "Continental wird Premiumsponsor der LaVita IBU Weltcups und Weltmeisterschaften Biathlon &nbsp;&nbsp; Infront Sports & Media",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR3FaTUJmZGpBMVUwaDdvaUlhQ1FULUdUX21yRVVVb2NVaW54Q3BlZXNuYURSNmRPUk1kWktVVlhyREk3alY4MFFDbnpzRUJ5QlBIeWdQaUpzS1dfUFlrWmxmMHZBekJyRHJ1WTlaenZfTTF0TV85cjFkbDBId2dOclpQR3JLUTVaVUN3Q3RYSTN1TDg1alBnNDl4dWJhazNwTHfSAbIBQVVfeXFMTnVrZ1lTU3ZrWW0yanhqWWVmVmd0R2ZDck9Zb2NrTUtBNUVSY25LcjJiQWlPc08yY3ZqU192MU5LTFBHTmFHQXZ6Xy1ZZ2JpZ0VEWXBraEJTVW5PVTBvUGNweUk3UGFpbUdPTy1aQTJaOTJEU2FsYnNVVlVzOUo2dU16aGFacVR1Qm5ncXgxSkVtRXdCTG5EYXdhaHVqWXRpSUdzdmFiSEhOUGNGTkhrdlltdw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-14T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Innovation"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|biathlon|infront|lavita|media|premiumsponsor",
-    "event_id": "57b7e11b3f7c831a42c8aec6be998c468fa57ca1",
     "alternate_sources": []
   },
   {
@@ -1068,6 +998,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Lkw Reifen",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
@@ -1149,6 +1080,7 @@
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
+      "Continental Pkw Reifen",
       "Continental Korbach Mitarbeiter"
     ],
     "score": 150,
@@ -1217,73 +1149,6 @@
     },
     "event_family": "continental|eurotransport|flottenbetrieb|gefahrenem|kilometer|kosten",
     "event_id": "42462a995662d543edf5d805da857f6c3120fdd9",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Continental AG",
-    "summary": "Continental erreicht im CDP-Klimarating die Note „A“ &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TWxvbTZzSGpZbDJuLXc1VnU5bnRTVnBmdy1WSjhZS3U3TWdtSHc1YTA4RldCRkN2c09UQ1NhUVZuZDh2T0p4WHVuM3R3aW9EbEloTE4yYXFrTkdBdkhuTDJNamZiYXI4RUFqU25OaHVGOWljdFhXdm16MVBSUQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-08T08:19:35+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Fabrik Deutschland",
-      "Continental Reifen Technologie",
-      "Continental Nachhaltigkeit",
-      "Continental Korbach Werk Produktion",
-      "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
-      "Continental Korbach Standort",
-      "Continental Korbach Energie"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|erreicht|klimarating",
-    "event_id": "faf7fed68d4117d83b40a376469c002c89c8608c",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental verbessert sich im CDP-Klimarating auf Note „A“ - busplaner.de",
-    "summary": "Continental verbessert sich im CDP-Klimarating auf Note „A“ &nbsp;&nbsp; busplaner.de",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkZyOE9FRGVpNElZUVZYTldIelpnbWR1bFNuS1VjV01EWElnLTZPVEtLTnI3MEpTQ3ZaNnBsZUxhYWg0T25OVEhYeE5lazdQY2VWMmVZcWY1LUxuTkVINThRQlg2WVVTWmlkOGJlUzNha1NUSWRpRFVqb1kxQmNicmhNeGpKS1NmbUo1MFZBWDNxUVBOTi1QaFlPckdGaXVDYUE?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-08T09:12:00+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Test",
-      "Continental Reifen Innovation",
-      "Continental Nachhaltigkeit",
-      "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
-      "Continental Korbach Standort"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|busplaner|klimarating|verbessert",
-    "event_id": "93ae994db9260a71eb0edd0698401cc48d4c2c60",
     "alternate_sources": []
   },
   {
