@@ -34,6 +34,7 @@
     "published_at": "2026-11-23T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -375,7 +376,8 @@
     "published_at": "2026-11-02T08:00:00+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
-      "Continental Pkw Reifen"
+      "Continental Pkw Reifen",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -1160,7 +1162,8 @@
     "matched_queries": [
       "Continental Reifen neue Produktion",
       "Continental Nutzfahrzeugreifen",
-      "Continental Lkw Reifen"
+      "Continental Lkw Reifen",
+      "Continental Pkw Reifen"
     ],
     "score": 150,
     "category": "COMPANY",
