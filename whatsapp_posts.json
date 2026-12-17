@@ -7,7 +7,6 @@
     "published_at": "2026-12-14T15:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
@@ -455,9 +454,9 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
+      "Continental Reifen Neuheit",
       "Continental Nachhaltigkeit"
     ],
     "score": 200,
@@ -496,7 +495,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-09T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk"
     ],
     "score": 200,
@@ -529,8 +527,7 @@
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
-      "Continental Nachhaltigkeit",
-      "Continental Deutschland Werk Investition"
+      "Continental Nachhaltigkeit"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -562,7 +559,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-24T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen neue Produktion",
       "Continental Reifen Technologie"
     ],
     "score": 200,
@@ -710,6 +706,38 @@
     },
     "event_family": "continental|deutsch|investing|jefferies|michelin|pirelli",
     "event_id": "fc42eb2a7a7d55a1bb53a23affada3d993191897",
+    "alternate_sources": []
+  },
+  {
+    "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
+    "summary": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen &nbsp;&nbsp; Continental AG",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-17T07:44:54+00:00",
+    "matched_queries": [
+      "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
+      "Continental Mitarbeiter Werk",
+      "Continental Reifen Technologie",
+      "Continental Reifen Neuheit",
+      "Continental Nachhaltigkeit",
+      "Continental Deutschland Werk Investition"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|fahrt|skoda",
+    "event_id": "e8d4252d9776cfeebdbd0f5c2f3a4d8694370142",
     "alternate_sources": []
   },
   {
@@ -929,6 +957,57 @@
     "alternate_sources": []
   },
   {
+    "title": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere - Motorrad & Reisen",
+    "summary": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere &nbsp;&nbsp; Motorrad & Reisen",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWjFETFlwYjJpLXJYM2x3SHRJc0dqN0xLbDlqOXR4UThmSVZ4LTgwMTNOdHotRmUxZnpiWE9CUFlZMVJGOXQ4YXhtb0U5RlM2R2JFRy1rRlhNX0pJa1BsNGJQMmhwSElSUkt3ZEVMMlN5UEZVRzlGODJFallaU3pjU1lpT3hMNFpmc21iTkZVZGRvSHN4aFF5bU1RdWJWYUdUMVVkOEJXelJCRVc0YjJKQWRjNXh4NWtmN2pJdS13?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Neuheit"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|eicma|enfield|feiern|himalayan|motorrad",
+    "event_id": "5cca55f26c266b809db29e41f15e526cedeb41ac",
+    "alternate_sources": []
+  },
+  {
+    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
+    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHdvYTJJa21HdUZLUDN1ODNlZW5JcWF3UF9wd3M1bDYxYlduMDA2aTZpTzdoc2dZVXJxMzhsMW0tVTJvbEhEX2l2dFBVTzVtRzZlMGw2SW9LQ1c1R05CUmZUd2k2bDlkbG5VaG4wRDRwN1NvSjBST2stSS11RVk0UDJwWTc4bnotMmtyR3JCR2g5WWVNMEhSMjJwdTQ4OUN3Wmg5NdIBrAFBVV95cUxNR1QyNVI0R0NvT2VhREJFSFZqVm9DM2VWQWFuZzg1dnNnSlAwT3hmTDVlWVZnYXN4RHRRcEVJLTg5eGlEVGdwbmZQUUhXRzNybkc5SUJReWg2cDZaUFVNSnZHT0R2eDlYV1F2UVotNTRNTlVJSFkyN0I2OFRDcUpjcF9IYVhZN1g2Z3dhS3Q1cXk0NWlGQTdlS2JpenAtd2FnX2xvMXZsQkU4RTZJ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Neuheit",
+      "Continental Reifen Test"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|1000ps|enfield|royal|varianten",
+    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
+    "alternate_sources": []
+  },
+  {
     "title": "Continental erhöht Ausblick nach gutem dritten Quartal - Continental AG",
     "summary": "Continental erhöht Ausblick nach gutem dritten Quartal &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTWtmWVZrQU5oUnpnNjRZa19HU01vSVpXdFdUR2hYeFJzd1paQTU4Z05CTjMyQm9pSlkwVmFIbzBseDd2RGNLNU50RVRMOWpIcUxRVFJHM3R0RWFaNm4ycm0zMWIzYjZ4RnBSVjFtdVhGelFETWQxeVFLZUJScWRMN2ExOERUdkRNY3c?oc=5",
@@ -937,7 +1016,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen neue Produktion",
       "Continental Reifen Technologie",
       "Continental Lkw Reifen",
@@ -966,7 +1044,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Lkw Reifen",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
@@ -994,7 +1071,6 @@
     "published_at": "2026-11-16T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen"
     ],
@@ -1069,6 +1145,32 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental wird Partner des Deutschen Skiverbandes - Continental AG",
+    "summary": "Continental wird Partner des Deutschen Skiverbandes &nbsp;&nbsp; Continental AG",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHJJZFR1LXJXOHRZd2ZkNlhhTXMycm5aS0ltSjkyaTROOWJqZ0VXS3MyWWgzR1FWcFozS0FoUXNmSGhaWUthSU5qemd3ZUhYREx3bjdVSnNENjVKT3Fsb0RQMUNWRVRLcGRFblpkT0RHdlZ0N0paVUtfZ3NuLWJadE83aXVocDdoaEE?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-07T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutschen|partner|skiverbandes",
+    "event_id": "e7652083ff76a5fee7a87e11a93573feb7030e58",
+    "alternate_sources": []
+  },
+  {
     "title": "Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb - Eurotransport",
     "summary": "Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb &nbsp;&nbsp; Eurotransport",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeHR4QWNpNTcxczNldnBQbWpWRmFGTjBWQkUtT1YzYk04dHNnSU0tRTlUTlFJZV80cmNLN2FsS05LTm5pS2J5SERyaUZPWlpOekhTNkpZOEY1UHJkSHdfLUZiV3JpWkpTVGgwNmVXY0dpTi1zQTAybkZraFZWcW9vdEdKSXZ5WkVtNHZWZ0JoSmx2eGsyNDVROF9vYVZFQ21Yc2I1eEhuTTFIb3hSLW43M1FRTFBHeTQ?oc=5",
@@ -1102,7 +1204,6 @@
     "source": "news.google.com",
     "published_at": "2026-12-10T05:03:07+00:00",
     "matched_queries": [
-      "Continental Reifen neue Produktion",
       "Continental Nutzfahrzeugreifen",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen"
@@ -1130,7 +1231,6 @@
     "source": "news.google.com",
     "published_at": "2026-12-10T14:49:00+00:00",
     "matched_queries": [
-      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Nachhaltigkeit"
     ],
