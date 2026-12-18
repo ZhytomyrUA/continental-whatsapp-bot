@@ -10,6 +10,7 @@
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
       "Continental Korbach Produktion",
@@ -41,6 +42,8 @@
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
       "Continental Reifen Fabrik Deutschland",
+      "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
       "Continental Hannover Reifenwerk Produktion"
     ],
     "score": 1730,
@@ -60,29 +63,30 @@
     "alternate_sources": []
   },
   {
-    "title": "Continentals Reifenwerk Hefei: Ein neuer Maßstab für intelligente Fertigung und grüne Entwicklung in der chinesisch-deutschen Zusammenarbeit - 国际在线",
-    "summary": "Continentals Reifenwerk Hefei: Ein neuer Maßstab für intelligente Fertigung und grüne Entwicklung in der chinesisch-deutschen Zusammenarbeit &nbsp;&nbsp; 国际在线",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ldDAyMFBETk5vdTJUMU90SGdDaTdPeWZWSUctZmhnM0VQQlRfcEJoRVFBUm5Wa0ctNUpaYkYxZFJENWRZeDdtVks1cnUxaFZVdEptOElkaHRINDQ2akc2TWVFZw?oc=5",
+    "title": "Continental-Konzeptreifen unterstützt Effizienzrekord von VW - Gummibereifung",
+    "summary": "Continental-Konzeptreifen unterstützt Effizienzrekord von VW &nbsp;&nbsp; Gummibereifung",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHNiTDlhS2lEdGpTRDRqbW1aZl9rV3RuMG1pTU9EQmxhbXZrUVoyOFVFa3JEWWRvbjdPV0hla1paLUZwa1lxVHV1SmN4cnE0R1pYcWFjMkgwVGVVTDFsNmQ4MjdNWVlOTVdHT2FCWXg1YWNSekplNUp5eDFKSGUzbVNtLTBuUGF5SE1BSzN6c0I?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-10-28T19:52:00+00:00",
+    "published_at": "2026-10-20T07:00:00+00:00",
     "matched_queries": [
-      "Continental Mitarbeiter Werk",
-      "Continental Deutschland Reifenwerk Mitarbeiter"
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Lkw Reifen",
+      "Continental Pkw Reifen"
     ],
-    "score": 1700,
-    "category": "FACTORY_PRODUCTION",
+    "score": 200,
+    "category": "CONTINENTAL_TECHNOLOGY",
     "korbach_priority": false,
     "factory_evidence": {
       "location": false,
-      "factory_noun": true,
-      "action": true,
-      "nearby": true,
-      "title_factory": true,
-      "title_action": true,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|reifenwerk|chinesisch|continentals|deutschen|entwicklung|grune",
-    "event_id": "a77a8777d429ce40bfbe09a8db0c2bc4f1ff9091",
+    "event_family": "continental|konzeptreifen|effizienzrekord|gummibereifung|unterstutzt",
+    "event_id": "5b89c59051827110f81b81b84be3cfbd6e359207",
     "alternate_sources": []
   },
   {
@@ -289,7 +293,6 @@
       "Continental Reifen neue Produktion",
       "Continental Reifen Technologie",
       "Continental Reifen Test",
-      "Continental Korbach Produktion",
       "Continental Korbach Mitarbeiter",
       "Continental Korbach Standort"
     ],
@@ -345,9 +348,7 @@
     "source": "news.google.com",
     "published_at": "2026-10-27T07:00:00+00:00",
     "matched_queries": [
-      "Continental Lkw Reifen",
-      "Continental Pkw Reifen",
-      "Continental Motorsport Reifen"
+      "Continental Pkw Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -399,6 +400,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -451,6 +453,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -492,6 +495,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-09T08:00:00+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk"
     ],
     "score": 200,
@@ -584,7 +588,8 @@
     "published_at": "2026-12-03T10:07:38+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
-      "Continental Pkw Reifen"
+      "Continental Pkw Reifen",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -610,7 +615,8 @@
     "published_at": "2026-12-08T07:54:38+00:00",
     "matched_queries": [
       "Continental Nutzfahrzeugreifen",
-      "Continental Lkw Reifen"
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -686,7 +692,8 @@
     "source": "news.google.com",
     "published_at": "2026-12-14T12:17:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie"
+      "Continental Reifen Technologie",
+      "Continental Lkw Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -705,11 +712,11 @@
     "alternate_sources": []
   },
   {
-    "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
-    "summary": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
+    "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
+    "summary": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental &nbsp;&nbsp; Reifenpresse.de",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-17T07:44:54+00:00",
+    "published_at": "2026-12-17T13:18:24+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
@@ -733,9 +740,22 @@
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|fahrt|skoda",
+    "event_family": "continental|fahrt|reifenpresse|skoda",
     "event_id": "e8d4252d9776cfeebdbd0f5c2f3a4d8694370142",
-    "alternate_sources": []
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
+        "published_at": "2026-12-17T13:18:24+00:00"
+      },
+      {
+        "source": "news.google.com",
+        "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
+        "published_at": "2026-12-17T07:44:54+00:00"
+      }
+    ]
   },
   {
     "title": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt - Netzwelt",
@@ -1014,8 +1034,11 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen neue Produktion",
-      "Continental Reifen Technologie"
+      "Continental Reifen Technologie",
+      "Continental Lkw Reifen",
+      "Continental Pkw Reifen"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -1040,6 +1063,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Lkw Reifen",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
@@ -1066,7 +1090,9 @@
     "published_at": "2026-11-16T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Reifen Technologie"
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Technologie",
+      "Continental Pkw Reifen"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -1091,6 +1117,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-24T08:00:00+00:00",
     "matched_queries": [
+      "Continental Korbach Reifen Werk",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
@@ -1136,6 +1163,35 @@
     },
     "event_family": "continental|richtet|subregion|transnews",
     "event_id": "e9505bb47b8349a25e55f7fc0a7ab7ebfe8e2d22",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental wird Partner des Deutschen Skiverbandes - Continental AG",
+    "summary": "Continental wird Partner des Deutschen Skiverbandes &nbsp;&nbsp; Continental AG",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHJJZFR1LXJXOHRZd2ZkNlhhTXMycm5aS0ltSjkyaTROOWJqZ0VXS3MyWWgzR1FWcFozS0FoUXNmSGhaWUthSU5qemd3ZUhYREx3bjdVSnNENjVKT3Fsb0RQMUNWRVRLcGRFblpkT0RHdlZ0N0paVUtfZ3NuLWJadE83aXVocDdoaEE?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-07T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Technologie",
+      "Continental Pkw Reifen"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutschen|partner|skiverbandes",
+    "event_id": "e7652083ff76a5fee7a87e11a93573feb7030e58",
     "alternate_sources": []
   },
   {

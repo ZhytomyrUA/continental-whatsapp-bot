@@ -14,13 +14,13 @@ Continental steigert Gewinn trotz Umsatzrückgang &nbsp;&nbsp; Produktion Online
 🔗 https://news.google.com/rss/articles/CBMimgFBVV95cUxQMm9yc2Jmb2FVcV9OTjFqZGpUNmtrR1ZFcFBTSzIxZWRWT2FSbllLREExcndfYlUyWlVuQ05SdEY3X0F4SVNqaTZaWWhDZ1VlRU5JemtiWXJBTkZHYm8tQnFKSElIWjVWX1ZrUzJKb3FEMFdIRDV5MUpWVjN5QlR3TDVlX0Q0MW8xbGltTzFYVHdtcXpvMU9VS0tB?oc=5
 📅 2026-11-04T08:00:00+00:00
 
-3. [FACTORY_PRODUCTION] Continentals Reifenwerk Hefei: Ein neuer Maßstab für intelligente Fertigung und grüne Entwicklung in der chinesisch-deutschen Zusammenarbeit - 国际在线
+3. [CONTINENTAL_TECHNOLOGY] Continental-Konzeptreifen unterstützt Effizienzrekord von VW - Gummibereifung
 
-Continentals Reifenwerk Hefei: Ein neuer Maßstab für intelligente Fertigung und grüne Entwicklung in der chinesisch-deutschen Zusammenarbeit &nbsp;&nbsp; 国际在线
+Continental-Konzeptreifen unterstützt Effizienzrekord von VW &nbsp;&nbsp; Gummibereifung
 
 📰 Quelle: news.google.com
-🔗 https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ldDAyMFBETk5vdTJUMU90SGdDaTdPeWZWSUctZmhnM0VQQlRfcEJoRVFBUm5Wa0ctNUpaYkYxZFJENWRZeDdtVks1cnUxaFZVdEptOElkaHRINDQ2akc2TWVFZw?oc=5
-📅 2026-10-28T19:52:00+00:00
+🔗 https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHNiTDlhS2lEdGpTRDRqbW1aZl9rV3RuMG1pTU9EQmxhbXZrUVoyOFVFa3JEWWRvbjdPV0hla1paLUZwa1lxVHV1SmN4cnE0R1pYcWFjMkgwVGVVTDFsNmQ4MjdNWVlOTVdHT2FCWXg1YWNSekplNUp5eDFKSGUzbVNtLTBuUGF5SE1BSzN6c0I?oc=5
+📅 2026-10-20T07:00:00+00:00
 
 4. [CONTINENTAL_TECHNOLOGY] Continental zeigt sportliche Fahrzeuge und Reifentechnologie auf der Essen Motor Show 2026 - Continental AG
 
@@ -198,13 +198,13 @@ Continental ist Reifen-Top-Pick 2027 bei Jefferies – Pirelli hoch, Michelin ru
 🔗 https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ002VGxsRDA1LWM1QWF1QS05N3MzdTQydVlmWVBaTElBYU5xX1NlRmNsWXBIcXFlTVUxdFdzT2xXYzQtNFNUcVNrcEZtZXNHT0o3T3Eyd0tabzNrUERwNUZTTVlxMUpQZmhnNUMxX3Y2RmF6cUp0TWtZZE9scnByN2ZISGI2V3ZpN29ZZm5QUjBXX1NBbE1mQVdOTWNubkRjRGFIMnktMnBXMHZ4QWJ0dndfSW1OWHU3aGNHTkdkdnFsMUlkRzVNNTdJNEpFNEVN?oc=5
 📅 2026-12-14T12:17:00+00:00
 
-26. [CONTINENTAL_TIRE] Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG
+26. [CONTINENTAL_TIRE] Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de
 
-Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen &nbsp;&nbsp; Continental AG
+Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental &nbsp;&nbsp; Reifenpresse.de
 
 📰 Quelle: news.google.com
-🔗 https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5
-📅 2026-12-17T07:44:54+00:00
+🔗 https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5
+📅 2026-12-17T13:18:24+00:00
 
 27. [TIRE_TEST] 15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt - Netzwelt
 
@@ -326,7 +326,15 @@ Continental richtet die Subregion Alps neu aus &nbsp;&nbsp; TIR transNews
 🔗 https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFZRdDB3MGVVWWMtcUk3M3FudWlreVk4OVNCamUzOFZvZ25XWVlnOUM2TnlqbVJQN0lWSk5leW5xaGhMQ1p4bGE2bnFYN2lvdWdlVWVRZ0NLOURPcmdabFhzQldFNXg0d2tVOFNoV09zRzlVcEVaZ3ZLeWo3NzFoWi1IV3lzQ3RRT3MtTQ?oc=5
 📅 2026-11-27T08:00:00+00:00
 
-42. [COMPANY] Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb - Eurotransport
+42. [COMPANY] Continental wird Partner des Deutschen Skiverbandes - Continental AG
+
+Continental wird Partner des Deutschen Skiverbandes &nbsp;&nbsp; Continental AG
+
+📰 Quelle: news.google.com
+🔗 https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHJJZFR1LXJXOHRZd2ZkNlhhTXMycm5aS0ltSjkyaTROOWJqZ0VXS3MyWWgzR1FWcFozS0FoUXNmSGhaWUthSU5qemd3ZUhYREx3bjdVSnNENjVKT3Fsb0RQMUNWRVRLcGRFblpkT0RHdlZ0N0paVUtfZ3NuLWJadE83aXVocDdoaEE?oc=5
+📅 2026-12-07T08:00:00+00:00
+
+43. [COMPANY] Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb - Eurotransport
 
 Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb &nbsp;&nbsp; Eurotransport
 
@@ -334,7 +342,7 @@ Kosten pro gefahrenem Kilometer: Continental zum Flottenbetrieb &nbsp;&nbsp; Eur
 🔗 https://news.google.com/rss/articles/CBMitwFBVV95cUxPeHR4QWNpNTcxczNldnBQbWpWRmFGTjBWQkUtT1YzYk04dHNnSU0tRTlUTlFJZV80cmNLN2FsS05LTm5pS2J5SERyaUZPWlpOekhTNkpZOEY1UHJkSHdfLUZiV3JpWkpTVGgwNmVXY0dpTi1zQTAybkZraFZWcW9vdEdKSXZ5WkVtNHZWZ0JoSmx2eGsyNDVROF9vYVZFQ21Yc2I1eEhuTTFIb3hSLW43M1FRTFBHeTQ?oc=5
 📅 2026-12-07T13:47:46+00:00
 
-43. [COMPANY] Continental rückt Gesamtkosten pro Kilometer in den Fokus - TIR transNews
+44. [COMPANY] Continental rückt Gesamtkosten pro Kilometer in den Fokus - TIR transNews
 
 Continental rückt Gesamtkosten pro Kilometer in den Fokus &nbsp;&nbsp; TIR transNews
 
@@ -342,7 +350,7 @@ Continental rückt Gesamtkosten pro Kilometer in den Fokus &nbsp;&nbsp; TIR tran
 🔗 https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFc1NXY0cVBwNlAzT080eEliQ05fY3JZblAxaC1RV3dtWVF2dFZFaW5pN25nMWFsMmZyRHlSTVExcy1XenRzMTk2TnloYVFsTnhNWnQxOXJZY2Y0SVo3N1ZCcVpqNEJrMzQxREN5a3hZOVdScnh4SVU1TERVcE9Ta3RudnU0YVU3UDJOSWVwU1g5aDR6T0xJZFliNGs?oc=5
 📅 2026-12-10T05:03:07+00:00
 
-44. [COMPANY] Continental: Rallye nimmt Fahrt auf - finanzen.ch
+45. [COMPANY] Continental: Rallye nimmt Fahrt auf - finanzen.ch
 
 Continental: Rallye nimmt Fahrt auf &nbsp;&nbsp; finanzen.ch
 
