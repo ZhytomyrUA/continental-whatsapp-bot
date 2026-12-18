@@ -8,7 +8,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Nachhaltigkeit",
@@ -60,33 +59,6 @@
     },
     "event_family": "continental|produktion|gewinn|online|steigert|trotz|umsatzruckgang",
     "event_id": "1c3e44989c67b439f18b17587afe69c5fae90257",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental-Konzeptreifen unterstützt Effizienzrekord von VW - Gummibereifung",
-    "summary": "Continental-Konzeptreifen unterstützt Effizienzrekord von VW &nbsp;&nbsp; Gummibereifung",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcHNiTDlhS2lEdGpTRDRqbW1aZl9rV3RuMG1pTU9EQmxhbXZrUVoyOFVFa3JEWWRvbjdPV0hla1paLUZwa1lxVHV1SmN4cnE0R1pYcWFjMkgwVGVVTDFsNmQ4MjdNWVlOTVdHT2FCWXg1YWNSekplNUp5eDFKSGUzbVNtLTBuUGF5SE1BSzN6c0I?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-20T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Lkw Reifen",
-      "Continental Pkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|konzeptreifen|effizienzrekord|gummibereifung|unterstutzt",
-    "event_id": "5b89c59051827110f81b81b84be3cfbd6e359207",
     "alternate_sources": []
   },
   {
@@ -293,6 +265,7 @@
       "Continental Reifen neue Produktion",
       "Continental Reifen Technologie",
       "Continental Reifen Test",
+      "Continental Korbach Produktion",
       "Continental Korbach Mitarbeiter",
       "Continental Korbach Standort"
     ],
@@ -348,7 +321,10 @@
     "source": "news.google.com",
     "published_at": "2026-10-27T07:00:00+00:00",
     "matched_queries": [
-      "Continental Pkw Reifen"
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -612,7 +588,7 @@
     "summary": "Branche unter Druck: Continental bietet Antworten beim Lkw-Presseabend &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlk2ajRTa1pLbFY3UFdVSFZZbmtBTEg4QXFVQ0VweU1qZmNHcVVNTFdSb0k0X01UUVZLblRKMEt1ZlhGbUxBYjB5MndBc0F6NUxwMktIcGwzcWlCMEV5YVFPM3Fsb3ROcVlfRkZEa0g0M3drUjJPR0hQaWdHSlg4Z2ZSaExldjNvaS1RemRUNUZyZHB2SU5Rd3ItdVlPaHVSTThSck5CaE4?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-08T07:54:38+00:00",
+    "published_at": "2026-12-08T08:00:00+00:00",
     "matched_queries": [
       "Continental Nutzfahrzeugreifen",
       "Continental Lkw Reifen",
@@ -720,7 +696,6 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
