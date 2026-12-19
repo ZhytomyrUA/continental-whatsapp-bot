@@ -42,9 +42,11 @@
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
       "Continental Reifen Fabrik Deutschland",
+      "Continental Reifen neue Produktion",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen",
-      "Continental Hannover Reifenwerk Produktion"
+      "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 1730,
     "category": "FACTORY_PRODUCTION",
@@ -118,13 +120,13 @@
     "alternate_sources": []
   },
   {
-    "title": "Reifenhersteller - Continental hebt nach starkem Quartal Gewinnprognose an - Auto & Mobil - SZ.de - SZ.de",
-    "summary": "Reifenhersteller - Continental hebt nach starkem Quartal Gewinnprognose an - Auto & Mobil - SZ.de &nbsp;&nbsp; SZ.de",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa2UzUzgtMGFuRnF5SjAwWFU5WGZCRmVVQ3dpaU1weWs5WUJSbXFPMEZqai1uSU1HN0VrR3dOVFBnRWtNTjRGeUQ1WjBmOFR3ck53ZTgxSWw4QWhadjJZV216QkpGZjI1dnJGUjBYTDkzVDJyUHphczJka3kyZXNLa1FXZXd3S1l4cDlmUnBWbmxwNE5ZR0VlNURoVHJUME1tWmE3NEJlTXRzSEFRdHdoaGJpQmsyMTJORjFuZnhxcEFhM2xCcnd5NzlJRnhubEg5Y0lmaFQ4d1VaemhFWHFRdUhPVmdOWDJ4OGxV?oc=5",
+    "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - DIE ZEIT",
+    "summary": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; DIE ZEIT",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlBNajhOamdaejhjcGZaT0FmSGcyakNxbktiV2hhYVVNUnNFUWRwWU13Sm9GeUc3aS1MMVVWcWIwb29jSEt4V0RoYzVPSDVvSHg2azduYnRsUFVuY1pMUE8zWGUzOURsRHAzN2FYWFZHbDlld3V4QlpqSTdwVWZNdWpndE1UbDJOcnFpbHFUNjBKcEcxaWc?oc=5",
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Hannover Reifenwerk Produktion"
+      "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 280,
     "category": "CONTINENTAL_TIRE",
@@ -138,42 +140,16 @@
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|gewinnprognose|mobil|quartal|reifenhersteller|starkem",
-    "event_id": "e7a1cadafc9ff4c7494ae2c3e9becf48835c01c7",
+    "event_family": "continental|gewinnprognose|quartal|reifenhersteller|starkem",
+    "event_id": "3fe938f5bd33202caa011fb1e5000ec048508992",
     "alternate_sources": [
       {
         "source": "news.google.com",
-        "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - DIE ZEIT",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlBNajhOamdaejhjcGZaT0FmSGcyakNxbktiV2hhYVVNUnNFUWRwWU13Sm9GeUc3aS1MMVVWcWIwb29jSEt4V0RoYzVPSDVvSHg2azduYnRsUFVuY1pMUE8zWGUzOURsRHAzN2FYWFZHbDlld3V4QlpqSTdwVWZNdWpndE1UbDJOcnFpbHFUNjBKcEcxaWc?oc=5",
+        "title": "Continental hebt nach starkem Quartal Gewinnprognose an - Hamburger Abendblatt",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONktGSmJMaTBTMlhpRFZkUzJhNEdnNEp4bF9ZVnVvS2hjNmJ0N3lHZi1mYWNaanBfS2pFcVBSbDFsOXRKbHB0eWlDUF90bTdmVHNCVm9TQmZXbXBYSzkxTFQ5MXlhN1kza0Z3TG53eDdaNGQzTmJHQ0FYVTktSzVUWEJtanltenFVZVNMRFBIUTAyclEyd2YtYkw3TVQ5SW5NTzVLQUtRWWtmVGk2dXlnaVlxbFU5MEJp?oc=5",
         "published_at": "2026-11-04T08:00:00+00:00"
       }
     ]
-  },
-  {
-    "title": "109,95 Euro für Reifen und Pogi-Figur: Continentals neue Sammleredition - Rennrad-News",
-    "summary": "109,95 Euro für Reifen und Pogi-Figur: Continentals neue Sammleredition &nbsp;&nbsp; Rennrad-News",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdTBzSGJFNjZ2S3FwTEVVNE9iYjYzMDVBN2RhaFpsejMtZ1J0em82MXhzWDBHWTBYSHcxVHhxcGNlNHVRMk1HMXdvdU1hcW1LdFBvM29KY2pQY1ptRUktb2dva1FnRzNGZ3l5STgzWXNyY0lnY0E2Zkk5Xy0tcDA?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-20T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie",
-      "Continental Reifen Test"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|continentals|figur|rennrad|sammleredition",
-    "event_id": "263c4307830186d5c4dc33d978db048c6943801c",
-    "alternate_sources": []
   },
   {
     "title": "Continental und Pogačar bringen limitierte Reifen-Edition auf den Markt - sportsbusiness.at",
@@ -295,6 +271,7 @@
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -348,8 +325,9 @@
     "source": "news.google.com",
     "published_at": "2026-11-02T08:00:00+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
-      "Continental Pkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -366,31 +344,6 @@
     },
     "event_family": "continental|biathlon|internationalen|partner|reifenpresse|union",
     "event_id": "5d12d46121cac7d262c761689a0e49a68a5d5aea",
-    "alternate_sources": []
-  },
-  {
-    "title": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts - Reifenpresse.de",
-    "summary": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts &nbsp;&nbsp; Reifenpresse.de",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFBMWWotZG1DY3Y1bUhxenc5QTc5VmZPTGJGV2pQb3kzOW9FTl9vUzlSaS1Dc28td0toRW9RaGZMejFDSHZjVFN2aW5Wb1NOZ1pEdGpfYTVmX3lGWng3R1JDMDZxUWFjZkJQbXY0OEVUTWt0VGo1M3J5Wl96N2VmUUExSkR4MFNveTZWLU9heS0tWUlUZldRZDU5NExWWkFJNnF1ZVd2LVg?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-04T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Lkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|ertragsfundament|region|reifengeschafts|reifenpresse",
-    "event_id": "6e24aac54e4c94a3d19d36d59877404f628ca6b4",
     "alternate_sources": []
   },
   {
@@ -758,15 +711,11 @@
     "source": "news.google.com",
     "published_at": "2026-12-17T13:18:24+00:00",
     "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
-      "Continental Reifen Neuheit",
-      "Continental Nachhaltigkeit",
-      "Continental Deutschland Werk Investition"
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -781,21 +730,8 @@
       "generic_product": false
     },
     "event_family": "continental|fahrt|reifenpresse|skoda",
-    "event_id": "e8d4252d9776cfeebdbd0f5c2f3a4d8694370142",
-    "alternate_sources": [
-      {
-        "source": "news.google.com",
-        "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
-        "published_at": "2026-12-17T13:18:24+00:00"
-      },
-      {
-        "source": "news.google.com",
-        "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
-        "published_at": "2026-12-17T07:44:54+00:00"
-      }
-    ]
+    "event_id": "d13fdd405b8ecacfca761fd4909a58653be3912b",
+    "alternate_sources": []
   },
   {
     "title": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt - Netzwelt",
@@ -932,59 +868,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental präsentiert Collector’s Edition des Grand Prix 5000 S TR in Zusammenarbeit mit Tadej Pogačar - Continental AG",
-    "summary": "Continental präsentiert Collector’s Edition des Grand Prix 5000 S TR in Zusammenarbeit mit Tadej Pogačar &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNFhUMjV3VW5mR0pUdlp0U0ctZW1lOFVQVlhPQl9HX1h1anEyTFFuUDEwSEF0NWN1UXZOSENmN1NnQUFlbEVlTEY0RDV2R0hwSUdpemR0MGJsaEo4T1ZlWC0wMGVvT3RRMEx6RmtPZFM5cHNXcTlYVVpMZFdtMUJnS09yQzloM1pDT3FWaUtsbTlMU1F6cUNJMQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-20T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
-      "Continental Reifen Neuheit"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|collector|edition|grand|pogacar|prasentiert",
-    "event_id": "fe472f49722d0a2e04b2b54e6d46cc9a5313ab00",
-    "alternate_sources": []
-  },
-  {
-    "title": "Was es mit Continental, Tadej Pogačar und einer exklusiven Figur auf sich hat - BikeX",
-    "summary": "Was es mit Continental, Tadej Pogačar und einer exklusiven Figur auf sich hat &nbsp;&nbsp; BikeX",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjB0Z2thSGNHZlVnaHZxNV83dTAxYVhiSkczdmlBTEFqd1lmNXRzVWJCbHJ3ejRHc0NPNTZtdldVVnlIVmllM1BaT20tZmt6Ym5ha1VKUTctRmRCeC1zS0pnUE9DM2hoaEdRQk9nWWZVNW5kZ0Q1VWQ5VXh1d0hYLWVlREgzb01xUmJ1RnFKNl9aZllxbEdiaU5KZkQwYy00RzB0UHZYSVdMbjJLMkVpTUt3?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-20T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Test"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|bikex|exklusiven|figur|pogacar|tadej",
-    "event_id": "e53438c1c826d16b7299073ad0316de00eae7bdd",
-    "alternate_sources": []
-  },
-  {
     "title": "Der neue ContiTrailAttack 4: 90 % Straße. 10 % Gelände. 100 % Entdeckergeist. - Continental AG",
     "summary": "Der neue ContiTrailAttack 4: 90 % Straße. 10 % Gelände. 100 % Entdeckergeist. &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS3lkbkp2Vktlazdob1diZzBUQk5YV3BSRFd2UHNqWXhqZUFYMkdTY2J4QWNDN3RXcG43dnVnM2xoTll2a2IwUFgyZkozQTFjSU1OS3VUalVQejNRMTFxdFlQbEhtMVEwZUpWM2pQaVU4MVloWjg1NHVqb0xEUnZMNXl0eFdqYThUVW90QmF3?oc=5",
@@ -1106,7 +989,6 @@
     "published_at": "2026-11-16T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen"
     ],
@@ -1216,12 +1098,18 @@
     "published_at": "2026-12-08T08:19:35+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen neue Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
+      "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
-      "Continental Korbach Standort"
+      "Continental Korbach Produktion",
+      "Continental Korbach Mitarbeiter",
+      "Continental Korbach Standort",
+      "Continental Korbach Energie"
     ],
     "score": 150,
     "category": "COMPANY",
