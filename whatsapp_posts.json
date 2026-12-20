@@ -74,6 +74,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
       "Continental Pkw Reifen"
@@ -92,6 +93,31 @@
     },
     "event_family": "continental|essen|fahrzeuge|motor|reifentechnologie|sportliche",
     "event_id": "73a1208b22d992e625e5eaeee767a761f7cac6c4",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental Aerospace Technologies übernimmt Western Skyways, Anbieter von Triebwerksüberholungen in Colorado - Avi-Go",
+    "summary": "Continental Aerospace Technologies übernimmt Western Skyways, Anbieter von Triebwerksüberholungen in Colorado &nbsp;&nbsp; Avi-Go",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ocjFldk96Y2RLY0RIY3AxdzZvaEdpTGtjdm9jUGY5c25QMzMzNDJjYnIwM01UbFdsWkl6OFlod3ZYME1ZcGtEb3R6c1hMSThBa3VJLUhuMW5YRGNwY0xRbzBsQ2U0N3FpMkh2SHp4anc4Zy1ORVF2OU5BTkUzdw?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-30T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 150,
+    "category": "CONTINENTAL_TECHNOLOGY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aerospace|anbieter|colorado|skyways|technologies",
+    "event_id": "70aa59c213c143e6087ec4b9fdc62d29dc8224cb",
     "alternate_sources": []
   },
   {
@@ -150,31 +176,6 @@
         "published_at": "2026-11-04T08:00:00+00:00"
       }
     ]
-  },
-  {
-    "title": "Continental und Pogačar bringen limitierte Reifen-Edition auf den Markt - sportsbusiness.at",
-    "summary": "Continental und Pogačar bringen limitierte Reifen-Edition auf den Markt &nbsp;&nbsp; sportsbusiness.at",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTmtheUg3ZUJ5d2ZmUU11cFVUOHhzUUF6TVlDbkk3S1EzU3pfc2tKRjJpQ0RlZV9aaU5Xc3lpa213YjZRSHF5V012cnJYS1lEcVNzVkpoRkNaeVhPQkhPUERYWERNX0pGTTFhM01NRV92SlM3UGlMeUMyaGl3ZFZfMk9KeFUxS0c2UHhCXzRZU3VMNThObVBOWGNKdVgwdXM?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-21T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|bringen|edition|limitierte|markt|pogacar",
-    "event_id": "aa8945a1046f7962a552532b91d4f37e707e8c2e",
-    "alternate_sources": []
   },
   {
     "title": "Continental-Manager Goudswaard: \"Jeder Reifen ist ein Kompromiss\" - autohaus.de",
@@ -326,7 +327,6 @@
     "published_at": "2026-11-02T08:00:00+00:00",
     "matched_queries": [
       "Continental Mitarbeiter Werk",
-      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -343,6 +343,31 @@
     },
     "event_family": "continental|biathlon|internationalen|partner|reifenpresse|union",
     "event_id": "5d12d46121cac7d262c761689a0e49a68a5d5aea",
+    "alternate_sources": []
+  },
+  {
+    "title": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts - Reifenpresse.de",
+    "summary": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts &nbsp;&nbsp; Reifenpresse.de",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFBMWWotZG1DY3Y1bUhxenc5QTc5VmZPTGJGV2pQb3kzOW9FTl9vUzlSaS1Dc28td0toRW9RaGZMejFDSHZjVFN2aW5Wb1NOZ1pEdGpfYTVmX3lGWng3R1JDMDZxUWFjZkJQbXY0OEVUTWt0VGo1M3J5Wl96N2VmUUExSkR4MFNveTZWLU9heS0tWUlUZldRZDU5NExWWkFJNnF1ZVd2LVg?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Lkw Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|ertragsfundament|region|reifengeschafts|reifenpresse",
+    "event_id": "6e24aac54e4c94a3d19d36d59877404f628ca6b4",
     "alternate_sources": []
   },
   {
@@ -512,7 +537,7 @@
     "summary": "Continental: Kriegt der Reifenhersteller die Kurve? &nbsp;&nbsp; Investor-Verlag",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnlOeVVJX3ZlYmY2b2Y4Q3ZzeFVzU296dzNDanlHMlV2MU9lV09CRlBwZlhGRzR0d1ZqdFFiNlppVlQ4OUQ4UVg0b0JVSDBNdWVYbnpjT25YUmo5SUlQZTFFcnh3dHlSOWY1M0NPTWlEQ0ZNVnNlOEZQS0szelUyN2NJSE5YZG5DcVBvRWl5Sm0tZ1ZubUV3bzUydjlSbG14ZGoyYU0tYVFIak9GUXlRanAwemxsR25Hb1NDRGUtRzlxWG9nTnlBOUJiaWhmVFl2?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-11-25T10:50:24+00:00",
+    "published_at": "2026-11-25T08:00:00+00:00",
     "matched_queries": [
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
@@ -704,6 +729,32 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental ist Reifen-Top-Pick 2027 bei Jefferies – Pirelli hoch, Michelin runter - Investing.com Deutsch",
+    "summary": "Continental ist Reifen-Top-Pick 2027 bei Jefferies – Pirelli hoch, Michelin runter &nbsp;&nbsp; Investing.com Deutsch",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ002VGxsRDA1LWM1QWF1QS05N3MzdTQydVlmWVBaTElBYU5xX1NlRmNsWXBIcXFlTVUxdFdzT2xXYzQtNFNUcVNrcEZtZXNHT0o3T3Eyd0tabzNrUERwNUZTTVlxMUpQZmhnNUMxX3Y2RmF6cUp0TWtZZE9scnByN2ZISGI2V3ZpN29ZZm5QUjBXX1NBbE1mQVdOTWNubkRjRGFIMnktMnBXMHZ4QWJ0dndfSW1OWHU3aGNHTkdkdnFsMUlkRzVNNTdJNEpFNEVN?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-14T12:17:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie",
+      "Continental Lkw Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutsch|investing|jefferies|michelin|pirelli",
+    "event_id": "fc42eb2a7a7d55a1bb53a23affada3d993191897",
+    "alternate_sources": []
+  },
+  {
     "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
     "summary": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
@@ -755,32 +806,6 @@
     },
     "event_family": "continental|entwicklung|foro3d|forschung|investiert|pfund",
     "event_id": "f8531a93a69c9a09efe30c422353f5b158baab05",
-    "alternate_sources": []
-  },
-  {
-    "title": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt - Netzwelt",
-    "summary": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt &nbsp;&nbsp; Netzwelt",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTRwdFNkN09hWXYzTWJVY3V0UWoyQWNGSVlQYl9aa25QWXZlaHBqeW96QnFsMUZqN1RKQmlpSGktajdyM3JWZU5xRmhjU2FfczFNd0t3UU1DYXltcExzYnhYaURJWDV5bGY2YjBCSVJkNC1ET21QLWtwRUpIRW9ET2VxRmZhZTA4Z01aY2FwdlJ2Z2VqdzhGcy1GNmxURlc1VktYbWpQbDF5UQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-21T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Test",
-      "Continental Nachhaltigkeit"
-    ],
-    "score": 200,
-    "category": "TIRE_TEST",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": true
-    },
-    "event_family": "continental|goodyear|hinter|lasst|michelin|netzwelt",
-    "event_id": "0de23758a6d8b724b35500f2931f74a74ec86cfc",
     "alternate_sources": []
   },
   {
