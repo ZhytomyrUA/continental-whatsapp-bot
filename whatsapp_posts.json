@@ -325,7 +325,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-02T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
@@ -423,7 +422,8 @@
     "published_at": "2026-11-09T05:22:57+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk"
+      "Continental Mitarbeiter Werk",
+      "Continental Reifen Technologie"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -505,6 +505,31 @@
     },
     "event_family": "continental|ntg24|richtigen",
     "event_id": "ba719e697d05553819f81902f72223acf9d3e3e4",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental: Kriegt der Reifenhersteller die Kurve? - Investor-Verlag",
+    "summary": "Continental: Kriegt der Reifenhersteller die Kurve? &nbsp;&nbsp; Investor-Verlag",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnlOeVVJX3ZlYmY2b2Y4Q3ZzeFVzU296dzNDanlHMlV2MU9lV09CRlBwZlhGRzR0d1ZqdFFiNlppVlQ4OUQ4UVg0b0JVSDBNdWVYbnpjT25YUmo5SUlQZTFFcnh3dHlSOWY1M0NPTWlEQ0ZNVnNlOEZQS0szelUyN2NJSE5YZG5DcVBvRWl5Sm0tZ1ZubUV3bzUydjlSbG14ZGoyYU0tYVFIak9GUXlRanAwemxsR25Hb1NDRGUtRzlxWG9nTnlBOUJiaWhmVFl2?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-25T10:50:24+00:00",
+    "matched_queries": [
+      "Continental Deutschland Reifenwerk Mitarbeiter"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|investor|kriegt|kurve|reifenhersteller|verlag",
+    "event_id": "d2ff5e06d6d1d559a49c7d758bfc10d317ba48bb",
     "alternate_sources": []
   },
   {
@@ -708,6 +733,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental investiert 2025 300 Millionen Pfund in die Reifen-Forschung und -Entwicklung - Foro3D",
+    "summary": "Continental investiert 2025 300 Millionen Pfund in die Reifen-Forschung und -Entwicklung &nbsp;&nbsp; Foro3D",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQl9CWjRBaTZocFlDT1dPZV90MVdnNlc1Y09wVnFvVkdQakd2c1JucjB1YzNhTktjenBPdU1uRUZmZ1R4ZVk1c1pIYWZnTUZ1R1d5d0lkNGh6NnJMZTFiSjlGaDAtREFZWVdPRUVwdUw3ZVljUzhlN2xuLU1UQ3JtTG13OHpOODlVNk9Zcm02OXotYTd4WmMzOWd2WXVRNGplMFZuNDVHQXgzcjJ2OWp1UWhn?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Neuheit"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|entwicklung|foro3d|forschung|investiert|pfund",
+    "event_id": "f8531a93a69c9a09efe30c422353f5b158baab05",
+    "alternate_sources": []
+  },
+  {
     "title": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt - Netzwelt",
     "summary": "15 Winterreifen im Test: Warum Pirelli Michelin, Goodyear und Continental hinter sich lässt &nbsp;&nbsp; Netzwelt",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTRwdFNkN09hWXYzTWJVY3V0UWoyQWNGSVlQYl9aa25QWXZlaHBqeW96QnFsMUZqN1RKQmlpSGktajdyM3JWZU5xRmhjU2FfczFNd0t3UU1DYXltcExzYnhYaURJWDV5bGY2YjBCSVJkNC1ET21QLWtwRUpIRW9ET2VxRmZhZTA4Z01aY2FwdlJ2Z2VqdzhGcy1GNmxURlc1VktYbWpQbDF5UQ?oc=5",
@@ -740,8 +790,7 @@
     "source": "news.google.com",
     "published_at": "2026-10-22T07:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Test",
-      "Continental Pkw Reifen"
+      "Continental Reifen Test"
     ],
     "score": 200,
     "category": "TIRE_TEST",
@@ -963,6 +1012,7 @@
     "published_at": "2026-11-16T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen"
     ],
@@ -1106,7 +1156,7 @@
     "summary": "Continental rückt Gesamtkosten pro Kilometer in den Fokus &nbsp;&nbsp; TIR transNews",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFc1NXY0cVBwNlAzT080eEliQ05fY3JZblAxaC1RV3dtWVF2dFZFaW5pN25nMWFsMmZyRHlSTVExcy1XenRzMTk2TnloYVFsTnhNWnQxOXJZY2Y0SVo3N1ZCcVpqNEJrMzQxREN5a3hZOVdScnh4SVU1TERVcE9Ta3RudnU0YVU3UDJOSWVwU1g5aDR6T0xJZFliNGs?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-10T05:03:07+00:00",
+    "published_at": "2026-12-10T08:00:00+00:00",
     "matched_queries": [
       "Continental Reifen neue Produktion",
       "Continental Nutzfahrzeugreifen",
@@ -1152,6 +1202,31 @@
     },
     "event_family": "continental|fahrt|finanzen|nimmt|rallye",
     "event_id": "5c22d8762e67a299bc8252a69c6e13a35aa92d05",
+    "alternate_sources": []
+  },
+  {
+    "title": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover - HAZ",
+    "summary": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover &nbsp;&nbsp; HAZ",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQkRnZDhHdTlpNUZfeTlxSHhKd2t4SHY2N3FDUkRTZ1VJTlV6SEdBaG94NUJ4c2RVNi15bzJkclJkU2dUb0Q4NHRPUjEyd3Q5bWxjMDQ3SVM5VFZQNkZUNHViZUNZX2ZUX2pMYzhZM21EZkNJZDJBYWUyU0hyRVZINW44N2FJNVdVSV9HVUUyRGRxc21iZlNnSFMwT1BMMV9maEpheU1SdllRZHJfUy1LQl9FemlMZnlhOTM5R2ZDU29rU0tRZTNGZW1wZFV0a0lIRjlN0gHvAUFVX3lxTFBHY2tvQkRhMHc0S0tBSHRKS1lsRDJHYms3R1Mwb3k1ZWRZbW1vU1JCZUZoYnc3M3NhUEF0LWF5bkNVMmlPbHJYY3BBWXZ5N3RPOWpPOVJVd3NVWmVQVjlDMWJacy1oODJQX3dfRm8xOExpU1M2MU5EUlVMYWpBa0JiMGlEREpNOHVveS16SGV5NkhCVC10Tkd4bE9UblZKWEcyQk9XZkJjU2lyajRkazU1WV9nSkg0d3BvX2cwUEwzdGNMYVZUVTVZYlBKejNYUXlhWFBoUWFjbTJ4amZCZXN4TnQ0bHl5MWRSUEwzaGdn?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-19T10:37:27+00:00",
+    "matched_queries": [
+      "Continental Stöcken Werk Produktion"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|beendet|contitech|hannover|tochter|verwaltungsabbau",
+    "event_id": "be67f1d05636afa1ebd7d0fb816ed0f5ce0d0e80",
     "alternate_sources": []
   }
 ]
