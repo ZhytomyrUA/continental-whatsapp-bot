@@ -12,11 +12,13 @@
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Nachhaltigkeit",
+      "Continental Korbach Werk Produktion",
+      "Continental Korbach Produktion",
       "Continental Korbach Mitarbeiter",
       "Continental Korbach Standort",
       "Continental Korbach Energie"
     ],
-    "score": 2600,
+    "score": 2900,
     "category": "KORBACH_FACTORY",
     "korbach_priority": true,
     "factory_evidence": {
@@ -41,7 +43,6 @@
     "matched_queries": [
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen neue Produktion",
-      "Continental Lkw Reifen",
       "Continental Pkw Reifen",
       "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
@@ -176,35 +177,6 @@
     ]
   },
   {
-    "title": "Continental-Manager Goudswaard: \"Jeder Reifen ist ein Kompromiss\" - autohaus.de",
-    "summary": "Continental-Manager Goudswaard: \"Jeder Reifen ist ein Kompromiss\" &nbsp;&nbsp; autohaus.de",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOdE9QMnc4VnIxWHpBZUNQeW1PNjJyNmJ5SmNQdThRN0xFWG00RUJlalBPMmtLVjIzVHJYVnY1WGhoTXFka21GVWtZZlMzY0l4VF9SMm9BdkxtaUJrNUhLNnMwdHBXQWlheUdCdnhtenh5Q1pRQTRfYmpEVm5KMk5LWTdMbWRzUy1EenNwellxVWM0Y09IUWY0OE1WLU8ydW1PaURuNDZucGJQUFpGYWRSV3NCTFlSZ1k4dDA0QXl5SFR0LVAyWWFQUVhsMlRKX0NVQkdfMVFoRmZwc1QydjRUMjBwVlBlaEh0N0puMUZqMU1EdzZ1VTJhMDVzaVZaOW8?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-22T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
-      "Continental Lkw Reifen",
-      "Continental Pkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|autohaus|goudswaard|jeder|kompromiss|manager",
-    "event_id": "1d2fcc72733b711ee9170daac5cc95c981d669ce",
-    "alternate_sources": []
-  },
-  {
     "title": "Barum, Kleber und Co.: Diese günstigen Reifenmarken gehören zu Continental, Michelin und Bridgestone - Netzwelt",
     "summary": "Barum, Kleber und Co.: Diese günstigen Reifenmarken gehören zu Continental, Michelin und Bridgestone &nbsp;&nbsp; Netzwelt",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbzJpTzVXaklHRDFPZVhGazJuaDlCM0U2R1A4NjhUX3daNnUxcTJpV21ZNDljUk5PNWptMDFBaVFVVEpZOWhnaXZXeFlzUnJMVFlIcXNxcFZOMDlldnRLQlZySzE5d3hRSFk5a1hWakJ4R1k2aGJEbHJYaDJBcUF6RkxXb3lPbW1zTVk5WUhmOWpQV1A0QVJpMFAxNnhMR1oxMEtoYTM1ZDc5dU13WjM3T2cxM3dFUlE0UWs3eGpHRQ?oc=5",
@@ -268,7 +240,8 @@
     "published_at": "2026-10-27T07:00:00+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk"
+      "Continental Mitarbeiter Werk",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -295,7 +268,8 @@
     "matched_queries": [
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
-      "Continental Reifen Test"
+      "Continental Reifen Test",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -320,7 +294,8 @@
     "source": "news.google.com",
     "published_at": "2026-11-02T08:00:00+00:00",
     "matched_queries": [
-      "Continental Mitarbeiter Werk"
+      "Continental Mitarbeiter Werk",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -345,7 +320,8 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Lkw Reifen"
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -397,6 +373,8 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -802,31 +780,6 @@
     "alternate_sources": []
   },
   {
-    "title": "12 Ganzjahresreifen im Test: Warum Continental Pirelli und Bridgestone hinter sich lässt - Netzwelt",
-    "summary": "12 Ganzjahresreifen im Test: Warum Continental Pirelli und Bridgestone hinter sich lässt &nbsp;&nbsp; Netzwelt",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmVFOFpKZ0p0YWhZM2YwS0t6MjhrVGpuVVJYVWxUNms0ODVobUk4S3BFY1V2Uktrbl92X19vLVJmVU44d1hqYXFqRmZRMnIybjBreWZCVzZhY0NpUlN2cjQ4LW9BazNFRW43UDNzT1pqQUFsQ3ZJUW1TQ0lQSDZ0dmRvOGRJR1RtMGlveUZRT2hCU0JQYUdKOWJOel91djYtSzRIbkVMaw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-22T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Test"
-    ],
-    "score": 200,
-    "category": "TIRE_TEST",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": true
-    },
-    "event_family": "continental|ganzjahresreifen|bridgestone|hinter|lasst|netzwelt",
-    "event_id": "47af02bd15c195eacfaf61e85fbc26b7ef059437",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental WinterContact TS 870 P ist Testsieger im großen Winterreifentest von AUTO BILD - Continental AG",
     "summary": "Continental WinterContact TS 870 P ist Testsieger im großen Winterreifentest von AUTO BILD &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlc3aFdocmpIeDNETnZQSnFQVDloZTJpeTM2SU1QYWxkUjhIQnJIWFRQaHZoNGk4Sm40dVAzOHVBZGRiTWwtVW54NjYxaTdmdllocVRJWDhSMkVGaHk2REFidm1venJHQi1RRmJzU3FGN1hhWEV6MTRFcmxBQVJ6VGs3ZHo?oc=5",
@@ -918,7 +871,8 @@
       "Continental Korbach Reifen Werk",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
-      "Continental Reifen Neuheit"
+      "Continental Reifen Neuheit",
+      "Continental Motorsport Reifen"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -934,31 +888,6 @@
     },
     "event_family": "continental|contitrailattack|entdeckergeist|gelande|straße",
     "event_id": "0e01f2a1c641797faa7374e4987f56b684ba6830",
-    "alternate_sources": []
-  },
-  {
-    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
-    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXZpRkFJaDJzdkFFRkFVNUdxWkRkc1NaNTY5ektQTlRoQVNuODNENG1LTXdoaTR1QkJSb3dWR21JOFlZWnVmZVBjT0xfbFh4S2huTkIwMDVOMXljUFpBYUJzaG5sX0Z5eDR1ajd4dFA1Vy1aT2txaldIUUdiMlpOWkptN0tGaF9XTzQtejMwNVZhRjBIa0kwMDNlNU1JTTlzSjBqU9IBrAFBVV95cUxQeUtndFktSlR4d1loUmJoc1kzMnAyRl9tMG12cGVKcHdIeTZvRE9WRDRpbENrUW9WSEVGT3ZmVVIyV1NFN3Y2emhLekxZNlB1b095a3Vlc1dDU3M1ejgtLUo5cGR3Y09WUEFZNmhiUnRaNzI2aDlpNUtja2VGU0NzcEd6NXJTQ05xZ3FWZzRQRHZybnlQNUZOTEhZLXBUUWlyaE9MQUg3SC1fdzVE?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-03T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Neuheit"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|1000ps|enfield|royal|varianten",
-    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
     "alternate_sources": []
   },
   {
@@ -1052,8 +981,6 @@
     "published_at": "2026-11-16T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Technologie",
       "Continental Pkw Reifen"
     ],
     "score": 150,
