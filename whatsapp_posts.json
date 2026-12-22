@@ -160,7 +160,8 @@
     "source": "news.google.com",
     "published_at": "2026-10-26T07:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Test"
+      "Continental Reifen Test",
+      "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -187,6 +188,7 @@
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -260,6 +262,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental hebt Jahresprognose nach starkem Reifengeschäft an - PROFI Werkstatt",
+    "summary": "Continental hebt Jahresprognose nach starkem Reifengeschäft an &nbsp;&nbsp; PROFI Werkstatt",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGlWZ2FaSy1qdGZwV3VJR2NtQ3IyMjMwX2hOdThhS0pQaExhYUVRN3JSV1pQc3lQMi1ob3dsUTNYSlhieFNVb0FuSE8yU2owT1ZkdzBOWkFZT1NuenIzaEc2SnphN2xvNk9RYWlsUTFTYnEzYnRlMkdZb3Q5VkM0a2xTWkdNZTd5Q3BpUm5ZWmtnNks2bU1ORWh1VTVMZHoxVnlWZFRyc2QxdlYxaGRFbmdR?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Innovation"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|jahresprognose|profi|reifengeschaft|starkem|werkstatt",
+    "event_id": "771a459ed1243451306e398529a23cc23a1030a1",
+    "alternate_sources": []
+  },
+  {
     "title": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts - Reifenpresse.de",
     "summary": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFBMWWotZG1DY3Y1bUhxenc5QTc5VmZPTGJGV2pQb3kzOW9FTl9vUzlSaS1Dc28td0toRW9RaGZMejFDSHZjVFN2aW5Wb1NOZ1pEdGpfYTVmX3lGWng3R1JDMDZxUWFjZkJQbXY0OEVUTWt0VGo1M3J5Wl96N2VmUUExSkR4MFNveTZWLU9heS0tWUlUZldRZDU5NExWWkFJNnF1ZVd2LVg?oc=5",
@@ -286,6 +313,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus - Automobilwoche",
+    "summary": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus &nbsp;&nbsp; Automobilwoche",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDIxVVZ5XzJ5WVV5WmQtY3NERWlwTUtHM1dfOTM3eTczS19idHBGOERTeEo4eFNSdDZWU2ZyeE9RaE9KRHZwcHZWbHBPSnBJbDc4dW9oaFQ1Zi1NYWptcGF5enM0bDgwSm5feE8wbWRwOGNRaXFuX0Y3dHd4cFVzOExrZVM0WnNVWTBudkpGUkN0NVp4aWpnX19HSVJ0a2ZSdGVacWFXTGFQSnNzOUlpc0VfdEM5cnVKVVJ5NklqbDJPVUQtMmJWNVNSbjhFTEhWb0V1NFVOR1Y?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Deutschland Reifenwerk Mitarbeiter"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|automobilwoche|prognose|reifenkonzern|reinen|umbau",
+    "event_id": "9ba1f8c9fd954056c8d8967330f4e7846d95cc42",
+    "alternate_sources": []
+  },
+  {
     "title": "Volkswagen ID. Cross fährt auf Continental-Reifen - Gummibereifung",
     "summary": "Volkswagen ID. Cross fährt auf Continental-Reifen &nbsp;&nbsp; Gummibereifung",
     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZmx1MDBtVEQ2cTIxdmdrUWpSa1M1ZFhyaXlyai1NNzFHTGdZMWh4YWJIREY3RWhwbVIzaXdQZ00wYld1TGQxRTNzOGxTN2tSWWlmX2w2aDZkbmY0MzJ1c3VhT0JOR3hQTEVTck1ma04xcTV4MkFCQ2JJX0ZYQ005ZQ?oc=5",
@@ -295,6 +347,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -816,31 +869,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
-    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXZpRkFJaDJzdkFFRkFVNUdxWkRkc1NaNTY5ektQTlRoQVNuODNENG1LTXdoaTR1QkJSb3dWR21JOFlZWnVmZVBjT0xfbFh4S2huTkIwMDVOMXljUFpBYUJzaG5sX0Z5eDR1ajd4dFA1Vy1aT2txaldIUUdiMlpOWkptN0tGaF9XTzQtejMwNVZhRjBIa0kwMDNlNU1JTTlzSjBqU9IBrAFBVV95cUxQeUtndFktSlR4d1loUmJoc1kzMnAyRl9tMG12cGVKcHdIeTZvRE9WRDRpbENrUW9WSEVGT3ZmVVIyV1NFN3Y2emhLekxZNlB1b095a3Vlc1dDU3M1ejgtLUo5cGR3Y09WUEFZNmhiUnRaNzI2aDlpNUtja2VGU0NzcEd6NXJTQ05xZ3FWZzRQRHZybnlQNUZOTEhZLXBUUWlyaE9MQUg3SC1fdzVE?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-03T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Neuheit"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|1000ps|enfield|royal|varianten",
-    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
-    "alternate_sources": []
-  },
-  {
     "title": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere - Motorrad & Reisen",
     "summary": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere &nbsp;&nbsp; Motorrad & Reisen",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWjFETFlwYjJpLXJYM2x3SHRJc0dqN0xLbDlqOXR4UThmSVZ4LTgwMTNOdHotRmUxZnpiWE9CUFlZMVJGOXQ4YXhtb0U5RlM2R2JFRy1rRlhNX0pJa1BsNGJQMmhwSElSUkt3ZEVMMlN5UEZVRzlGODJFallaU3pjU1lpT3hMNFpmc21iTkZVZGRvSHN4aFF5bU1RdWJWYUdUMVVkOEJXelJCRVc0YjJKQWRjNXh4NWtmN2pJdS13?oc=5",
@@ -905,6 +933,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Lkw Reifen",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
@@ -1006,33 +1035,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Continental AG",
-    "summary": "Continental erreicht im CDP-Klimarating die Note „A“ &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TWxvbTZzSGpZbDJuLXc1VnU5bnRTVnBmdy1WSjhZS3U3TWdtSHc1YTA4RldCRkN2c09UQ1NhUVZuZDh2T0p4WHVuM3R3aW9EbEloTE4yYXFrTkdBdkhuTDJNamZiYXI4RUFqU25OaHVGOWljdFhXdm16MVBSUQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-08T08:19:35+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Technologie",
-      "Continental Korbach Werk Produktion"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|erreicht|klimarating",
-    "event_id": "faf7fed68d4117d83b40a376469c002c89c8608c",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental rückt Gesamtkosten pro Kilometer in den Fokus - TIR transNews",
     "summary": "Continental rückt Gesamtkosten pro Kilometer in den Fokus &nbsp;&nbsp; TIR transNews",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFc1NXY0cVBwNlAzT080eEliQ05fY3JZblAxaC1RV3dtWVF2dFZFaW5pN25nMWFsMmZyRHlSTVExcy1XenRzMTk2TnloYVFsTnhNWnQxOXJZY2Y0SVo3N1ZCcVpqNEJrMzQxREN5a3hZOVdScnh4SVU1TERVcE9Ta3RudnU0YVU3UDJOSWVwU1g5aDR6T0xJZFliNGs?oc=5",
@@ -1061,8 +1063,8 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental: Rallye nimmt Fahrt auf - Finanzen.ch",
-    "summary": "Continental: Rallye nimmt Fahrt auf &nbsp;&nbsp; Finanzen.ch",
+    "title": "Continental: Rallye nimmt Fahrt auf - finanzen.ch",
+    "summary": "Continental: Rallye nimmt Fahrt auf &nbsp;&nbsp; finanzen.ch",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc09lLUJhbk1wS0VEazJxSjVULWJONGZzMWNJUWQwUTJTZzlDalV6d3dUaXNobkxLYUx3dzNZdXRpeGpRT2l3U0c0SU5YU0JsRkNqQ3Y2YVBtSE1SaTlGRUtCYkVEQ2ZfajhPdWdZME84bE90SlVEX2FyTWs3UDA1M1F3WTVXc3VmNmE4Yi12elVwTWda?oc=5",
     "source": "news.google.com",
     "published_at": "2026-12-16T17:15:00+00:00",
@@ -1083,32 +1085,6 @@
     },
     "event_family": "continental|fahrt|finanzen|nimmt|rallye",
     "event_id": "5c22d8762e67a299bc8252a69c6e13a35aa92d05",
-    "alternate_sources": []
-  },
-  {
-    "title": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover - HAZ",
-    "summary": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover &nbsp;&nbsp; HAZ",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQkRnZDhHdTlpNUZfeTlxSHhKd2t4SHY2N3FDUkRTZ1VJTlV6SEdBaG94NUJ4c2RVNi15bzJkclJkU2dUb0Q4NHRPUjEyd3Q5bWxjMDQ3SVM5VFZQNkZUNHViZUNZX2ZUX2pMYzhZM21EZkNJZDJBYWUyU0hyRVZINW44N2FJNVdVSV9HVUUyRGRxc21iZlNnSFMwT1BMMV9maEpheU1SdllRZHJfUy1LQl9FemlMZnlhOTM5R2ZDU29rU0tRZTNGZW1wZFV0a0lIRjlN0gHvAUFVX3lxTFBHY2tvQkRhMHc0S0tBSHRKS1lsRDJHYms3R1Mwb3k1ZWRZbW1vU1JCZUZoYnc3M3NhUEF0LWF5bkNVMmlPbHJYY3BBWXZ5N3RPOWpPOVJVd3NVWmVQVjlDMWJacy1oODJQX3dfRm8xOExpU1M2MU5EUlVMYWpBa0JiMGlEREpNOHVveS16SGV5NkhCVC10Tkd4bE9UblZKWEcyQk9XZkJjU2lyajRkazU1WV9nSkg0d3BvX2cwUEwzdGNMYVZUVTVZYlBKejNYUXlhWFBoUWFjbTJ4amZCZXN4TnQ0bHl5MWRSUEwzaGdn?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-19T10:37:27+00:00",
-    "matched_queries": [
-      "Continental Mitarbeiter Werk",
-      "Continental Stöcken Werk Produktion"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|beendet|contitech|hannover|tochter|verwaltungsabbau",
-    "event_id": "be67f1d05636afa1ebd7d0fb816ed0f5ce0d0e80",
     "alternate_sources": []
   },
   {
