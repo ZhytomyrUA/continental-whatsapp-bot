@@ -45,6 +45,7 @@
       "Continental Reifen neue Produktion",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen",
+      "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 1730,
@@ -126,7 +127,8 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie"
+      "Continental Reifen Technologie",
+      "Continental Hannover Reifenwerk Produktion"
     ],
     "score": 280,
     "category": "CONTINENTAL_TIRE",
@@ -293,7 +295,6 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -419,6 +420,32 @@
     },
     "event_family": "continental|ntg24|richtigen",
     "event_id": "ba719e697d05553819f81902f72223acf9d3e3e4",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental: Kriegt der Reifenhersteller die Kurve? - Investor-Verlag",
+    "summary": "Continental: Kriegt der Reifenhersteller die Kurve? &nbsp;&nbsp; Investor-Verlag",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnlOeVVJX3ZlYmY2b2Y4Q3ZzeFVzU296dzNDanlHMlV2MU9lV09CRlBwZlhGRzR0d1ZqdFFiNlppVlQ4OUQ4UVg0b0JVSDBNdWVYbnpjT25YUmo5SUlQZTFFcnh3dHlSOWY1M0NPTWlEQ0ZNVnNlOEZQS0szelUyN2NJSE5YZG5DcVBvRWl5Sm0tZ1ZubUV3bzUydjlSbG14ZGoyYU0tYVFIak9GUXlRanAwemxsR25Hb1NDRGUtRzlxWG9nTnlBOUJiaWhmVFl2?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-25T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|investor|kriegt|kurve|reifenhersteller|verlag",
+    "event_id": "d2ff5e06d6d1d559a49c7d758bfc10d317ba48bb",
     "alternate_sources": []
   },
   {
@@ -985,19 +1012,9 @@
     "source": "news.google.com",
     "published_at": "2026-12-08T08:19:35+00:00",
     "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Fabrik Deutschland",
-      "Continental Reifen neue Produktion",
-      "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
-      "Continental Nachhaltigkeit",
-      "Continental Korbach Werk Produktion",
-      "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
-      "Continental Korbach Standort",
-      "Continental Korbach Energie"
+      "Continental Korbach Werk Produktion"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -1044,8 +1061,8 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental: Rallye nimmt Fahrt auf - finanzen.ch",
-    "summary": "Continental: Rallye nimmt Fahrt auf &nbsp;&nbsp; finanzen.ch",
+    "title": "Continental: Rallye nimmt Fahrt auf - Finanzen.ch",
+    "summary": "Continental: Rallye nimmt Fahrt auf &nbsp;&nbsp; Finanzen.ch",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc09lLUJhbk1wS0VEazJxSjVULWJONGZzMWNJUWQwUTJTZzlDalV6d3dUaXNobkxLYUx3dzNZdXRpeGpRT2l3U0c0SU5YU0JsRkNqQ3Y2YVBtSE1SaTlGRUtCYkVEQ2ZfajhPdWdZME84bE90SlVEX2FyTWs3UDA1M1F3WTVXc3VmNmE4Yi12elVwTWda?oc=5",
     "source": "news.google.com",
     "published_at": "2026-12-16T17:15:00+00:00",
@@ -1075,6 +1092,7 @@
     "source": "news.google.com",
     "published_at": "2026-12-19T10:37:27+00:00",
     "matched_queries": [
+      "Continental Mitarbeiter Werk",
       "Continental Stöcken Werk Produktion"
     ],
     "score": 150,
@@ -1091,6 +1109,31 @@
     },
     "event_family": "continental|beendet|contitech|hannover|tochter|verwaltungsabbau",
     "event_id": "be67f1d05636afa1ebd7d0fb816ed0f5ce0d0e80",
+    "alternate_sources": []
+  },
+  {
+    "title": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero - Avi-Go",
+    "summary": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero &nbsp;&nbsp; Avi-Go",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QR29mejdaQzNJcGRmTUFPYkJabDRsYTVFRXNTWmw4d3NRTHRUcEo4OVNoX2hYcmNEZWZrUk1TMXpYMV9YVlpCeUdSeHlkQkZOVGdhd1NlRjBCcmFnTW92R2t5dFlxdDl2am1pN3lqb0RXMzg2RHQwUzlHZVJNdw?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-22T04:37:19+00:00",
+    "matched_queries": [
+      "Continental Nachhaltigkeit"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aerfin|bestand|erweitert|freigabe|kauft",
+    "event_id": "d3268ccf91293a8642318c9974ff1b84dde5bb49",
     "alternate_sources": []
   }
 ]
