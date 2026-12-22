@@ -43,8 +43,8 @@
     "matched_queries": [
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen neue Produktion",
+      "Continental Lkw Reifen",
       "Continental Pkw Reifen",
-      "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 1730,
@@ -95,31 +95,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental Aerospace Technologies übernimmt Western Skyways, Anbieter von Triebwerksüberholungen in Colorado - Avi-Go",
-    "summary": "Continental Aerospace Technologies übernimmt Western Skyways, Anbieter von Triebwerksüberholungen in Colorado &nbsp;&nbsp; Avi-Go",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ocjFldk96Y2RLY0RIY3AxdzZvaEdpTGtjdm9jUGY5c25QMzMzNDJjYnIwM01UbFdsWkl6OFlod3ZYME1ZcGtEb3R6c1hMSThBa3VJLUhuMW5YRGNwY0xRbzBsQ2U0N3FpMkh2SHp4anc4Zy1ORVF2OU5BTkUzdw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-30T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": false,
-      "nearby": false,
-      "title_factory": true,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aerospace|anbieter|colorado|skyways|technologies",
-    "event_id": "70aa59c213c143e6087ec4b9fdc62d29dc8224cb",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental Aerospace Technologies übernimmt Penn Yan Aero, Spezialisten für die Überholung von Kolbentriebwerken - Avi-Go",
     "summary": "Continental Aerospace Technologies übernimmt Penn Yan Aero, Spezialisten für die Überholung von Kolbentriebwerken &nbsp;&nbsp; Avi-Go",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GV1FvRndZNlhOMTB2bVFrd2JZc3F6Mm1Wd0xQYjR1ZkJHbnNabUdZYWo5MEhnZkdrNXZOVDVIeTg3QmN4RXlqNGJPUVBlbmN6eE1yLXNsbUUtWlBDWi1YWFZZZ3NaRkVXQ1hmQ0x2X0JVSVF5d0RTOWRFcTJnUQ?oc=5",
@@ -151,7 +126,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Hannover Reifenwerk Produktion"
+      "Continental Reifen Technologie"
     ],
     "score": 280,
     "category": "CONTINENTAL_TIRE",
@@ -199,37 +174,6 @@
     },
     "event_family": "continental|barum|bridgestone|diese|gehoren|gunstigen",
     "event_id": "40a0ca20bbb3a40f27d43b92a6739c08b665ef29",
-    "alternate_sources": []
-  },
-  {
-    "title": "Der neue Continental ContiTrailAttack 4 - myNETmoto - Motorcycle Tires",
-    "summary": "Der neue Continental ContiTrailAttack 4 &nbsp;&nbsp; myNETmoto - Motorcycle Tires",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZF9lZ1Z3UFl3TzczbG5MT0tQdlIzYVBwX08xcERIelJZTlBPY1RleDhiSlZYMWZ0VmIzeXV3MUdUSlhVdHhNLXR4bGlFUzZ0a0xTQV9iR3QtbXhjQzZhTXM0TXdOdWk0cnhzbklsNy01NmN6YmJSUFRzdTdNZVNyaC1mU0pMeHNScHfSAZIBQVVfeXFMUGZFYWFoVUN3ZDJIZzd2NkdxYVVnTEVhLTdfek03SWQ4SGhtbjBxSHhQMDRUNEVYUXl1YUZnanFaZGx1SmpyRjd2cG1CX3hSXzNYT0JvSW4tWnNyTVVVNEJ6T3FrN2tLdHpSWlF6YjdXMnZuemNmYWEtMW5PMzEzclQ3eXVjYVhfeTRHNFRkdWd0X2c?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-27T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Produktion",
-      "Continental Reifen neue Produktion",
-      "Continental Reifen Technologie",
-      "Continental Reifen Test",
-      "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
-      "Continental Korbach Standort"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|contitrailattack|motorcycle|mynetmoto|tires",
-    "event_id": "d7d38d9539cecd74153fa28e661054afb6719c9c",
     "alternate_sources": []
   },
   {
@@ -337,31 +281,6 @@
     },
     "event_family": "continental|ertragsfundament|region|reifengeschafts|reifenpresse",
     "event_id": "6e24aac54e4c94a3d19d36d59877404f628ca6b4",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus - Automobilwoche",
-    "summary": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus &nbsp;&nbsp; Automobilwoche",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDIxVVZ5XzJ5WVV5WmQtY3NERWlwTUtHM1dfOTM3eTczS19idHBGOERTeEo4eFNSdDZWU2ZyeE9RaE9KRHZwcHZWbHBPSnBJbDc4dW9oaFQ1Zi1NYWptcGF5enM0bDgwSm5feE8wbWRwOGNRaXFuX0Y3dHd4cFVzOExrZVM0WnNVWTBudkpGUkN0NVp4aWpnX19HSVJ0a2ZSdGVacWFXTGFQSnNzOUlpc0VfdEM5cnVKVVJ5NklqbDJPVUQtMmJWNVNSbjhFTEhWb0V1NFVOR1Y?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-04T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Deutschland Reifenwerk Mitarbeiter"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|automobilwoche|prognose|reifenkonzern|reinen|umbau",
-    "event_id": "9ba1f8c9fd954056c8d8967330f4e7846d95cc42",
     "alternate_sources": []
   },
   {
@@ -500,32 +419,6 @@
     },
     "event_family": "continental|ntg24|richtigen",
     "event_id": "ba719e697d05553819f81902f72223acf9d3e3e4",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental: Kriegt der Reifenhersteller die Kurve? - Investor-Verlag",
-    "summary": "Continental: Kriegt der Reifenhersteller die Kurve? &nbsp;&nbsp; Investor-Verlag",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnlOeVVJX3ZlYmY2b2Y4Q3ZzeFVzU296dzNDanlHMlV2MU9lV09CRlBwZlhGRzR0d1ZqdFFiNlppVlQ4OUQ4UVg0b0JVSDBNdWVYbnpjT25YUmo5SUlQZTFFcnh3dHlSOWY1M0NPTWlEQ0ZNVnNlOEZQS0szelUyN2NJSE5YZG5DcVBvRWl5Sm0tZ1ZubUV3bzUydjlSbG14ZGoyYU0tYVFIak9GUXlRanAwemxsR25Hb1NDRGUtRzlxWG9nTnlBOUJiaWhmVFl2?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-25T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Hannover Reifenwerk Produktion",
-      "Continental Deutschland Reifenwerk Mitarbeiter"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|investor|kriegt|kurve|reifenhersteller|verlag",
-    "event_id": "d2ff5e06d6d1d559a49c7d758bfc10d317ba48bb",
     "alternate_sources": []
   },
   {
@@ -700,32 +593,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental ist Reifen-Top-Pick 2027 bei Jefferies – Pirelli hoch, Michelin runter - Investing.com Deutsch",
-    "summary": "Continental ist Reifen-Top-Pick 2027 bei Jefferies – Pirelli hoch, Michelin runter &nbsp;&nbsp; Investing.com Deutsch",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ002VGxsRDA1LWM1QWF1QS05N3MzdTQydVlmWVBaTElBYU5xX1NlRmNsWXBIcXFlTVUxdFdzT2xXYzQtNFNUcVNrcEZtZXNHT0o3T3Eyd0tabzNrUERwNUZTTVlxMUpQZmhnNUMxX3Y2RmF6cUp0TWtZZE9scnByN2ZISGI2V3ZpN29ZZm5QUjBXX1NBbE1mQVdOTWNubkRjRGFIMnktMnBXMHZ4QWJ0dndfSW1OWHU3aGNHTkdkdnFsMUlkRzVNNTdJNEpFNEVN?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-14T12:17:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie",
-      "Continental Lkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|deutsch|investing|jefferies|michelin|pirelli",
-    "event_id": "fc42eb2a7a7d55a1bb53a23affada3d993191897",
-    "alternate_sources": []
-  },
-  {
     "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
     "summary": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
@@ -891,6 +758,62 @@
     "alternate_sources": []
   },
   {
+    "title": "Der neue Continental ContiTrailAttack 4 - myNETmoto",
+    "summary": "Der neue Continental ContiTrailAttack 4 &nbsp;&nbsp; myNETmoto",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZF9lZ1Z3UFl3TzczbG5MT0tQdlIzYVBwX08xcERIelJZTlBPY1RleDhiSlZYMWZ0VmIzeXV3MUdUSlhVdHhNLXR4bGlFUzZ0a0xTQV9iR3QtbXhjQzZhTXM0TXdOdWk0cnhzbklsNy01NmN6YmJSUFRzdTdNZVNyaC1mU0pMeHNScHfSAZIBQVVfeXFMUGZFYWFoVUN3ZDJIZzd2NkdxYVVnTEVhLTdfek03SWQ4SGhtbjBxSHhQMDRUNEVYUXl1YUZnanFaZGx1SmpyRjd2cG1CX3hSXzNYT0JvSW4tWnNyTVVVNEJ6T3FrN2tLdHpSWlF6YjdXMnZuemNmYWEtMW5PMzEzclQ3eXVjYVhfeTRHNFRkdWd0X2c?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-10-27T07:00:00+00:00",
+    "matched_queries": [
+      "Continental Korbach Reifen Produktion",
+      "Continental Reifen neue Produktion",
+      "Continental Reifen Technologie",
+      "Continental Reifen Test",
+      "Continental Korbach Produktion",
+      "Continental Korbach Mitarbeiter",
+      "Continental Korbach Standort"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|contitrailattack|mynetmoto",
+    "event_id": "b652b6801e39339736e434f3214a03b7f3a996ad",
+    "alternate_sources": []
+  },
+  {
+    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
+    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXZpRkFJaDJzdkFFRkFVNUdxWkRkc1NaNTY5ektQTlRoQVNuODNENG1LTXdoaTR1QkJSb3dWR21JOFlZWnVmZVBjT0xfbFh4S2huTkIwMDVOMXljUFpBYUJzaG5sX0Z5eDR1ajd4dFA1Vy1aT2txaldIUUdiMlpOWkptN0tGaF9XTzQtejMwNVZhRjBIa0kwMDNlNU1JTTlzSjBqU9IBrAFBVV95cUxQeUtndFktSlR4d1loUmJoc1kzMnAyRl9tMG12cGVKcHdIeTZvRE9WRDRpbENrUW9WSEVGT3ZmVVIyV1NFN3Y2emhLekxZNlB1b095a3Vlc1dDU3M1ejgtLUo5cGR3Y09WUEFZNmhiUnRaNzI2aDlpNUtja2VGU0NzcEd6NXJTQ05xZ3FWZzRQRHZybnlQNUZOTEhZLXBUUWlyaE9MQUg3SC1fdzVE?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Neuheit"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|1000ps|enfield|royal|varianten",
+    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
+    "alternate_sources": []
+  },
+  {
     "title": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere - Motorrad & Reisen",
     "summary": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere &nbsp;&nbsp; Motorrad & Reisen",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWjFETFlwYjJpLXJYM2x3SHRJc0dqN0xLbDlqOXR4UThmSVZ4LTgwMTNOdHotRmUxZnpiWE9CUFlZMVJGOXQ4YXhtb0U5RlM2R2JFRy1rRlhNX0pJa1BsNGJQMmhwSElSUkt3ZEVMMlN5UEZVRzlGODJFallaU3pjU1lpT3hMNFpmc21iTkZVZGRvSHN4aFF5bU1RdWJWYUdUMVVkOEJXelJCRVc0YjJKQWRjNXh4NWtmN2pJdS13?oc=5",
@@ -971,32 +894,6 @@
     },
     "event_family": "continental|borsen|contitech|verkauf|zeitung|zielgeraden",
     "event_id": "d11931607756cc4d04c2cdde0c75be09668a88a6",
-    "alternate_sources": []
-  },
-  {
-    "title": "Best Brands 2026: Continental feiert Doppelsieg bei sport auto-Leserwahl - Continental AG",
-    "summary": "Best Brands 2026: Continental feiert Doppelsieg bei sport auto-Leserwahl &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUkxXcF94dk1wWl9LUmMyTnk0cWNJRnBDTUdFYTFUQjRHTW02andXUTY0VEVUSEpHdmVjUjhCVFR0ZzUzMHFPdEZpU1pWb09CbnBLWkRaNndyelFjMjhFOUV0RWF4ZTNDMTltS2d1NTJDRjhWR3o2T1Npam1oVmhaRUtGWDMzdGt1X1hV?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-16T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Pkw Reifen"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|brands|doppelsieg|feiert|leserwahl|sport",
-    "event_id": "68d2ea1f227496ccd8f9eb213698b7e91be58240",
     "alternate_sources": []
   },
   {
