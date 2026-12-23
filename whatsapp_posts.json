@@ -188,7 +188,6 @@
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
-      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -268,7 +267,10 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Innovation"
+      "Continental Reifen Technologie",
+      "Continental Reifen Innovation",
+      "Continental Lkw Reifen",
+      "Continental Pkw Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -933,7 +935,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Lkw Reifen",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
@@ -1060,31 +1061,6 @@
     },
     "event_family": "continental|fokus|gesamtkosten|kilometer|ruckt|transnews",
     "event_id": "15cdaf59d89d637e967d6b398ff563af1922548c",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental: Rallye nimmt Fahrt auf - finanzen.ch",
-    "summary": "Continental: Rallye nimmt Fahrt auf &nbsp;&nbsp; finanzen.ch",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc09lLUJhbk1wS0VEazJxSjVULWJONGZzMWNJUWQwUTJTZzlDalV6d3dUaXNobkxLYUx3dzNZdXRpeGpRT2l3U0c0SU5YU0JsRkNqQ3Y2YVBtSE1SaTlGRUtCYkVEQ2ZfajhPdWdZME84bE90SlVEX2FyTWs3UDA1M1F3WTVXc3VmNmE4Yi12elVwTWda?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-16T17:15:00+00:00",
-    "matched_queries": [
-      "Continental Pkw Reifen"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|fahrt|finanzen|nimmt|rallye",
-    "event_id": "5c22d8762e67a299bc8252a69c6e13a35aa92d05",
     "alternate_sources": []
   },
   {
