@@ -127,7 +127,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie",
       "Continental Hannover Reifenwerk Produktion"
     ],
     "score": 280,
@@ -573,6 +572,7 @@
     "source": "news.google.com",
     "published_at": "2026-12-07T08:00:00+00:00",
     "matched_queries": [
+      "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
@@ -682,57 +682,6 @@
     },
     "event_family": "continental|deutschland|genehmigt|marketscreener|modell",
     "event_id": "bfd8d375b2ca691494ee566bf05fe75b5991ed6e",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental-Reifen für den neuen BMW i3 | - aboutFLEET",
-    "summary": "Continental-Reifen für den neuen BMW i3 | &nbsp;&nbsp; aboutFLEET",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sRFF4cGY5T2NScUlhOENCdm93U3FIYWt2Z2NIV1lneUUyS0dES21tejVOQnliMEpnV1U5RWw0dGgwbUtYbkNPbGM5SXRDdmhxbmZiMDlELVhOd2pBa1cteVVWbS0zZTREa29XbFBCZW1WZDNldmxJ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-10T11:26:43+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aboutfleet",
-    "event_id": "d4e288222158a05b0e088d7027b7159d9a69ed51",
-    "alternate_sources": []
-  },
-  {
-    "title": "13. Dezember: Continental Reifen - Eine Klasse für sich - ORF",
-    "summary": "13. Dezember: Continental Reifen - Eine Klasse für sich &nbsp;&nbsp; ORF",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFhJVzZPRmQyT0FUVFk5R3ZxZFBPc1pqR3dmVFhyOEU5dElaWC1EVExhTmxXSXZfcHBCS0w4cVc4UElBcVBKMVFqTVIzSzBnT2k5eVVNWVVTa0g2ZXRvd0kxYkpIUTVTQUV2TDNNN3h5RktHZVEwXzJrUkFmLWZIdTdB?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-11T02:54:45+00:00",
-    "matched_queries": [
-      "Continental Pkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|dezember|klasse",
-    "event_id": "66199f35c36c70980f9b571751a291ee402b864f",
     "alternate_sources": []
   },
   {
@@ -903,7 +852,6 @@
       "Continental Reifen neue Produktion",
       "Continental Reifen Technologie",
       "Continental Reifen Test",
-      "Continental Korbach Produktion",
       "Continental Korbach Mitarbeiter",
       "Continental Korbach Standort"
     ],
@@ -946,6 +894,31 @@
     },
     "event_family": "continental|eicma|enfield|feiern|himalayan|motorrad",
     "event_id": "5cca55f26c266b809db29e41f15e526cedeb41ac",
+    "alternate_sources": []
+  },
+  {
+    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
+    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHdvYTJJa21HdUZLUDN1ODNlZW5JcWF3UF9wd3M1bDYxYlduMDA2aTZpTzdoc2dZVXJxMzhsMW0tVTJvbEhEX2l2dFBVTzVtRzZlMGw2SW9LQ1c1R05CUmZUd2k2bDlkbG5VaG4wRDRwN1NvSjBST2stSS11RVk0UDJwWTc4bnotMmtyR3JCR2g5WWVNMEhSMjJwdTQ4OUN3Wmg5NdIBrAFBVV95cUxNR1QyNVI0R0NvT2VhREJFSFZqVm9DM2VWQWFuZzg1dnNnSlAwT3hmTDVlWVZnYXN4RHRRcEVJLTg5eGlEVGdwbmZQUUhXRzNybkc5SUJReWg2cDZaUFVNSnZHT0R2eDlYV1F2UVotNTRNTlVJSFkyN0I2OFRDcUpjcF9IYVhZN1g2Z3dhS3Q1cXk0NWlGQTdlS2JpenAtd2FnX2xvMXZsQkU4RTZJ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Neuheit"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|1000ps|enfield|royal|varianten",
+    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
     "alternate_sources": []
   },
   {
