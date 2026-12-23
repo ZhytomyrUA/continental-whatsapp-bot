@@ -188,6 +188,7 @@
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -478,6 +479,41 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover - Reifenpresse.de",
+    "summary": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover &nbsp;&nbsp; Reifenpresse.de",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZEczVkdUSGhFN25PQlU3RXlNYTBCam04S2lKT3RJRGNXWXh1SDV4bUtRblgtQ0ZBeGJHRWh2V09ZOWtHem9IUmxKdGRVUzV1a1pkWmp3X3Q1MVRWRXlRaEFtLVRJS2Q1OU43dTctRk1GbERsTGRCMWNiajJpOGk5a0RCZnpROFNiWlNKMTYzb0RSRm51V2d4Y196U0I5UFc1c3pHeUpLcThKa0MzUklHUlVn?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-24T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
+      "Continental Motorsport Reifen",
+      "Continental Deutschland Reifenwerk Mitarbeiter"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|hannover|projekte|region|reifenpresse|soziale",
+    "event_id": "e63c28584a2e0c0728201debcf13568bbbf46b52",
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtN1NHOVZXcGtJTlE4Vmx5UllBc2tIbm9TOTdkX2M3WjVnTFVwZWZ5VUxmVEozYmdYb2VxVjgzTk9XZlA3dnV4Nm5vci0tTWEzdzNSb2tfTzA0cExmZWF1MF9CRFNfWDR5WDZONmdFSVktYllQcWNrdVNPQlUzUQ?oc=5",
+        "published_at": "2026-11-24T08:00:00+00:00"
+      }
+    ]
+  },
+  {
     "title": "Continental: Kriegt der Reifenhersteller die Kurve? - Investor-Verlag",
     "summary": "Continental: Kriegt der Reifenhersteller die Kurve? &nbsp;&nbsp; Investor-Verlag",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnlOeVVJX3ZlYmY2b2Y4Q3ZzeFVzU296dzNDanlHMlV2MU9lV09CRlBwZlhGRzR0d1ZqdFFiNlppVlQ4OUQ4UVg0b0JVSDBNdWVYbnpjT25YUmo5SUlQZTFFcnh3dHlSOWY1M0NPTWlEQ0ZNVnNlOEZQS0szelUyN2NJSE5YZG5DcVBvRWl5Sm0tZ1ZubUV3bzUydjlSbG14ZGoyYU0tYVFIak9GUXlRanAwemxsR25Hb1NDRGUtRzlxWG9nTnlBOUJiaWhmVFl2?oc=5",
@@ -624,6 +660,31 @@
     "alternate_sources": []
   },
   {
+    "title": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell - MarketScreener Deutschland",
+    "summary": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell &nbsp;&nbsp; MarketScreener Deutschland",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlRfQkI1aldSMG1FOVVZLW1sOC1pX09jY0lDajFDbzdVZ3RfMHBXTHlrbHJvazhiVG1MVDVSRDVicERaVnd3RTFBTGdrN1ZEMUwyd01MYjNXd0pyMW5rb00tVGQ2ZHAwRG0yVDc1LWdfTFhvekt4U05xQXhBRk1TOHFBX1c3ZTV5NUZocFZDSlJ3UERwNnIxTHAzRW80eV85Sm5SMkpsdEJMTkM4TXh4dVlQV0lhZEF2NDVYMVpDQmFNRFhvMEFBNA?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-09T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutschland|genehmigt|marketscreener|modell",
+    "event_id": "bfd8d375b2ca691494ee566bf05fe75b5991ed6e",
+    "alternate_sources": []
+  },
+  {
     "title": "Continental-Reifen für den neuen BMW i3 | - aboutFLEET",
     "summary": "Continental-Reifen für den neuen BMW i3 | &nbsp;&nbsp; aboutFLEET",
     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sRFF4cGY5T2NScUlhOENCdm93U3FIYWt2Z2NIV1lneUUyS0dES21tejVOQnliMEpnV1U5RWw0dGgwbUtYbkNPbGM5SXRDdmhxbmZiMDlELVhOd2pBa1cteVVWbS0zZTREa29XbFBCZW1WZDNldmxJ?oc=5",
@@ -681,11 +742,15 @@
     "source": "news.google.com",
     "published_at": "2026-12-17T13:18:24+00:00",
     "matched_queries": [
+      "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
-      "Continental Lkw Reifen",
-      "Continental Motorsport Reifen"
+      "Continental Reifen Neuheit",
+      "Continental Nachhaltigkeit",
+      "Continental Deutschland Werk Investition"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -700,33 +765,21 @@
       "generic_product": false
     },
     "event_family": "continental|fahrt|reifenpresse|skoda",
-    "event_id": "d13fdd405b8ecacfca761fd4909a58653be3912b",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental investiert 2025 300 Millionen Pfund in die Reifen-Forschung und -Entwicklung - Foro3D",
-    "summary": "Continental investiert 2025 300 Millionen Pfund in die Reifen-Forschung und -Entwicklung &nbsp;&nbsp; Foro3D",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQl9CWjRBaTZocFlDT1dPZV90MVdnNlc1Y09wVnFvVkdQakd2c1JucjB1YzNhTktjenBPdU1uRUZmZ1R4ZVk1c1pIYWZnTUZ1R1d5d0lkNGh6NnJMZTFiSjlGaDAtREFZWVdPRUVwdUw3ZVljUzhlN2xuLU1UQ3JtTG13OHpOODlVNk9Zcm02OXotYTd4WmMzOWd2WXVRNGplMFZuNDVHQXgzcjJ2OWp1UWhn?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-18T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Neuheit"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|entwicklung|foro3d|forschung|investiert|pfund",
-    "event_id": "f8531a93a69c9a09efe30c422353f5b158baab05",
-    "alternate_sources": []
+    "event_id": "e8d4252d9776cfeebdbd0f5c2f3a4d8694370142",
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
+        "published_at": "2026-12-17T13:18:24+00:00"
+      },
+      {
+        "source": "news.google.com",
+        "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
+        "published_at": "2026-12-17T07:44:54+00:00"
+      }
+    ]
   },
   {
     "title": "Continental WinterContact TS 870 P ist Testsieger im großen Winterreifentest von AUTO BILD - Continental AG",
@@ -935,6 +988,9 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen neue Produktion",
+      "Continental Lkw Reifen",
+      "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
@@ -951,36 +1007,6 @@
     },
     "event_family": "continental|borsen|contitech|verkauf|zeitung|zielgeraden",
     "event_id": "d11931607756cc4d04c2cdde0c75be09668a88a6",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover - Continental AG",
-    "summary": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtN1NHOVZXcGtJTlE4Vmx5UllBc2tIbm9TOTdkX2M3WjVnTFVwZWZ5VUxmVEozYmdYb2VxVjgzTk9XZlA3dnV4Nm5vci0tTWEzdzNSb2tfTzA0cExmZWF1MF9CRFNfWDR5WDZONmdFSVktYllQcWNrdVNPQlUzUQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-24T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
-      "Continental Pkw Reifen",
-      "Continental Korbach Mitarbeiter"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|hannover|projekte|region|soziale|spendet",
-    "event_id": "5da6dddd5fe21a7981cf5bbe3fbe33134de59132",
     "alternate_sources": []
   },
   {
