@@ -73,6 +73,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -117,6 +118,31 @@
     },
     "event_family": "continental|aerospace|kolbentriebwerken|spezialisten|technologies|uberholung",
     "event_id": "49d0478115451ccf362d1b7f810c89a178d1f540",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten - Avi-Go",
+    "summary": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten &nbsp;&nbsp; Avi-Go",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XMTRIUmd3WURBRzlyaXlZcE5MTXA3ZVlNZF91VVlJZXFCblFFNlM2ZUpYdnQ3bDVacUdBYTk1SWxjbGlYd0dhN2xybk5qLWNvcFNyQ01MQk1td2JvbXNiSTFzSDRzX1NacFFkWGJpdmJiOFZPcFhoSGxWdFF1dw?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-23T22:41:13+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 150,
+    "category": "CONTINENTAL_TECHNOLOGY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aerospace|aircraft|betrieb|einen|kolbenmotor",
+    "event_id": "c4c6f2f430c1443653ea8d1fd6235ad653f4fc30",
     "alternate_sources": []
   },
   {
@@ -214,8 +240,7 @@
     "matched_queries": [
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
-      "Continental Reifen Test",
-      "Continental Motorsport Reifen"
+      "Continental Reifen Test"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -286,31 +311,6 @@
     },
     "event_family": "continental|jahresprognose|profi|reifengeschaft|starkem|werkstatt",
     "event_id": "771a459ed1243451306e398529a23cc23a1030a1",
-    "alternate_sources": []
-  },
-  {
-    "title": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts - Reifenpresse.de",
-    "summary": "Region EMEA ist das Ertragsfundament des Continental-Reifengeschäfts &nbsp;&nbsp; Reifenpresse.de",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFBMWWotZG1DY3Y1bUhxenc5QTc5VmZPTGJGV2pQb3kzOW9FTl9vUzlSaS1Dc28td0toRW9RaGZMejFDSHZjVFN2aW5Wb1NOZ1pEdGpfYTVmX3lGWng3R1JDMDZxUWFjZkJQbXY0OEVUTWt0VGo1M3J5Wl96N2VmUUExSkR4MFNveTZWLU9heS0tWUlUZldRZDU5NExWWkFJNnF1ZVd2LVg?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-04T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Motorsport Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|ertragsfundament|region|reifengeschafts|reifenpresse",
-    "event_id": "6e24aac54e4c94a3d19d36d59877404f628ca6b4",
     "alternate_sources": []
   },
   {
@@ -411,32 +411,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental auf Investorenkonferenz der Deutschen Bank: Fokus auf reine Reifenstrategie - Investing.com Deutsch",
-    "summary": "Continental auf Investorenkonferenz der Deutschen Bank: Fokus auf reine Reifenstrategie &nbsp;&nbsp; Investing.com Deutsch",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOODB5QWhuWE9yMkU0bl9pUmc1Y3dNR01NVzU5VmpheTQ1S1luUXM0UnNaTHdjT3I5U19wa0VLajBDU0E0MWg4MVBBWWJZNmI3TkU0S0luRkxNRjM1SnM0Q1JKcVNOUnp5d0l6MDJ3SVhrdGt6VGFkVjE1SFVSYTdKN1JjQ2FJRWRPVks3Zm9iU2RCX0lodWlveHladEVjNlZmN0cyOHpabnVfY0ZIbVpuekJldXRKVmVGNmIzMDNuVHdWaXlRTGVWSE1wa1BEOVFSdE1JSVMwM2Y?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-12T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen neue Produktion",
-      "Continental Pkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|deutsch|deutschen|fokus|investing|investorenkonferenz",
-    "event_id": "4f272d711ba1c081a8d8500ed17c3e4fb733377d",
-    "alternate_sources": []
-  },
-  {
     "title": "Ab Werk auf Continental-Reifen: der neue Mercedes-AMG CLA - Continental AG",
     "summary": "Ab Werk auf Continental-Reifen: der neue Mercedes-AMG CLA &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE81cnBESFhPdThWbjV1UTFmU1hMMVh6UWo2aEtsbGtuUUJGOFI1cFQxcW81eEJ2TzRuM2RtNDJRcEV5YVpVMldsZm9HTG9RNDd0M1dWQjdBQmR4MWZVN2ZDWWF1REpTalg1WGY3V1o2NXdORVdIOGE5eQ?oc=5",
@@ -445,6 +419,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
@@ -970,7 +945,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen neue Produktion",
       "Continental Lkw Reifen",
       "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
@@ -1094,6 +1068,32 @@
     },
     "event_family": "continental|aerfin|bestand|erweitert|freigabe|kauft",
     "event_id": "d3268ccf91293a8642318c9974ff1b84dde5bb49",
+    "alternate_sources": []
+  },
+  {
+    "title": "Ehemals Continental: Aumovio beendet Betrieb in Gifhorn wie geplant - HAZ",
+    "summary": "Ehemals Continental: Aumovio beendet Betrieb in Gifhorn wie geplant &nbsp;&nbsp; HAZ",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSU93TUlmVFR0NEQ2Q043cERwNVN3M0g0ZElJQkxCc2kyeTRXNHdfMkI3VWJoQmlNcXRWMmtoNEdfMzhjNDR0ZmtOVEhwM1ZfRHBBazBjWmRCNnBZMGVQMm9pdjBuWU9YM0JaUDdRQW0tbGRxczZPV0gtV2FfaVlVUjlVNjN6Mnl4UjFuVUdiT3ZxLVMxUHlsNnlzMmdFRGs3ODFMLWgteXpsYTNIa3JwOGZiUjF0M3ZqRXRxaFA4TXVkWi1wWWZvaFMxZ0xsV1NxanZr0gHvAUFVX3lxTE04dDFZbVRwYXIybVpZZktud0hNblA5WG1jZGNoRHVPaHVaMFczVkpqWDZ1RDFwTjNidkR0NWFiWGZ2c1VDT1VucVRtWVd3cXU5OFRFXzl2QUI4WHZzQ0o0TW9semNicnpKdFo5ZVVRWnI4aWtEM0RSR1RKM2lESDVuRWlRMmt5RktNRVN0NDBGbDlaWnNqSGZybklhZlVBeVhoZm5ielVEaGpwYi1OU0RBY3YtVW5HWGI4NHduSFp5Zmd6NUd3aWxtR3JvdDZIdlIteFc1eUhTLUFiMk5WYmR1VU02QUFBUm1XRjVBYmZV?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-24T07:03:18+00:00",
+    "matched_queries": [
+      "Continental Mitarbeiter Werk",
+      "Continental Belegschaft Werk"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aumovio|beendet|betrieb|ehemals|geplant",
+    "event_id": "2a9a11a61e407c7f46011dd789a2ffdb0305cf1e",
     "alternate_sources": []
   }
 ]
