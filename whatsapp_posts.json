@@ -9,7 +9,6 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
@@ -32,6 +31,36 @@
     },
     "event_family": "korbach|production",
     "event_id": "9822ef064c5861307cb8d001371cc5d7bf74f289",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental plant Schließung seines Reifenwerkes in Südafrika – Deutliche Unterauslastung - Reifenpresse.de",
+    "summary": "Continental plant Schließung seines Reifenwerkes in Südafrika – Deutliche Unterauslastung &nbsp;&nbsp; Reifenpresse.de",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWmVVc3VXbGFaMGQwWEpBdXRwN1BENzFFd1FqeWt3M3ZpdTNISjJ4dEJuemY5UDlTZ0RNRFFVeFRUZ0ZsUkd3eDU2NlozMG45Z2lYWTRyS09GdDl1RUhETERJbE54bzc3M2UxNTlKdi12SjZHQmgtcHdWZjc3X1FFdkhyUlg0NDUwLUdPbzlub1A4RnJreWhlNk93Q0NFMkI1eUUtM0dnUk1JV2EtUVBCSUttMHFpS2JWeTQ1MjJnRU9oTTA?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-23T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Fabrik Deutschland",
+      "Continental Reifen Werk Schließung",
+      "Continental Lkw Reifen",
+      "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Werk Schließung"
+    ],
+    "score": 1780,
+    "category": "FACTORY_PRODUCTION",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": true,
+      "nearby": true,
+      "title_factory": true,
+      "title_action": true,
+      "generic_product": false
+    },
+    "event_family": "continental|schließung|reifenwerk|deutliche|reifenpresse|reifenwerkes|seines",
+    "event_id": "8be9032a70464c2fe8e0f1dba5b9a5e54b04cf33",
     "alternate_sources": []
   },
   {
@@ -118,31 +147,6 @@
     },
     "event_family": "continental|aerospace|kolbentriebwerken|spezialisten|technologies|uberholung",
     "event_id": "49d0478115451ccf362d1b7f810c89a178d1f540",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten - Avi-Go",
-    "summary": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten &nbsp;&nbsp; Avi-Go",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XMTRIUmd3WURBRzlyaXlZcE5MTXA3ZVlNZF91VVlJZXFCblFFNlM2ZUpYdnQ3bDVacUdBYTk1SWxjbGlYd0dhN2xybk5qLWNvcFNyQ01MQk1td2JvbXNiSTFzSDRzX1NacFFkWGJpdmJiOFZPcFhoSGxWdFF1dw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-23T22:41:13+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aerospace|aircraft|betrieb|einen|kolbenmotor",
-    "event_id": "c4c6f2f430c1443653ea8d1fd6235ad653f4fc30",
     "alternate_sources": []
   },
   {
@@ -633,7 +637,6 @@
     "published_at": "2026-12-17T13:18:24+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
@@ -827,32 +830,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
-    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXZpRkFJaDJzdkFFRkFVNUdxWkRkc1NaNTY5ektQTlRoQVNuODNENG1LTXdoaTR1QkJSb3dWR21JOFlZWnVmZVBjT0xfbFh4S2huTkIwMDVOMXljUFpBYUJzaG5sX0Z5eDR1ajd4dFA1Vy1aT2txaldIUUdiMlpOWkptN0tGaF9XTzQtejMwNVZhRjBIa0kwMDNlNU1JTTlzSjBqU9IBrAFBVV95cUxQeUtndFktSlR4d1loUmJoc1kzMnAyRl9tMG12cGVKcHdIeTZvRE9WRDRpbENrUW9WSEVGT3ZmVVIyV1NFN3Y2emhLekxZNlB1b095a3Vlc1dDU3M1ejgtLUo5cGR3Y09WUEFZNmhiUnRaNzI2aDlpNUtja2VGU0NzcEd6NXJTQ05xZ3FWZzRQRHZybnlQNUZOTEhZLXBUUWlyaE9MQUg3SC1fdzVE?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-03T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Neuheit",
-      "Continental Reifen Test"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|1000ps|enfield|royal|varianten",
-    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
-    "alternate_sources": []
-  },
-  {
     "title": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere - Motorrad & Reisen",
     "summary": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere &nbsp;&nbsp; Motorrad & Reisen",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWjFETFlwYjJpLXJYM2x3SHRJc0dqN0xLbDlqOXR4UThmSVZ4LTgwMTNOdHotRmUxZnpiWE9CUFlZMVJGOXQ4YXhtb0U5RlM2R2JFRy1rRlhNX0pJa1BsNGJQMmhwSElSUkt3ZEVMMlN5UEZVRzlGODJFallaU3pjU1lpT3hMNFpmc21iTkZVZGRvSHN4aFF5bU1RdWJWYUdUMVVkOEJXelJCRVc0YjJKQWRjNXh4NWtmN2pJdS13?oc=5",
@@ -875,6 +852,31 @@
     },
     "event_family": "continental|eicma|enfield|feiern|himalayan|motorrad",
     "event_id": "5cca55f26c266b809db29e41f15e526cedeb41ac",
+    "alternate_sources": []
+  },
+  {
+    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
+    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHdvYTJJa21HdUZLUDN1ODNlZW5JcWF3UF9wd3M1bDYxYlduMDA2aTZpTzdoc2dZVXJxMzhsMW0tVTJvbEhEX2l2dFBVTzVtRzZlMGw2SW9LQ1c1R05CUmZUd2k2bDlkbG5VaG4wRDRwN1NvSjBST2stSS11RVk0UDJwWTc4bnotMmtyR3JCR2g5WWVNMEhSMjJwdTQ4OUN3Wmg5NdIBrAFBVV95cUxNR1QyNVI0R0NvT2VhREJFSFZqVm9DM2VWQWFuZzg1dnNnSlAwT3hmTDVlWVZnYXN4RHRRcEVJLTg5eGlEVGdwbmZQUUhXRzNybkc5SUJReWg2cDZaUFVNSnZHT0R2eDlYV1F2UVotNTRNTlVJSFkyN0I2OFRDcUpjcF9IYVhZN1g2Z3dhS3Q1cXk0NWlGQTdlS2JpenAtd2FnX2xvMXZsQkU4RTZJ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Neuheit"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|1000ps|enfield|royal|varianten",
+    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
     "alternate_sources": []
   },
   {
@@ -1025,8 +1027,13 @@
     "source": "news.google.com",
     "published_at": "2026-12-08T08:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen Fabrik Deutschland",
+      "Continental Reifen neue Produktion",
       "Continental Mitarbeiter Werk",
-      "Continental Nachhaltigkeit"
+      "Continental Reifen Technologie",
+      "Continental Nachhaltigkeit",
+      "Continental Korbach Produktion",
+      "Continental Korbach Standort"
     ],
     "score": 150,
     "category": "COMPANY",
