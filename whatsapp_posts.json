@@ -240,8 +240,7 @@
     "matched_queries": [
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
-      "Continental Reifen Test",
-      "Continental Motorsport Reifen"
+      "Continental Reifen Test"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -266,6 +265,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-02T08:00:00+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
@@ -311,6 +311,31 @@
     },
     "event_family": "continental|jahresprognose|profi|reifengeschaft|starkem|werkstatt",
     "event_id": "771a459ed1243451306e398529a23cc23a1030a1",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus - Automobilwoche",
+    "summary": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus &nbsp;&nbsp; Automobilwoche",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDIxVVZ5XzJ5WVV5WmQtY3NERWlwTUtHM1dfOTM3eTczS19idHBGOERTeEo4eFNSdDZWU2ZyeE9RaE9KRHZwcHZWbHBPSnBJbDc4dW9oaFQ1Zi1NYWptcGF5enM0bDgwSm5feE8wbWRwOGNRaXFuX0Y3dHd4cFVzOExrZVM0WnNVWTBudkpGUkN0NVp4aWpnX19HSVJ0a2ZSdGVacWFXTGFQSnNzOUlpc0VfdEM5cnVKVVJ5NklqbDJPVUQtMmJWNVNSbjhFTEhWb0V1NFVOR1Y?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Deutschland Reifenwerk Mitarbeiter"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|automobilwoche|prognose|reifenkonzern|reinen|umbau",
+    "event_id": "9ba1f8c9fd954056c8d8967330f4e7846d95cc42",
     "alternate_sources": []
   },
   {
@@ -517,7 +542,7 @@
     "summary": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR3BGNG9kYUZOMkp0WTg0U3ZIdF9IRWdhV3FEenVVUEZpVjBDWTczZDdPaTZGemNEZjVIVVdXdFdQUG5OVlBJSkpSQWFyOGEta2VrSUt4aUozZjg5Nk5xVTJyUEdTOW9VUmFYTWJma1NFdTBtR1p4NDdUcUVRSkp1TDF5VXRNTkF5YkZGVTh2THQydENndWJ3SEJYZkxPVlZzRmFGSnJCYTNwalNDRWNHMGtJZjY?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-03T10:07:38+00:00",
+    "published_at": "2026-12-03T08:00:00+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
@@ -545,7 +570,6 @@
     "source": "news.google.com",
     "published_at": "2026-12-07T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
@@ -638,7 +662,7 @@
     "summary": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell &nbsp;&nbsp; MarketScreener Deutschland",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlRfQkI1aldSMG1FOVVZLW1sOC1pX09jY0lDajFDbzdVZ3RfMHBXTHlrbHJvazhiVG1MVDVSRDVicERaVnd3RTFBTGdrN1ZEMUwyd01MYjNXd0pyMW5rb00tVGQ2ZHAwRG0yVDc1LWdfTFhvekt4U05xQXhBRk1TOHFBX1c3ZTV5NUZocFZDSlJ3UERwNnIxTHAzRW80eV85Sm5SMkpsdEJMTkM4TXh4dVlQV0lhZEF2NDVYMVpDQmFNRFhvMEFBNA?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-09T08:00:00+00:00",
+    "published_at": "2026-12-09T08:37:26+00:00",
     "matched_queries": [
       "Continental Reifen Technologie"
     ],
@@ -685,6 +709,36 @@
     },
     "event_family": "continental|fahrt|reifenpresse|skoda",
     "event_id": "d13fdd405b8ecacfca761fd4909a58653be3912b",
+    "alternate_sources": []
+  },
+  {
+    "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen | - aboutFLEET",
+    "summary": "Škoda Epiq fährt ab Werk auf Continental-Reifen | &nbsp;&nbsp; aboutFLEET",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZml1dVdFc1lXTmFmVHBmU2Z0MDQtX3Vxel90dmVIY3paU2NaUlFPZlVZWHNQS28zaUNjNlhtRzloQVR1QVFmN2RtWTJKUlA4OWc1SEMzeF9MS0pYajNyZG1ab0JzTjFoMlZkM3FnQjEzTWdvUTZtdWpFTHd0WUI1ZFlB?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-24T18:53:42+00:00",
+    "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
+      "Continental Reifen Technologie",
+      "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
+      "Continental Nachhaltigkeit"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aboutfleet|fahrt|skoda",
+    "event_id": "004d8cdee20520ebe0aef7ef1724cb9190eebf3c",
     "alternate_sources": []
   },
   {
@@ -861,7 +915,8 @@
     "source": "news.google.com",
     "published_at": "2026-11-03T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Neuheit"
+      "Continental Reifen Neuheit",
+      "Continental Reifen Test"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -990,6 +1045,46 @@
     "event_family": "continental|eurotransport|flottenbetrieb|gefahrenem|kilometer|kosten",
     "event_id": "42462a995662d543edf5d805da857f6c3120fdd9",
     "alternate_sources": []
+  },
+  {
+    "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Flotte.de",
+    "summary": "Continental erreicht im CDP-Klimarating die Note „A“ &nbsp;&nbsp; Flotte.de",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVg3eFc1LU04SDExYVFWcWZqTXZPLW5LUzNPelFpd3R1UXh1SmhtaUM2NkxBWGlkbUY3YTJWMTBGTGxEMGc1MXY5cmstbjhiTktUck9sbHIxZ1BoX3hsdS0yemk3MWRENElrNnhzRGItOGhIV2hFZjJtN2RBcmRVMEY2a0I4YzlTcVdtZmI1Yw?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-09T14:30:10+00:00",
+    "matched_queries": [
+      "Continental Nachhaltigkeit",
+      "Continental Korbach Werk Produktion",
+      "Continental Korbach Mitarbeiter"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|erreicht|flotte|klimarating",
+    "event_id": "faf7fed68d4117d83b40a376469c002c89c8608c",
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Flotte.de",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVg3eFc1LU04SDExYVFWcWZqTXZPLW5LUzNPelFpd3R1UXh1SmhtaUM2NkxBWGlkbUY3YTJWMTBGTGxEMGc1MXY5cmstbjhiTktUck9sbHIxZ1BoX3hsdS0yemk3MWRENElrNnhzRGItOGhIV2hFZjJtN2RBcmRVMEY2a0I4YzlTcVdtZmI1Yw?oc=5",
+        "published_at": "2026-12-09T14:30:10+00:00"
+      },
+      {
+        "source": "news.google.com",
+        "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TWxvbTZzSGpZbDJuLXc1VnU5bnRTVnBmdy1WSjhZS3U3TWdtSHc1YTA4RldCRkN2c09UQ1NhUVZuZDh2T0p4WHVuM3R3aW9EbEloTE4yYXFrTkdBdkhuTDJNamZiYXI4RUFqU25OaHVGOWljdFhXdm16MVBSUQ?oc=5",
+        "published_at": "2026-12-08T08:00:00+00:00"
+      }
+    ]
   },
   {
     "title": "Continental rückt Gesamtkosten pro Kilometer in den Fokus - TIR transNews",
