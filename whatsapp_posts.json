@@ -9,6 +9,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
@@ -43,8 +44,11 @@
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Werk Schließung",
+      "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
+      "Continental Motorsport Reifen",
       "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter",
       "Continental Deutschland Werk Schließung"
     ],
     "score": 1780,
@@ -175,6 +179,34 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental ContiTrailAttack 4: Neuer 90/10-Reifen ab 2027 - 1000PS",
+    "summary": "Continental ContiTrailAttack 4: Neuer 90/10-Reifen ab 2027 &nbsp;&nbsp; 1000PS",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGFWdU90dlFqWEtJNGtoRVRUaGtyaG83Z0RZNTVjTkhsdGtWbkRuejE4czVEUVUwX3VHUGpCVU5YbzhyV3dITWhvQzBtbTZTb1NvYUd0UWt4anZZMTdmQkptRmZscnZ4eWdLQ1VvRGRCMENfd01kZDJkSUg1MjlRbXlYSFJOdHJ6T0xVUlRSZXIzY0NkQjRfQmpCWTl0MzBDRmF1cXp30gGuAUFVX3lxTE9YWFlUSUR2Ny10dk1ieTEyZ2R4aWNoNk9qUUJ4YVl0NEF3REh3M2dnV3E1OGcxWHpYVDZyWTJtSTdnR3g3UVlVcjZ5blNtelVHU2Fjc1QtLTRCZ3VJN2dXcHgxUHFIMTVFS3hoSnRmTnpCUmtyNG96bWN6WjZLeGpZVUxrcmkxVngwOG5HSnhlVWVUaXJlZ0hoOTBLeGl3bDFyRlowdk5OZnl1X3lSUQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-10-27T07:00:00+00:00",
+    "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Technologie",
+      "Continental Reifen Neuheit",
+      "Continental Reifen Test"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|1000ps|contitrailattack",
+    "event_id": "3d06ade09c083ac407ed6b2f7a9065f2b14cb6e9",
+    "alternate_sources": []
+  },
+  {
     "title": "Continental: EMS-Highlight wird „sicherlich der Brabus Bodo“ - Reifenpresse.de",
     "summary": "Continental: EMS-Highlight wird „sicherlich der Brabus Bodo“ &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUkFXazEwZlAtNld2SXJYU1V4cS05UWF1Nmtuei0tQTdYTF80U01ISzBfUlVNYWNLTzI4WjJEUVRFUW9OQlJtRTN3MDBLOXRqRVl6UzllNWhBajJjcDlEMlI0S3VkWXRSOGRycmRTWUxJSGZteUxnWjZ3UUVfQU9SRnQyX1RZRFlHQTVUQkI1X3NfSHo5U1BHNg?oc=5",
@@ -200,33 +232,6 @@
     },
     "event_family": "continental|brabus|highlight|reifenpresse|sicherlich",
     "event_id": "c1087c360dd526d225e179d35e1d087256ceeeca",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental ContiTrailAttack 4: Neuer 90/10-Reifen ab 2027 - 1000PS",
-    "summary": "Continental ContiTrailAttack 4: Neuer 90/10-Reifen ab 2027 &nbsp;&nbsp; 1000PS",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGFWdU90dlFqWEtJNGtoRVRUaGtyaG83Z0RZNTVjTkhsdGtWbkRuejE4czVEUVUwX3VHUGpCVU5YbzhyV3dITWhvQzBtbTZTb1NvYUd0UWt4anZZMTdmQkptRmZscnZ4eWdLQ1VvRGRCMENfd01kZDJkSUg1MjlRbXlYSFJOdHJ6T0xVUlRSZXIzY0NkQjRfQmpCWTl0MzBDRmF1cXp30gGuAUFVX3lxTE9YWFlUSUR2Ny10dk1ieTEyZ2R4aWNoNk9qUUJ4YVl0NEF3REh3M2dnV3E1OGcxWHpYVDZyWTJtSTdnR3g3UVlVcjZ5blNtelVHU2Fjc1QtLTRCZ3VJN2dXcHgxUHFIMTVFS3hoSnRmTnpCUmtyNG96bWN6WjZLeGpZVUxrcmkxVngwOG5HSnhlVWVUaXJlZ0hoOTBLeGl3bDFyRlowdk5OZnl1X3lSUQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-10-27T07:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie",
-      "Continental Reifen Neuheit",
-      "Continental Reifen Test"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|1000ps|contitrailattack",
-    "event_id": "3d06ade09c083ac407ed6b2f7a9065f2b14cb6e9",
     "alternate_sources": []
   },
   {
@@ -637,6 +642,7 @@
     "published_at": "2026-12-17T13:18:24+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
@@ -1021,19 +1027,26 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Continental AG",
-    "summary": "Continental erreicht im CDP-Klimarating die Note „A“ &nbsp;&nbsp; Continental AG",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TWxvbTZzSGpZbDJuLXc1VnU5bnRTVnBmdy1WSjhZS3U3TWdtSHc1YTA4RldCRkN2c09UQ1NhUVZuZDh2T0p4WHVuM3R3aW9EbEloTE4yYXFrTkdBdkhuTDJNamZiYXI4RUFqU25OaHVGOWljdFhXdm16MVBSUQ?oc=5",
+    "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Flotte.de",
+    "summary": "Continental erreicht im CDP-Klimarating die Note „A“ &nbsp;&nbsp; Flotte.de",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVg3eFc1LU04SDExYVFWcWZqTXZPLW5LUzNPelFpd3R1UXh1SmhtaUM2NkxBWGlkbUY3YTJWMTBGTGxEMGc1MXY5cmstbjhiTktUck9sbHIxZ1BoX3hsdS0yemk3MWRENElrNnhzRGItOGhIV2hFZjJtN2RBcmRVMEY2a0I4YzlTcVdtZmI1Yw?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-08T08:00:00+00:00",
+    "published_at": "2026-12-09T14:30:10+00:00",
     "matched_queries": [
+      "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen neue Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Nachhaltigkeit",
+      "Continental Korbach Werk Produktion",
       "Continental Korbach Produktion",
-      "Continental Korbach Standort"
+      "Continental Korbach Mitarbeiter",
+      "Continental Korbach Standort",
+      "Continental Korbach Energie",
+      "Continental Stöcken Werk Produktion"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -1047,9 +1060,22 @@
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|erreicht|klimarating",
+    "event_family": "continental|erreicht|flotte|klimarating",
     "event_id": "faf7fed68d4117d83b40a376469c002c89c8608c",
-    "alternate_sources": []
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Flotte.de",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVg3eFc1LU04SDExYVFWcWZqTXZPLW5LUzNPelFpd3R1UXh1SmhtaUM2NkxBWGlkbUY3YTJWMTBGTGxEMGc1MXY5cmstbjhiTktUck9sbHIxZ1BoX3hsdS0yemk3MWRENElrNnhzRGItOGhIV2hFZjJtN2RBcmRVMEY2a0I4YzlTcVdtZmI1Yw?oc=5",
+        "published_at": "2026-12-09T14:30:10+00:00"
+      },
+      {
+        "source": "news.google.com",
+        "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TWxvbTZzSGpZbDJuLXc1VnU5bnRTVnBmdy1WSjhZS3U3TWdtSHc1YTA4RldCRkN2c09UQ1NhUVZuZDh2T0p4WHVuM3R3aW9EbEloTE4yYXFrTkdBdkhuTDJNamZiYXI4RUFqU25OaHVGOWljdFhXdm16MVBSUQ?oc=5",
+        "published_at": "2026-12-08T08:00:00+00:00"
+      }
+    ]
   },
   {
     "title": "Continental rückt Gesamtkosten pro Kilometer in den Fokus - TIR transNews",
