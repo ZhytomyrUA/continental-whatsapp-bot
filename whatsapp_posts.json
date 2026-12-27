@@ -129,31 +129,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental Aerospace Technologies übernimmt Penn Yan Aero, Spezialisten für die Überholung von Kolbentriebwerken - Avi-Go",
-    "summary": "Continental Aerospace Technologies übernimmt Penn Yan Aero, Spezialisten für die Überholung von Kolbentriebwerken &nbsp;&nbsp; Avi-Go",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GV1FvRndZNlhOMTB2bVFrd2JZc3F6Mm1Wd0xQYjR1ZkJHbnNabUdZYWo5MEhnZkdrNXZOVDVIeTg3QmN4RXlqNGJPUVBlbmN6eE1yLXNsbUUtWlBDWi1YWFZZZ3NaRkVXQ1hmQ0x2X0JVSVF5d0RTOWRFcTJnUQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-07T18:46:05+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": false,
-      "nearby": false,
-      "title_factory": true,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aerospace|kolbentriebwerken|spezialisten|technologies|uberholung",
-    "event_id": "49d0478115451ccf362d1b7f810c89a178d1f540",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten - Avi-Go",
     "summary": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten &nbsp;&nbsp; Avi-Go",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XMTRIUmd3WURBRzlyaXlZcE5MTXA3ZVlNZF91VVlJZXFCblFFNlM2ZUpYdnQ3bDVacUdBYTk1SWxjbGlYd0dhN2xybk5qLWNvcFNyQ01MQk1td2JvbXNiSTFzSDRzX1NacFFkWGJpdmJiOFZPcFhoSGxWdFF1dw?oc=5",
@@ -608,7 +583,7 @@
     "summary": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell &nbsp;&nbsp; MarketScreener Deutschland",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlRfQkI1aldSMG1FOVVZLW1sOC1pX09jY0lDajFDbzdVZ3RfMHBXTHlrbHJvazhiVG1MVDVSRDVicERaVnd3RTFBTGdrN1ZEMUwyd01MYjNXd0pyMW5rb00tVGQ2ZHAwRG0yVDc1LWdfTFhvekt4U05xQXhBRk1TOHFBX1c3ZTV5NUZocFZDSlJ3UERwNnIxTHAzRW80eV85Sm5SMkpsdEJMTkM4TXh4dVlQV0lhZEF2NDVYMVpDQmFNRFhvMEFBNA?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-09T08:00:00+00:00",
+    "published_at": "2026-12-09T08:37:26+00:00",
     "matched_queries": [
       "Continental Reifen Technologie"
     ],
@@ -655,6 +630,32 @@
     },
     "event_family": "continental|fahrt|reifenpresse|skoda",
     "event_id": "d13fdd405b8ecacfca761fd4909a58653be3912b",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental entdeckt die Stärke des Reifengeschäfts - NTG24",
+    "summary": "Continental entdeckt die Stärke des Reifengeschäfts &nbsp;&nbsp; NTG24",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlNJQ21XUTBWNFMzNTVTWEZPY2YtclMza2cyZ1VfTTVaU1VVYW90MGtyVWNlWXFUSGVpN2ctOUhEWjVrdER1Y2FJa2drWWo3TkQ0MW11TVFvMUVxLS10WkYtR250TlFQVXZSaVlDSVN3NmVLVl8tMXJPQTJoQ05Vb1A1YllLVGV1R3otdERJUlFSeDQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-26T13:20:28+00:00",
+    "matched_queries": [
+      "Continental Reifen Fabrik Deutschland",
+      "Continental Reifen Technologie"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|entdeckt|ntg24|reifengeschafts|starke",
+    "event_id": "d984cff743c50c2a74e6698f5b9c444e4c8c5237",
     "alternate_sources": []
   },
   {
@@ -978,31 +979,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover - HAZ",
-    "summary": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover &nbsp;&nbsp; HAZ",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQkRnZDhHdTlpNUZfeTlxSHhKd2t4SHY2N3FDUkRTZ1VJTlV6SEdBaG94NUJ4c2RVNi15bzJkclJkU2dUb0Q4NHRPUjEyd3Q5bWxjMDQ3SVM5VFZQNkZUNHViZUNZX2ZUX2pMYzhZM21EZkNJZDJBYWUyU0hyRVZINW44N2FJNVdVSV9HVUUyRGRxc21iZlNnSFMwT1BMMV9maEpheU1SdllRZHJfUy1LQl9FemlMZnlhOTM5R2ZDU29rU0tRZTNGZW1wZFV0a0lIRjlN0gHvAUFVX3lxTFBHY2tvQkRhMHc0S0tBSHRKS1lsRDJHYms3R1Mwb3k1ZWRZbW1vU1JCZUZoYnc3M3NhUEF0LWF5bkNVMmlPbHJYY3BBWXZ5N3RPOWpPOVJVd3NVWmVQVjlDMWJacy1oODJQX3dfRm8xOExpU1M2MU5EUlVMYWpBa0JiMGlEREpNOHVveS16SGV5NkhCVC10Tkd4bE9UblZKWEcyQk9XZkJjU2lyajRkazU1WV9nSkg0d3BvX2cwUEwzdGNMYVZUVTVZYlBKejNYUXlhWFBoUWFjbTJ4amZCZXN4TnQ0bHl5MWRSUEwzaGdn?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-19T10:37:27+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|beendet|contitech|hannover|tochter|verwaltungsabbau",
-    "event_id": "be67f1d05636afa1ebd7d0fb816ed0f5ce0d0e80",
-    "alternate_sources": []
-  },
-  {
     "title": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero - Avi-Go",
     "summary": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero &nbsp;&nbsp; Avi-Go",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QR29mejdaQzNJcGRmTUFPYkJabDRsYTVFRXNTWmw4d3NRTHRUcEo4OVNoX2hYcmNEZWZrUk1TMXpYMV9YVlpCeUdSeHlkQkZOVGdhd1NlRjBCcmFnTW92R2t5dFlxdDl2am1pN3lqb0RXMzg2RHQwUzlHZVJNdw?oc=5",
@@ -1051,6 +1027,31 @@
     },
     "event_family": "continental|aumovio|beendet|betrieb|ehemals|geplant",
     "event_id": "2a9a11a61e407c7f46011dd789a2ffdb0305cf1e",
+    "alternate_sources": []
+  },
+  {
+    "title": "Bentley Continental GTC Mulliner: V8-Hybrid mit fast 400.000 Euro - Dosya Haber",
+    "summary": "Bentley Continental GTC Mulliner: V8-Hybrid mit fast 400.000 Euro &nbsp;&nbsp; Dosya Haber",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTjVQclBxTS1FTXc2SjZHejM3R21yemRhaUR4Wl9sUG5ZWlRWa21hSnFXSTBSYy1zSm5VSlBzR0h6SFJ3dUdrb1B4amt3WmxhV0RLYnZXbmUwcGtFWUQtMmlJdDdFQkpQaXllelg4Nl8wSktuZWZzTG1teUNrN2RCWGxKSUNOSVZTdXdxM1R5dDRzTTRNRXQxTFhadzhiMmhJX2hIbDd5MFFQb0E?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-26T15:48:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Test"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|bentley|dosya|haber|hybrid|mulliner",
+    "event_id": "9870ed57220e1f592281664a70b7bf1484a36612",
     "alternate_sources": []
   }
 ]
