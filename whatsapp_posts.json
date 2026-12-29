@@ -14,8 +14,6 @@
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
       "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
-      "Continental Korbach Standort",
       "Continental Korbach Energie"
     ],
     "score": 2900,
@@ -262,6 +260,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
@@ -451,8 +450,7 @@
     "source": "news.google.com",
     "published_at": "2026-12-03T08:00:00+00:00",
     "matched_queries": [
-      "Continental Lkw Reifen",
-      "Continental Motorsport Reifen"
+      "Continental Lkw Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -479,8 +477,7 @@
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
-      "Continental Lkw Reifen",
-      "Continental Motorsport Reifen"
+      "Continental Lkw Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -680,7 +677,6 @@
     "published_at": "2026-12-28T12:35:33+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Technologie",
       "Continental Pkw Reifen"
     ],
     "score": 200,
@@ -697,7 +693,20 @@
     },
     "event_family": "continental|fahrt|skoda|wirtschaft",
     "event_id": "63434fd39354ef5d1c454551748a4e2e8565873a",
-    "alternate_sources": []
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHQ5MG9sNEV5U202aFdOd2pOWm04OVNYUzVBa2tsNEN4Q2d6aHV1RUJ2azgxWWg3S0ZkU19qZUJGOGxKWXVibmpGcG1mS2N3Y0hqbndabzdObEMtVld2anhWZWpIemJub29BM0RDcDNuWTBaU0tCSi05YXBmbXQtMUdodVRWUQ?oc=5",
+        "published_at": "2026-12-28T12:35:33+00:00"
+      },
+      {
+        "source": "news.google.com",
+        "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQm1ET2xTbjdTdXhsaE1iQVZsWTJibXlnME9WSkxFaDIyQldQS2ItVVQ3Q0Q3U29MU1lDeHd3d2U5NUg4VU9KcTgxU0ZUVHVJd21uQVU1ZmRjbjVJbUpFREZ0OUpLWnZyVnY3R2dFNHk4WGFJb3pza04wa19ZdDdwQl8xQkNRUXlnaVZv?oc=5",
+        "published_at": "2026-12-21T15:11:08+00:00"
+      }
+    ]
   },
   {
     "title": "15 Winterreifen im Test: Dieses No-Name-Modell bremst auf Schnee besser als Pirelli, Continental und Goodyear - Netzwelt",
@@ -896,6 +905,7 @@
     "published_at": "2026-11-24T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen",
@@ -915,31 +925,6 @@
     },
     "event_family": "continental|hannover|projekte|region|soziale|spendet",
     "event_id": "5da6dddd5fe21a7981cf5bbe3fbe33134de59132",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental richtet die Subregion Alps neu aus - TIR transNews",
-    "summary": "Continental richtet die Subregion Alps neu aus &nbsp;&nbsp; TIR transNews",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFZRdDB3MGVVWWMtcUk3M3FudWlreVk4OVNCamUzOFZvZ25XWVlnOUM2TnlqbVJQN0lWSk5leW5xaGhMQ1p4bGE2bnFYN2lvdWdlVWVRZ0NLOURPcmdabFhzQldFNXg0d2tVOFNoV09zRzlVcEVaZ3ZLeWo3NzFoWi1IV3lzQ3RRT3MtTQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-27T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Lkw Reifen"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|richtet|subregion|transnews",
-    "event_id": "e9505bb47b8349a25e55f7fc0a7ab7ebfe8e2d22",
     "alternate_sources": []
   },
   {
