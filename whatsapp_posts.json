@@ -10,6 +10,7 @@
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
       "Continental Korbach Produktion",
@@ -77,8 +78,7 @@
       "Continental Reifen neue Produktion",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen",
-      "Continental Hannover Reifenwerk Produktion",
-      "Continental Deutschland Reifenwerk Mitarbeiter"
+      "Continental Hannover Reifenwerk Produktion"
     ],
     "score": 1730,
     "category": "FACTORY_PRODUCTION",
@@ -256,30 +256,28 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental hebt Jahresprognose nach starkem Reifengeschäft an - PROFI Werkstatt",
-    "summary": "Continental hebt Jahresprognose nach starkem Reifengeschäft an &nbsp;&nbsp; PROFI Werkstatt",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGlWZ2FaSy1qdGZwV3VJR2NtQ3IyMjMwX2hOdThhS0pQaExhYUVRN3JSV1pQc3lQMi1ob3dsUTNYSlhieFNVb0FuSE8yU2owT1ZkdzBOWkFZT1NuenIzaEc2SnphN2xvNk9RYWlsUTFTYnEzYnRlMkdZb3Q5VkM0a2xTWkdNZTd5Q3BpUm5ZWmtnNks2bU1ORWh1VTVMZHoxVnlWZFRyc2QxdlYxaGRFbmdR?oc=5",
+    "title": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus - Automobilwoche",
+    "summary": "Continental hebt Prognose an: Umbau zum reinen Reifenkonzern zahlt sich aus &nbsp;&nbsp; Automobilwoche",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSDIxVVZ5XzJ5WVV5WmQtY3NERWlwTUtHM1dfOTM3eTczS19idHBGOERTeEo4eFNSdDZWU2ZyeE9RaE9KRHZwcHZWbHBPSnBJbDc4dW9oaFQ1Zi1NYWptcGF5enM0bDgwSm5feE8wbWRwOGNRaXFuX0Y3dHd4cFVzOExrZVM0WnNVWTBudkpGUkN0NVp4aWpnX19HSVJ0a2ZSdGVacWFXTGFQSnNzOUlpc0VfdEM5cnVKVVJ5NklqbDJPVUQtMmJWNVNSbjhFTEhWb0V1NFVOR1Y?oc=5",
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Innovation",
-      "Continental Lkw Reifen",
-      "Continental Pkw Reifen"
+      "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
     "korbach_priority": false,
     "factory_evidence": {
       "location": false,
-      "factory_noun": true,
+      "factory_noun": false,
       "action": false,
       "nearby": false,
-      "title_factory": true,
+      "title_factory": false,
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|jahresprognose|profi|reifengeschaft|starkem|werkstatt",
-    "event_id": "771a459ed1243451306e398529a23cc23a1030a1",
+    "event_family": "continental|automobilwoche|prognose|reifenkonzern|reinen|umbau",
+    "event_id": "9ba1f8c9fd954056c8d8967330f4e7846d95cc42",
     "alternate_sources": []
   },
   {
@@ -453,7 +451,8 @@
     "source": "news.google.com",
     "published_at": "2026-12-03T08:00:00+00:00",
     "matched_queries": [
-      "Continental Lkw Reifen"
+      "Continental Lkw Reifen",
+      "Continental Motorsport Reifen"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -601,6 +600,7 @@
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
+      "Continental Lkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -626,11 +626,9 @@
     "source": "news.google.com",
     "published_at": "2026-12-24T18:53:42+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
       "Continental Lkw Reifen",
-      "Continental Pkw Reifen"
+      "Continental Nachhaltigkeit"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -672,6 +670,33 @@
     },
     "event_family": "continental|entdeckt|ntg24|reifengeschafts|starke",
     "event_id": "d984cff743c50c2a74e6698f5b9c444e4c8c5237",
+    "alternate_sources": []
+  },
+  {
+    "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
+    "summary": "Škoda Epiq fährt ab Werk auf Continental-Reifen &nbsp;&nbsp; AUTO&amp;Wirtschaft",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHQ5MG9sNEV5U202aFdOd2pOWm04OVNYUzVBa2tsNEN4Q2d6aHV1RUJ2azgxWWg3S0ZkU19qZUJGOGxKWXVibmpGcG1mS2N3Y0hqbndabzdObEMtVld2anhWZWpIemJub29BM0RDcDNuWTBaU0tCSi05YXBmbXQtMUdodVRWUQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-28T12:35:33+00:00",
+    "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Technologie",
+      "Continental Pkw Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|fahrt|skoda|wirtschaft",
+    "event_id": "63434fd39354ef5d1c454551748a4e2e8565873a",
     "alternate_sources": []
   },
   {
@@ -816,7 +841,6 @@
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
-      "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
@@ -872,7 +896,6 @@
     "published_at": "2026-11-24T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen",
@@ -892,6 +915,31 @@
     },
     "event_family": "continental|hannover|projekte|region|soziale|spendet",
     "event_id": "5da6dddd5fe21a7981cf5bbe3fbe33134de59132",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental richtet die Subregion Alps neu aus - TIR transNews",
+    "summary": "Continental richtet die Subregion Alps neu aus &nbsp;&nbsp; TIR transNews",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFZRdDB3MGVVWWMtcUk3M3FudWlreVk4OVNCamUzOFZvZ25XWVlnOUM2TnlqbVJQN0lWSk5leW5xaGhMQ1p4bGE2bnFYN2lvdWdlVWVRZ0NLOURPcmdabFhzQldFNXg0d2tVOFNoV09zRzlVcEVaZ3ZLeWo3NzFoWi1IV3lzQ3RRT3MtTQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-27T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Lkw Reifen"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|richtet|subregion|transnews",
+    "event_id": "e9505bb47b8349a25e55f7fc0a7ab7ebfe8e2d22",
     "alternate_sources": []
   },
   {
