@@ -8,6 +8,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Nachhaltigkeit",
@@ -40,11 +41,14 @@
     "source": "news.google.com",
     "published_at": "2026-11-23T08:00:00+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Werk Schließung",
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen",
       "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter",
       "Continental Deutschland Werk Schließung"
     ],
     "score": 1780,
@@ -70,6 +74,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen Fabrik Deutschland",
       "Continental Reifen neue Produktion",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen",
@@ -100,6 +105,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -289,8 +295,10 @@
     "source": "news.google.com",
     "published_at": "2026-11-06T08:00:00+00:00",
     "matched_queries": [
+      "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -361,6 +369,7 @@
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
@@ -424,7 +433,8 @@
     "source": "news.google.com",
     "published_at": "2026-11-25T08:00:00+00:00",
     "matched_queries": [
-      "Continental Hannover Reifenwerk Produktion"
+      "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -599,25 +609,38 @@
     "source": "news.google.com",
     "published_at": "2026-12-24T18:53:42+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
-      "Continental Lkw Reifen"
+      "Continental Reifen Test"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
     "korbach_priority": false,
     "factory_evidence": {
       "location": false,
-      "factory_noun": true,
+      "factory_noun": false,
       "action": false,
       "nearby": false,
-      "title_factory": true,
+      "title_factory": false,
       "title_action": false,
       "generic_product": false
     },
     "event_family": "continental|aboutfleet|fahrt|skoda",
-    "event_id": "004d8cdee20520ebe0aef7ef1724cb9190eebf3c",
-    "alternate_sources": []
+    "event_id": "d4e288222158a05b0e088d7027b7159d9a69ed51",
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen | - aboutFLEET",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZml1dVdFc1lXTmFmVHBmU2Z0MDQtX3Vxel90dmVIY3paU2NaUlFPZlVZWHNQS28zaUNjNlhtRzloQVR1QVFmN2RtWTJKUlA4OWc1SEMzeF9MS0pYajNyZG1ab0JzTjFoMlZkM3FnQjEzTWdvUTZtdWpFTHd0WUI1ZFlB?oc=5",
+        "published_at": "2026-12-24T18:53:42+00:00"
+      },
+      {
+        "source": "news.google.com",
+        "title": "Continental-Reifen für den neuen BMW i3 | - aboutFLEET",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sRFF4cGY5T2NScUlhOENCdm93U3FIYWt2Z2NIV1lneUUyS0dES21tejVOQnliMEpnV1U5RWw0dGgwbUtYbkNPbGM5SXRDdmhxbmZiMDlELVhOd2pBa1cteVVWbS0zZTREa29XbFBCZW1WZDNldmxJ?oc=5",
+        "published_at": "2026-12-10T08:00:00+00:00"
+      }
+    ]
   },
   {
     "title": "Continental entdeckt die Stärke des Reifengeschäfts - NTG24",
@@ -770,6 +793,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen neue Produktion",
@@ -829,6 +853,7 @@
     "published_at": "2026-11-16T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen"
@@ -857,6 +882,7 @@
     "published_at": "2026-11-24T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Pkw Reifen",
@@ -948,6 +974,7 @@
     "source": "news.google.com",
     "published_at": "2026-12-10T08:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen neue Produktion",
       "Continental Nutzfahrzeugreifen",
       "Continental Lkw Reifen",
       "Continental Pkw Reifen"
@@ -1052,7 +1079,8 @@
     "published_at": "2026-12-24T16:42:22+00:00",
     "matched_queries": [
       "Continental Reifen Werk Schließung",
-      "Continental Mitarbeiter Werk"
+      "Continental Mitarbeiter Werk",
+      "Continental Deutschland Werk Schließung"
     ],
     "score": 150,
     "category": "COMPANY",
