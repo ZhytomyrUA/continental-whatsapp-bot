@@ -14,7 +14,6 @@
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
       "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
       "Continental Korbach Standort",
       "Continental Korbach Energie"
     ],
@@ -45,7 +44,6 @@
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Werk Schließung",
       "Continental Mitarbeiter Werk",
-      "Continental Lkw Reifen",
       "Continental Motorsport Reifen",
       "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter",
@@ -128,11 +126,11 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten - Avi-Go",
-    "summary": "Continental Aerospace Technologies übernimmt Aircraft Specialties Services, einen Tulsaer Betrieb für Kolbenmotor-Komponenten &nbsp;&nbsp; Avi-Go",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XMTRIUmd3WURBRzlyaXlZcE5MTXA3ZVlNZF91VVlJZXFCblFFNlM2ZUpYdnQ3bDVacUdBYTk1SWxjbGlYd0dhN2xybk5qLWNvcFNyQ01MQk1td2JvbXNiSTFzSDRzX1NacFFkWGJpdmJiOFZPcFhoSGxWdFF1dw?oc=5",
+    "title": "Continental Aerospace Technologies übernimmt AeroTec Engines aus Nova Scotia – den vierten Triebwerkswartungsbetrieb seit Ende November - Avi-Go",
+    "summary": "Continental Aerospace Technologies übernimmt AeroTec Engines aus Nova Scotia – den vierten Triebwerkswartungsbetrieb seit Ende November &nbsp;&nbsp; Avi-Go",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TY1BYdG5PdHNVNGFFX3E2TVNrXy1JM3pXWVN5b1RxUE04b2FYZTBuRzV3aTBwbDNFbWQ5dElQaUx4NHBNR0ZoQS11UklnY18tSVBvM1VpN0tDc1hjZVlBY0pUbmZyRFJmT3pwclI5NTR5NEEtT1lpTlpVOGZCdw?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-23T22:41:13+00:00",
+    "published_at": "2026-12-25T22:24:22+00:00",
     "matched_queries": [
       "Continental Reifen Technologie"
     ],
@@ -141,15 +139,15 @@
     "korbach_priority": false,
     "factory_evidence": {
       "location": false,
-      "factory_noun": false,
+      "factory_noun": true,
       "action": false,
       "nearby": false,
-      "title_factory": false,
+      "title_factory": true,
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|aerospace|aircraft|betrieb|einen|kolbenmotor",
-    "event_id": "c4c6f2f430c1443653ea8d1fd6235ad653f4fc30",
+    "event_family": "continental|aerospace|aerotec|engines|november|scotia",
+    "event_id": "b8ab43c912adee7f353e98ff4f59e9923c508652",
     "alternate_sources": []
   },
   {
@@ -244,7 +242,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 200,
@@ -276,8 +273,7 @@
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
-      "Continental Reifen Neuheit",
-      "Continental Nachhaltigkeit"
+      "Continental Reifen Neuheit"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -315,8 +311,6 @@
     "source": "news.google.com",
     "published_at": "2026-11-09T05:22:57+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie"
     ],
     "score": 200,
@@ -345,6 +339,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -624,6 +619,7 @@
     "source": "news.google.com",
     "published_at": "2026-12-26T13:20:28+00:00",
     "matched_queries": [
+      "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Technologie"
     ],
     "score": 200,
@@ -649,6 +645,7 @@
     "source": "news.google.com",
     "published_at": "2026-12-28T12:35:33+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Lkw Reifen",
@@ -798,6 +795,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-04T08:00:00+00:00",
     "matched_queries": [
+      "Continental Reifen Technologie",
       "Continental Lkw Reifen",
       "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
@@ -847,31 +845,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Endlich Leistung für Royal Enfield: Mehr als 55 PS in der neuen Continental GT 750? - MOTORRAD",
-    "summary": "Endlich Leistung für Royal Enfield: Mehr als 55 PS in der neuen Continental GT 750? &nbsp;&nbsp; MOTORRAD",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFdLbUVzZi1Ba0FuMHEzWGpHT0d5SHdNZklMTWRXajg4Y0pRbW5mUmt3Zlc5WW5sUWVsQmQ1RjgtcGdlcUxORVp5NjRpdTBxLWpYRmNJbk0yUmJtYXAxUEhFNVc0d0FTaFJ4SkhJNmQwRUVUTElyMzZEdDNuYU1maE1GOTY0cVFTSnJCeDNhTXBvWTR1WUJGN3UwQQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-16T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Test"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|endlich|enfield|leistung|motorrad|royal",
-    "event_id": "22dbdc16e47d98a59e46736d8a498c6fe1437d52",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover - Continental AG",
     "summary": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtN1NHOVZXcGtJTlE4Vmx5UllBc2tIbm9TOTdkX2M3WjVnTFVwZWZ5VUxmVEozYmdYb2VxVjgzTk9XZlA3dnV4Nm5vci0tTWEzdzNSb2tfTzA0cExmZWF1MF9CRFNfWDR5WDZONmdFSVktYllQcWNrdVNPQlUzUQ?oc=5",
@@ -899,31 +872,6 @@
     },
     "event_family": "continental|hannover|projekte|region|soziale|spendet",
     "event_id": "5da6dddd5fe21a7981cf5bbe3fbe33134de59132",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental richtet die Subregion Alps neu aus - TIR transNews",
-    "summary": "Continental richtet die Subregion Alps neu aus &nbsp;&nbsp; TIR transNews",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFZRdDB3MGVVWWMtcUk3M3FudWlreVk4OVNCamUzOFZvZ25XWVlnOUM2TnlqbVJQN0lWSk5leW5xaGhMQ1p4bGE2bnFYN2lvdWdlVWVRZ0NLOURPcmdabFhzQldFNXg0d2tVOFNoV09zRzlVcEVaZ3ZLeWo3NzFoWi1IV3lzQ3RRT3MtTQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-27T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Lkw Reifen"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|richtet|subregion|transnews",
-    "event_id": "e9505bb47b8349a25e55f7fc0a7ab7ebfe8e2d22",
     "alternate_sources": []
   },
   {
@@ -971,7 +919,16 @@
     "source": "news.google.com",
     "published_at": "2026-12-08T08:00:00+00:00",
     "matched_queries": [
-      "Continental Korbach Produktion"
+      "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
+      "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Test",
+      "Continental Reifen Innovation",
+      "Continental Lkw Reifen",
+      "Continental Nachhaltigkeit",
+      "Continental Korbach Produktion",
+      "Continental Korbach Mitarbeiter",
+      "Continental Korbach Standort"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -1015,31 +972,6 @@
     },
     "event_family": "continental|fokus|gesamtkosten|kilometer|ruckt|transnews",
     "event_id": "15cdaf59d89d637e967d6b398ff563af1922548c",
-    "alternate_sources": []
-  },
-  {
-    "title": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero - Avi-Go",
-    "summary": "IAI erhält Freigabe für V2500-Turbinennabenprüfungen, AerFin erweitert Bestand an 737 MAX, Continental kauft Penn Yan Aero &nbsp;&nbsp; Avi-Go",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QR29mejdaQzNJcGRmTUFPYkJabDRsYTVFRXNTWmw4d3NRTHRUcEo4OVNoX2hYcmNEZWZrUk1TMXpYMV9YVlpCeUdSeHlkQkZOVGdhd1NlRjBCcmFnTW92R2t5dFlxdDl2am1pN3lqb0RXMzg2RHQwUzlHZVJNdw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-22T04:37:19+00:00",
-    "matched_queries": [
-      "Continental Nachhaltigkeit"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aerfin|bestand|erweitert|freigabe|kauft",
-    "event_id": "d3268ccf91293a8642318c9974ff1b84dde5bb49",
     "alternate_sources": []
   },
   {
