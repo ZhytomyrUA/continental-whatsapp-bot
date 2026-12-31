@@ -153,31 +153,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental Aerospace Technologies übernimmt AeroTec Engines aus Nova Scotia – den vierten Triebwerkswartungsbetrieb seit Ende November - Avi-Go",
-    "summary": "Continental Aerospace Technologies übernimmt AeroTec Engines aus Nova Scotia – den vierten Triebwerkswartungsbetrieb seit Ende November &nbsp;&nbsp; Avi-Go",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TY1BYdG5PdHNVNGFFX3E2TVNrXy1JM3pXWVN5b1RxUE04b2FYZTBuRzV3aTBwbDNFbWQ5dElQaUx4NHBNR0ZoQS11UklnY18tSVBvM1VpN0tDc1hjZVlBY0pUbmZyRFJmT3pwclI5NTR5NEEtT1lpTlpVOGZCdw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-25T22:24:22+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": false,
-      "nearby": false,
-      "title_factory": true,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aerospace|aerotec|engines|november|scotia",
-    "event_id": "b8ab43c912adee7f353e98ff4f59e9923c508652",
-    "alternate_sources": []
-  },
-  {
     "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - DIE ZEIT",
     "summary": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; DIE ZEIT",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlBNajhOamdaejhjcGZaT0FmSGcyakNxbktiV2hhYVVNUnNFUWRwWU13Sm9GeUc3aS1MMVVWcWIwb29jSEt4V0RoYzVPSDVvSHg2azduYnRsUFVuY1pMUE8zWGUzOURsRHAzN2FYWFZHbDlld3V4QlpqSTdwVWZNdWpndE1UbDJOcnFpbHFUNjBKcEcxaWc?oc=5",
@@ -298,6 +273,7 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
+      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -369,7 +345,6 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -577,12 +552,13 @@
     "summary": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-17T13:18:24+00:00",
+    "published_at": "2026-12-17T08:00:00+00:00",
     "matched_queries": [
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -648,7 +624,6 @@
     "source": "news.google.com",
     "published_at": "2026-12-26T13:20:28+00:00",
     "matched_queries": [
-      "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Technologie"
     ],
     "score": 200,
@@ -674,7 +649,6 @@
     "source": "news.google.com",
     "published_at": "2026-12-28T12:35:33+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Lkw Reifen",
@@ -766,8 +740,7 @@
     "source": "news.google.com",
     "published_at": "2026-11-03T08:00:00+00:00",
     "matched_queries": [
-      "Continental Reifen Neuheit",
-      "Continental Reifen Test"
+      "Continental Reifen Neuheit"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -989,6 +962,31 @@
     },
     "event_family": "continental|erreicht|klimarating",
     "event_id": "faf7fed68d4117d83b40a376469c002c89c8608c",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental verbessert sich im CDP-Klimarating auf Note „A“ - busplaner.de",
+    "summary": "Continental verbessert sich im CDP-Klimarating auf Note „A“ &nbsp;&nbsp; busplaner.de",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkZyOE9FRGVpNElZUVZYTldIelpnbWR1bFNuS1VjV01EWElnLTZPVEtLTnI3MEpTQ3ZaNnBsZUxhYWg0T25OVEhYeE5lazdQY2VWMmVZcWY1LUxuTkVINThRQlg2WVVTWmlkOGJlUzNha1NUSWRpRFVqb1kxQmNicmhNeGpKS1NmbUo1MFZBWDNxUVBOTi1QaFlPckdGaXVDYUE?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Korbach Produktion"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|busplaner|klimarating|verbessert",
+    "event_id": "93ae994db9260a71eb0edd0698401cc48d4c2c60",
     "alternate_sources": []
   },
   {
