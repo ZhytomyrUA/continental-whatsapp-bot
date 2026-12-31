@@ -298,7 +298,6 @@
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
@@ -875,6 +874,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Endlich Leistung für Royal Enfield: Mehr als 55 PS in der neuen Continental GT 750? - MOTORRAD",
+    "summary": "Endlich Leistung für Royal Enfield: Mehr als 55 PS in der neuen Continental GT 750? &nbsp;&nbsp; MOTORRAD",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeFdLbUVzZi1Ba0FuMHEzWGpHT0d5SHdNZklMTWRXajg4Y0pRbW5mUmt3Zlc5WW5sUWVsQmQ1RjgtcGdlcUxORVp5NjRpdTBxLWpYRmNJbk0yUmJtYXAxUEhFNVc0d0FTaFJ4SkhJNmQwRUVUTElyMzZEdDNuYU1maE1GOTY0cVFTSnJCeDNhTXBvWTR1WUJGN3UwQQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-16T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Test"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|endlich|enfield|leistung|motorrad|royal",
+    "event_id": "22dbdc16e47d98a59e46736d8a498c6fe1437d52",
+    "alternate_sources": []
+  },
+  {
     "title": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover - Continental AG",
     "summary": "Continental spendet 10.000 Euro für soziale Projekte in der Region Hannover &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtN1NHOVZXcGtJTlE4Vmx5UllBc2tIbm9TOTdkX2M3WjVnTFVwZWZ5VUxmVEozYmdYb2VxVjgzTk9XZlA3dnV4Nm5vci0tTWEzdzNSb2tfTzA0cExmZWF1MF9CRFNfWDR5WDZONmdFSVktYllQcWNrdVNPQlUzUQ?oc=5",
@@ -1046,32 +1070,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Ehemals Continental: Aumovio beendet Betrieb in Gifhorn wie geplant - HAZ",
-    "summary": "Ehemals Continental: Aumovio beendet Betrieb in Gifhorn wie geplant &nbsp;&nbsp; HAZ",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSU93TUlmVFR0NEQ2Q043cERwNVN3M0g0ZElJQkxCc2kyeTRXNHdfMkI3VWJoQmlNcXRWMmtoNEdfMzhjNDR0ZmtOVEhwM1ZfRHBBazBjWmRCNnBZMGVQMm9pdjBuWU9YM0JaUDdRQW0tbGRxczZPV0gtV2FfaVlVUjlVNjN6Mnl4UjFuVUdiT3ZxLVMxUHlsNnlzMmdFRGs3ODFMLWgteXpsYTNIa3JwOGZiUjF0M3ZqRXRxaFA4TXVkWi1wWWZvaFMxZ0xsV1NxanZr0gHvAUFVX3lxTE04dDFZbVRwYXIybVpZZktud0hNblA5WG1jZGNoRHVPaHVaMFczVkpqWDZ1RDFwTjNidkR0NWFiWGZ2c1VDT1VucVRtWVd3cXU5OFRFXzl2QUI4WHZzQ0o0TW9semNicnpKdFo5ZVVRWnI4aWtEM0RSR1RKM2lESDVuRWlRMmt5RktNRVN0NDBGbDlaWnNqSGZybklhZlVBeVhoZm5ielVEaGpwYi1OU0RBY3YtVW5HWGI4NHduSFp5Zmd6NUd3aWxtR3JvdDZIdlIteFc1eUhTLUFiMk5WYmR1VU02QUFBUm1XRjVBYmZV?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-24T07:03:18+00:00",
-    "matched_queries": [
-      "Continental Mitarbeiter Werk",
-      "Continental Belegschaft Werk"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aumovio|beendet|betrieb|ehemals|geplant",
-    "event_id": "2a9a11a61e407c7f46011dd789a2ffdb0305cf1e",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental in Stolzenau: So läuft der Verkauf des Standortes - DIE HARKE",
     "summary": "Continental in Stolzenau: So läuft der Verkauf des Standortes &nbsp;&nbsp; DIE HARKE",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa19TdkpxRXR1U2dnalRNVkJOVHpFOUxmOFZENVlLWC1ZS2FmNGUwLU5SbXh6NFU5b0paSlozdHlqTE9lLVNKdlFGdUZUbVNkb1FjaFpLazRBRWlWYk1ZLTYyOU1ubHdobTlIYTdfWkhTVy1QY2tpcDItRWE0ZUhNYmxoZHhENUE4d0FSbU5WOEhsV2pQU19ObXlBdVJJSWh1Q1Ezb2FwRXJWX1RZek1pNklVTkg2dnZZTkhDUVZ5V0tSYnVLRW91YzRIaDV5VVFRNGJDazJpUHdVME5WUTZ3OG1ETdIB_wFBVV95cUxPT0hJYWl3VTB5czdZdDdDbkZJMEJHZ04xMTVneEVKYkRoTkxQM3VERzdjUjJUei1jWm10dVFiM1hzdmx2aElYZlNpcy1SR0FHUTVXc1h1U3RCOXlyM3J1ZTJLSURJQWxFTUxTTEVGMlgtQ05Zb1hFRWUtdVo2TGpYZHFYWWZrWV9mUldjS0FvcVJ3VVViVnB5cVdpbGcwTHRtQXRySkNBVy14Zkw0ZlZYTVBNN0k1SG84d0x6am9taG9sZzNTU1piT1FaNWsyY2lScjIzT080djd2NDFNQ01JZExGenpuY0YzZHJXdzN0RGlmTXlkUGhxRWkxOXQ1bEk?oc=5",
@@ -1121,6 +1119,31 @@
     },
     "event_family": "continental|bentley|dosya|haber|hybrid|mulliner",
     "event_id": "9870ed57220e1f592281664a70b7bf1484a36612",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental: Starke Performance – wie viel ist noch drin? - Der Aktionär",
+    "summary": "Continental: Starke Performance – wie viel ist noch drin? &nbsp;&nbsp; Der Aktionär",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHo4dTZqMWNKQ2JNMlVSeDVEUGxvVjFUSE5feEFHUnhfd21JT1hNcV9MaWJBYVpSTU4yOXJ0ZUpwbTZZY0QySnlDZmxJVFNqakxvZFVyRDM2YWVpOVFDSWhkMWJyYTdlSExlYklzTzVqU09MS0RjYTZ1VXNJQ0huX2t6TWpTV1hhelZXT2ppbnBwb1NPMmxaMlRhMkE3NzhZSE8yeFFTRzVWZ1NOMm5mcEJMNVZrOHVaMzljNA?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-30T13:59:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aktionar|performance|starke",
+    "event_id": "b83fd3bff7faf7be50782d4744706aeb78f828b3",
     "alternate_sources": []
   }
 ]
