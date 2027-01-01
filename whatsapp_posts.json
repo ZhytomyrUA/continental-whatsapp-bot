@@ -14,6 +14,7 @@
       "Continental Nachhaltigkeit",
       "Continental Korbach Werk Produktion",
       "Continental Korbach Produktion",
+      "Continental Korbach Mitarbeiter",
       "Continental Korbach Standort",
       "Continental Korbach Energie"
     ],
@@ -44,6 +45,7 @@
       "Continental Reifen Fabrik Deutschland",
       "Continental Reifen Werk Schließung",
       "Continental Mitarbeiter Werk",
+      "Continental Lkw Reifen",
       "Continental Motorsport Reifen",
       "Continental Hannover Reifenwerk Produktion",
       "Continental Deutschland Reifenwerk Mitarbeiter",
@@ -124,63 +126,6 @@
     "event_family": "continental|essen|fahrzeuge|motor|reifentechnologie|sportliche",
     "event_id": "73a1208b22d992e625e5eaeee767a761f7cac6c4",
     "alternate_sources": []
-  },
-  {
-    "title": "Continental Aerospace Technologies übernimmt AeroTec Engines aus Nova Scotia – den vierten Triebwerkswartungsbetrieb seit Ende November - Avi-Go",
-    "summary": "Continental Aerospace Technologies übernimmt AeroTec Engines aus Nova Scotia – den vierten Triebwerkswartungsbetrieb seit Ende November &nbsp;&nbsp; Avi-Go",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9TY1BYdG5PdHNVNGFFX3E2TVNrXy1JM3pXWVN5b1RxUE04b2FYZTBuRzV3aTBwbDNFbWQ5dElQaUx4NHBNR0ZoQS11UklnY18tSVBvM1VpN0tDc1hjZVlBY0pUbmZyRFJmT3pwclI5NTR5NEEtT1lpTlpVOGZCdw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-25T22:24:22+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 150,
-    "category": "CONTINENTAL_TECHNOLOGY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": false,
-      "nearby": false,
-      "title_factory": true,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aerospace|aerotec|engines|november|scotia",
-    "event_id": "b8ab43c912adee7f353e98ff4f59e9923c508652",
-    "alternate_sources": []
-  },
-  {
-    "title": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an - DIE ZEIT",
-    "summary": "Reifenhersteller: Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; DIE ZEIT",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYlBNajhOamdaejhjcGZaT0FmSGcyakNxbktiV2hhYVVNUnNFUWRwWU13Sm9GeUc3aS1MMVVWcWIwb29jSEt4V0RoYzVPSDVvSHg2azduYnRsUFVuY1pMUE8zWGUzOURsRHAzN2FYWFZHbDlld3V4QlpqSTdwVWZNdWpndE1UbDJOcnFpbHFUNjBKcEcxaWc?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-04T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Deutschland Reifenwerk Mitarbeiter"
-    ],
-    "score": 280,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|gewinnprognose|quartal|reifenhersteller|starkem",
-    "event_id": "3fe938f5bd33202caa011fb1e5000ec048508992",
-    "alternate_sources": [
-      {
-        "source": "news.google.com",
-        "title": "Continental hebt nach starkem Quartal Gewinnprognose an - Hamburger Abendblatt",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONktGSmJMaTBTMlhpRFZkUzJhNEdnNEp4bF9ZVnVvS2hjNmJ0N3lHZi1mYWNaanBfS2pFcVBSbDFsOXRKbHB0eWlDUF90bTdmVHNCVm9TQmZXbXBYSzkxTFQ5MXlhN1kza0Z3TG53eDdaNGQzTmJHQ0FYVTktSzVUWEJtanltenFVZVNMRFBIUTAyclEyd2YtYkw3TVQ5SW5NTzVLQUtRWWtmVGk2dXlnaVlxbFU5MEJp?oc=5",
-        "published_at": "2026-11-04T08:00:00+00:00"
-      }
-    ]
   },
   {
     "title": "Gewinn: Continental Gravity Reifenset - BikeX",
@@ -273,7 +218,8 @@
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
-      "Continental Reifen Neuheit"
+      "Continental Reifen Neuheit",
+      "Continental Nachhaltigkeit"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -303,31 +249,6 @@
         "published_at": "2026-11-05T08:00:00+00:00"
       }
     ]
-  },
-  {
-    "title": "Continental liefert Reifen für den neuen VW ID. Cross - AUTO&Wirtschaft",
-    "summary": "Continental liefert Reifen für den neuen VW ID. Cross &nbsp;&nbsp; AUTO&amp;Wirtschaft",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMUNpT2c3eXNlLXFuWFk0TFp5QlAyM2dpXzk1QnBoZzdNTW5ubklkQWczU0pZMnNVLXloanhZV3ROQUtHUEhKMWo3T3hMSTIydV9YZ3pZd0wwRkpyNHNDT0REeU1MWW1uaVBBMXdpYm9VYU1QamZWQXQxVXZDZXI0d3c1cjVhOG9TWGx0SEdrUQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-09T05:22:57+00:00",
-    "matched_queries": [
-      "Continental Reifen Technologie"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|cross|liefert|wirtschaft",
-    "event_id": "1079981daf900c3f9d3eab8c35f370c44d3cd338",
-    "alternate_sources": []
   },
   {
     "title": "Ab Werk auf Continental-Reifen: der neue Mercedes-AMG CLA - Continental AG",
@@ -549,12 +470,9 @@
     "source": "news.google.com",
     "published_at": "2026-12-17T08:00:00+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
-      "Continental Lkw Reifen",
-      "Continental Pkw Reifen",
-      "Continental Motorsport Reifen"
+      "Continental Korbach Reifen Produktion",
+      "Continental Reifen Werk Investition",
+      "Continental Mitarbeiter Werk"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -569,8 +487,21 @@
       "generic_product": false
     },
     "event_family": "continental|fahrt|reifenpresse|skoda",
-    "event_id": "d13fdd405b8ecacfca761fd4909a58653be3912b",
-    "alternate_sources": []
+    "event_id": "e8d4252d9776cfeebdbd0f5c2f3a4d8694370142",
+    "alternate_sources": [
+      {
+        "source": "news.google.com",
+        "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
+        "published_at": "2026-12-17T08:00:00+00:00"
+      },
+      {
+        "source": "news.google.com",
+        "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
+        "published_at": "2026-12-17T07:44:54+00:00"
+      }
+    ]
   },
   {
     "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen | - aboutFLEET",
@@ -645,10 +576,6 @@
     "source": "news.google.com",
     "published_at": "2026-12-28T12:35:33+00:00",
     "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Technologie",
-      "Continental Lkw Reifen",
       "Continental Pkw Reifen"
     ],
     "score": 200,
@@ -703,6 +630,31 @@
     },
     "event_family": "continental|besser|bremst|dieses|goodyear|modell",
     "event_id": "1b016daf90305c8404c39eda09d6567ed6101c5a",
+    "alternate_sources": []
+  },
+  {
+    "title": "Continental hebt nach starkem Quartal Gewinnprognose an - Hamburger Abendblatt",
+    "summary": "Continental hebt nach starkem Quartal Gewinnprognose an &nbsp;&nbsp; Hamburger Abendblatt",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONktGSmJMaTBTMlhpRFZkUzJhNEdnNEp4bF9ZVnVvS2hjNmJ0N3lHZi1mYWNaanBfS2pFcVBSbDFsOXRKbHB0eWlDUF90bTdmVHNCVm9TQmZXbXBYSzkxTFQ5MXlhN1kza0Z3TG53eDdaNGQzTmJHQ0FYVTktSzVUWEJtanltenFVZVNMRFBIUTAyclEyd2YtYkw3TVQ5SW5NTzVLQUtRWWtmVGk2dXlnaVlxbFU5MEJp?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Hannover Reifenwerk Produktion"
+    ],
+    "score": 230,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|abendblatt|gewinnprognose|hamburger|quartal|starkem",
+    "event_id": "df271b941afd075e0d0c3eeaaaa0ab143349635b",
     "alternate_sources": []
   },
   {
@@ -875,6 +827,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental richtet die Subregion Alps neu aus - TIR transNews",
+    "summary": "Continental richtet die Subregion Alps neu aus &nbsp;&nbsp; TIR transNews",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFZRdDB3MGVVWWMtcUk3M3FudWlreVk4OVNCamUzOFZvZ25XWVlnOUM2TnlqbVJQN0lWSk5leW5xaGhMQ1p4bGE2bnFYN2lvdWdlVWVRZ0NLOURPcmdabFhzQldFNXg0d2tVOFNoV09zRzlVcEVaZ3ZLeWo3NzFoWi1IV3lzQ3RRT3MtTQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-27T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Lkw Reifen"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|richtet|subregion|transnews",
+    "event_id": "e9505bb47b8349a25e55f7fc0a7ab7ebfe8e2d22",
+    "alternate_sources": []
+  },
+  {
     "title": "Continental erreicht im CDP-Klimarating die Note „A“ - Continental AG",
     "summary": "Continental erreicht im CDP-Klimarating die Note „A“ &nbsp;&nbsp; Continental AG",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54TWxvbTZzSGpZbDJuLXc1VnU5bnRTVnBmdy1WSjhZS3U3TWdtSHc1YTA4RldCRkN2c09UQ1NhUVZuZDh2T0p4WHVuM3R3aW9EbEloTE4yYXFrTkdBdkhuTDJNamZiYXI4RUFqU25OaHVGOWljdFhXdm16MVBSUQ?oc=5",
@@ -972,6 +949,31 @@
     },
     "event_family": "continental|fokus|gesamtkosten|kilometer|ruckt|transnews",
     "event_id": "15cdaf59d89d637e967d6b398ff563af1922548c",
+    "alternate_sources": []
+  },
+  {
+    "title": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover - HAZ",
+    "summary": "Contitech: Continental-Tochter beendet Verwaltungsabbau in Hannover &nbsp;&nbsp; HAZ",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQkRnZDhHdTlpNUZfeTlxSHhKd2t4SHY2N3FDUkRTZ1VJTlV6SEdBaG94NUJ4c2RVNi15bzJkclJkU2dUb0Q4NHRPUjEyd3Q5bWxjMDQ3SVM5VFZQNkZUNHViZUNZX2ZUX2pMYzhZM21EZkNJZDJBYWUyU0hyRVZINW44N2FJNVdVSV9HVUUyRGRxc21iZlNnSFMwT1BMMV9maEpheU1SdllRZHJfUy1LQl9FemlMZnlhOTM5R2ZDU29rU0tRZTNGZW1wZFV0a0lIRjlN0gHvAUFVX3lxTFBHY2tvQkRhMHc0S0tBSHRKS1lsRDJHYms3R1Mwb3k1ZWRZbW1vU1JCZUZoYnc3M3NhUEF0LWF5bkNVMmlPbHJYY3BBWXZ5N3RPOWpPOVJVd3NVWmVQVjlDMWJacy1oODJQX3dfRm8xOExpU1M2MU5EUlVMYWpBa0JiMGlEREpNOHVveS16SGV5NkhCVC10Tkd4bE9UblZKWEcyQk9XZkJjU2lyajRkazU1WV9nSkg0d3BvX2cwUEwzdGNMYVZUVTVZYlBKejNYUXlhWFBoUWFjbTJ4amZCZXN4TnQ0bHl5MWRSUEwzaGdn?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-19T10:37:27+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|beendet|contitech|hannover|tochter|verwaltungsabbau",
+    "event_id": "be67f1d05636afa1ebd7d0fb816ed0f5ce0d0e80",
     "alternate_sources": []
   },
   {
