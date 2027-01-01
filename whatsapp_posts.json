@@ -47,8 +47,6 @@
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen",
-      "Continental Hannover Reifenwerk Produktion",
-      "Continental Deutschland Reifenwerk Mitarbeiter",
       "Continental Deutschland Werk Schließung"
     ],
     "score": 1780,
@@ -150,34 +148,6 @@
     },
     "event_family": "continental|bikex|gewinn|gravity|reifenset",
     "event_id": "4b43006a24903ccde15172c4a47844c1b415f4d7",
-    "alternate_sources": []
-  },
-  {
-    "title": "Continental wird Partner der Internationalen Biathlon Union - Reifenpresse.de",
-    "summary": "Continental wird Partner der Internationalen Biathlon Union &nbsp;&nbsp; Reifenpresse.de",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbm9IWHFDYXZJamxvVUduVkxlbndJWC1EUmthOE9tVEI2SGFHODM4SVV2SFNBMWxSRWE2QlZYaGdEUUpya0w5MkJDSVk0RWlYS0doOU9WdjNsckh0RjdnY01tbXJtcDBaSTlqc3doZVVGaHl4YlowZFlnWFQwQzdPSGVrcUttem9pRXlOcUxEOFk0SFlSU3N2Q24zbw?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-02T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
-      "Continental Lkw Reifen",
-      "Continental Motorsport Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|biathlon|internationalen|partner|reifenpresse|union",
-    "event_id": "5d12d46121cac7d262c761689a0e49a68a5d5aea",
     "alternate_sources": []
   },
   {
@@ -317,32 +287,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental: Kriegt der Reifenhersteller die Kurve? - Investor-Verlag",
-    "summary": "Continental: Kriegt der Reifenhersteller die Kurve? &nbsp;&nbsp; Investor-Verlag",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnlOeVVJX3ZlYmY2b2Y4Q3ZzeFVzU296dzNDanlHMlV2MU9lV09CRlBwZlhGRzR0d1ZqdFFiNlppVlQ4OUQ4UVg0b0JVSDBNdWVYbnpjT25YUmo5SUlQZTFFcnh3dHlSOWY1M0NPTWlEQ0ZNVnNlOEZQS0szelUyN2NJSE5YZG5DcVBvRWl5Sm0tZ1ZubUV3bzUydjlSbG14ZGoyYU0tYVFIak9GUXlRanAwemxsR25Hb1NDRGUtRzlxWG9nTnlBOUJiaWhmVFl2?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-25T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Hannover Reifenwerk Produktion",
-      "Continental Deutschland Reifenwerk Mitarbeiter"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|investor|kriegt|kurve|reifenhersteller|verlag",
-    "event_id": "d2ff5e06d6d1d559a49c7d758bfc10d317ba48bb",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen - Reifenpresse.de",
     "summary": "Continental will Lücke im Sortiment mit Hoosier-Racing-Tire-Reifen schließen &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR3BGNG9kYUZOMkp0WTg0U3ZIdF9IRWdhV3FEenVVUEZpVjBDWTczZDdPaTZGemNEZjVIVVdXdFdQUG5OVlBJSkpSQWFyOGEta2VrSUt4aUozZjg5Nk5xVTJyUEdTOW9VUmFYTWJma1NFdTBtR1p4NDdUcUVRSkp1TDF5VXRNTkF5YkZGVTh2THQydENndWJ3SEJYZkxPVlZzRmFGSnJCYTNwalNDRWNHMGtJZjY?oc=5",
@@ -350,6 +294,7 @@
     "published_at": "2026-12-03T08:00:00+00:00",
     "matched_queries": [
       "Continental Lkw Reifen",
+      "Continental Pkw Reifen",
       "Continental Motorsport Reifen"
     ],
     "score": 200,
@@ -470,9 +415,13 @@
     "source": "news.google.com",
     "published_at": "2026-12-17T08:00:00+00:00",
     "matched_queries": [
-      "Continental Korbach Reifen Produktion",
+      "Continental Korbach Reifen Werk",
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
-      "Continental Mitarbeiter Werk"
+      "Continental Mitarbeiter Werk",
+      "Continental Reifen Technologie",
+      "Continental Reifen Neuheit",
+      "Continental Deutschland Werk Investition"
     ],
     "score": 200,
     "category": "CONTINENTAL_TIRE",
@@ -576,6 +525,7 @@
     "source": "news.google.com",
     "published_at": "2026-12-28T12:35:33+00:00",
     "matched_queries": [
+      "Continental Werk Deutschland Reifen Produktion",
       "Continental Pkw Reifen"
     ],
     "score": 200,
@@ -1009,8 +959,7 @@
     "published_at": "2026-12-24T16:42:22+00:00",
     "matched_queries": [
       "Continental Reifen Werk Schließung",
-      "Continental Mitarbeiter Werk",
-      "Continental Deutschland Werk Schließung"
+      "Continental Mitarbeiter Werk"
     ],
     "score": 150,
     "category": "COMPANY",
