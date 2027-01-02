@@ -47,6 +47,8 @@
       "Continental Mitarbeiter Werk",
       "Continental Lkw Reifen",
       "Continental Motorsport Reifen",
+      "Continental Hannover Reifenwerk Produktion",
+      "Continental Deutschland Reifenwerk Mitarbeiter",
       "Continental Deutschland Werk Schließung"
     ],
     "score": 1780,
@@ -409,6 +411,31 @@
     "alternate_sources": []
   },
   {
+    "title": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell - MarketScreener Deutschland",
+    "summary": "BMW genehmigt Reifen von Continental AG für das neue i3-Modell &nbsp;&nbsp; MarketScreener Deutschland",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZlRfQkI1aldSMG1FOVVZLW1sOC1pX09jY0lDajFDbzdVZ3RfMHBXTHlrbHJvazhiVG1MVDVSRDVicERaVnd3RTFBTGdrN1ZEMUwyd01MYjNXd0pyMW5rb00tVGQ2ZHAwRG0yVDc1LWdfTFhvekt4U05xQXhBRk1TOHFBX1c3ZTV5NUZocFZDSlJ3UERwNnIxTHAzRW80eV85Sm5SMkpsdEJMTkM4TXh4dVlQV0lhZEF2NDVYMVpDQmFNRFhvMEFBNA?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-09T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|deutschland|genehmigt|marketscreener|modell",
+    "event_id": "bfd8d375b2ca691494ee566bf05fe75b5991ed6e",
+    "alternate_sources": []
+  },
+  {
     "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
     "summary": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental &nbsp;&nbsp; Reifenpresse.de",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
@@ -416,11 +443,13 @@
     "published_at": "2026-12-17T08:00:00+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
+      "Continental Korbach Reifen Produktion",
       "Continental Werk Deutschland Reifen Produktion",
       "Continental Reifen Werk Investition",
       "Continental Mitarbeiter Werk",
       "Continental Reifen Technologie",
       "Continental Reifen Neuheit",
+      "Continental Nachhaltigkeit",
       "Continental Deutschland Werk Investition"
     ],
     "score": 200,
@@ -491,32 +520,6 @@
         "published_at": "2026-12-10T08:00:00+00:00"
       }
     ]
-  },
-  {
-    "title": "Continental entdeckt die Stärke des Reifengeschäfts - NTG24",
-    "summary": "Continental entdeckt die Stärke des Reifengeschäfts &nbsp;&nbsp; NTG24",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUlNJQ21XUTBWNFMzNTVTWEZPY2YtclMza2cyZ1VfTTVaU1VVYW90MGtyVWNlWXFUSGVpN2ctOUhEWjVrdER1Y2FJa2drWWo3TkQ0MW11TVFvMUVxLS10WkYtR250TlFQVXZSaVlDSVN3NmVLVl8tMXJPQTJoQ05Vb1A1YllLVGV1R3otdERJUlFSeDQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-26T13:20:28+00:00",
-    "matched_queries": [
-      "Continental Reifen Fabrik Deutschland",
-      "Continental Reifen Technologie"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|entdeckt|ntg24|reifengeschafts|starke",
-    "event_id": "d984cff743c50c2a74e6698f5b9c444e4c8c5237",
-    "alternate_sources": []
   },
   {
     "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
@@ -927,31 +930,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental Aerospace übernimmt Aircraft Specialties für Komponentenreparaturen - Securities.io",
-    "summary": "Continental Aerospace übernimmt Aircraft Specialties für Komponentenreparaturen &nbsp;&nbsp; Securities.io",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUJBcGNselZIY2l1UExEVmZHNzZMS0JRWlVGS25wQXF3RHMxS0ZxYWtPTVc1RjV1TkIxRjJHUlVYSnExUVZ1eUN1RFBFVUdVeGV6Y0RpWU9HRXd4b0plM2VIaHdvazdGUERNQXZWQk9jZXNMbUVOQTdGNW40REN0akV6aFRoTWo1RTAxT1k5ejMydGlHXzlrSGE2NEM0cmJO?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-23T17:26:07+00:00",
-    "matched_queries": [
-      "Continental Nachhaltigkeit"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aerospace|aircraft|komponentenreparaturen|securities|specialties",
-    "event_id": "b081b90ded2da81229bbfcb9a8ed3d459f961fa9",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental in Stolzenau: So läuft der Verkauf des Standortes - DIE HARKE",
     "summary": "Continental in Stolzenau: So läuft der Verkauf des Standortes &nbsp;&nbsp; DIE HARKE",
     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa19TdkpxRXR1U2dnalRNVkJOVHpFOUxmOFZENVlLWC1ZS2FmNGUwLU5SbXh6NFU5b0paSlozdHlqTE9lLVNKdlFGdUZUbVNkb1FjaFpLazRBRWlWYk1ZLTYyOU1ubHdobTlIYTdfWkhTVy1QY2tpcDItRWE0ZUhNYmxoZHhENUE4d0FSbU5WOEhsV2pQU19ObXlBdVJJSWh1Q1Ezb2FwRXJWX1RZek1pNklVTkg2dnZZTkhDUVZ5V0tSYnVLRW91YzRIaDV5VVFRNGJDazJpUHdVME5WUTZ3OG1ETdIB_wFBVV95cUxPT0hJYWl3VTB5czdZdDdDbkZJMEJHZ04xMTVneEVKYkRoTkxQM3VERzdjUjJUei1jWm10dVFiM1hzdmx2aElYZlNpcy1SR0FHUTVXc1h1U3RCOXlyM3J1ZTJLSURJQWxFTUxTTEVGMlgtQ05Zb1hFRWUtdVo2TGpYZHFYWWZrWV9mUldjS0FvcVJ3VVViVnB5cVdpbGcwTHRtQXRySkNBVy14Zkw0ZlZYTVBNN0k1SG84d0x6am9taG9sZzNTU1piT1FaNWsyY2lScjIzT080djd2NDFNQ01JZExGenpuY0YzZHJXdzN0RGlmTXlkUGhxRWkxOXQ1bEk?oc=5",
@@ -959,7 +937,8 @@
     "published_at": "2026-12-24T16:42:22+00:00",
     "matched_queries": [
       "Continental Reifen Werk Schließung",
-      "Continental Mitarbeiter Werk"
+      "Continental Mitarbeiter Werk",
+      "Continental Deutschland Werk Schließung"
     ],
     "score": 150,
     "category": "COMPANY",
@@ -1025,6 +1004,33 @@
     },
     "event_family": "continental|aktionar|performance|starke",
     "event_id": "b83fd3bff7faf7be50782d4744706aeb78f828b3",
+    "alternate_sources": []
+  },
+  {
+    "title": "Nienburg November 2026: Continental-Werk verkauft, Hausärztin schließt Praxis - DIE HARKE",
+    "summary": "Nienburg November 2026: Continental-Werk verkauft, Hausärztin schließt Praxis &nbsp;&nbsp; DIE HARKE",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPaEVvUGhaeGVwQmxiOGpYQkFMMmFvT3dPR20tcFFBYUc1dm1sazhobzdqSlN3TjdyMEV5ZlBHR1JvN0ZxQWRXeFI3a2Q1Q2dNR0VRNmt4Vm1DSzZCZzFrMkp0TWRhQ3NQUjVPcjBzbDlBNmIxQm5jamN2eTJOTG1KQzZ6S3BhanZuN2FDaXc2TDBXMEJjenh1LWh5WGx5bm8xajdVTXBDNjFLOXlYMVpWS09vclkwUlBJamRWLTdXN3BTVS1SSUF0bUxkOTc3N3Fwa0xYSl9SVVNOSlFkZGVFc0M1UWZySjNR0gGEAkFVX3lxTE1nYUFYT0lvWkFCb1JCLU5HczUwUW5za19Gb0pnM2tMZlZlUV9PMF9ITm4tRTgtVVFEal9yYWZOeXNQX1pvekxRQlh1ZjFydk9EZWFlb2Jobk5HajFlS3ZpbUQtNmFNZVZ1bWw0LXp2U3d3cFlCdGxyRkRVUEZHOGY2OUFYSVlvX0xxYThSNEdnLWEzc3RKMVJBV09QMTRON2p5Zy1JdXhpc3FlYXJKaWVja3h0UG5rRGRlUTR3LTVTM0szT3VmY0gtbS1hWkRNaVUtRkJDbzBDZHVFX1lQV1l0eEVqRzlBZ3hYU3Vtek9BLWQ4YVN4WV82Z3RkS0UzYjBnaGNn?oc=5",
+    "source": "news.google.com",
+    "published_at": "2027-01-01T10:52:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Werk Schließung",
+      "Continental Mitarbeiter Werk",
+      "Continental Deutschland Werk Schließung"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|harke|hausarztin|nienburg|november|praxis",
+    "event_id": "e7810aea5d9c76139cd26780a6be9967da82f04b",
     "alternate_sources": []
   }
 ]
