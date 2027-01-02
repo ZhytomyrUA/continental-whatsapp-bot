@@ -128,6 +128,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental Aerospace Technologies übernimmt Penn Yan Aero, Spezialisten für die Überholung von Kolbentriebwerken - Avi-Go",
+    "summary": "Continental Aerospace Technologies übernimmt Penn Yan Aero, Spezialisten für die Überholung von Kolbentriebwerken &nbsp;&nbsp; Avi-Go",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GV1FvRndZNlhOMTB2bVFrd2JZc3F6Mm1Wd0xQYjR1ZkJHbnNabUdZYWo5MEhnZkdrNXZOVDVIeTg3QmN4RXlqNGJPUVBlbmN6eE1yLXNsbUUtWlBDWi1YWFZZZ3NaRkVXQ1hmQ0x2X0JVSVF5d0RTOWRFcTJnUQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-07T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Technologie"
+    ],
+    "score": 150,
+    "category": "CONTINENTAL_TECHNOLOGY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aerospace|kolbentriebwerken|spezialisten|technologies|uberholung",
+    "event_id": "49d0478115451ccf362d1b7f810c89a178d1f540",
+    "alternate_sources": []
+  },
+  {
     "title": "Gewinn: Continental Gravity Reifenset - BikeX",
     "summary": "Gewinn: Continental Gravity Reifenset &nbsp;&nbsp; BikeX",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0JCeF9BSGprR2loUHRLVkVjZmFzUWs3WjFNTlFJVGE5VmxYY29RV2ZKTlBwZU1ZZ29faHVYTThUTnJiWG91aVVjZXR4WURHanNGVlZISXBYSU9WTGJJN0pNQXdNcFA1YVFQby1xbGJKMGd3end0WHZ2ZnZGN0RYUWVWb2p1TUFhQWNGa1NjYXdaaDhpZEE?oc=5",
@@ -436,11 +461,38 @@
     "alternate_sources": []
   },
   {
-    "title": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental - Reifenpresse.de",
-    "summary": "Der neue Škoda Epiq fährt ab Werk auf Reifen von Continental &nbsp;&nbsp; Reifenpresse.de",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGtZZ3NrVXNwNGNEbDVYM1hJNEg0NnNDS09qSjZHT0VlS04zSUxZU1EzMVFjQ1FBd181eC0tY3pCWWJGUk93bjNUY05mOHAzalJqVFA5MFdteXl5M1FWNGc5aWtCenh2cUplemtETU54NHJsR2FuSkNoM0xYaExGSHp2YV9wR2F1M2RJaVVrRkphczl0NHM3OXRFb0s4QQ?oc=5",
+    "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen | - aboutFLEET",
+    "summary": "Škoda Epiq fährt ab Werk auf Continental-Reifen | &nbsp;&nbsp; aboutFLEET",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZml1dVdFc1lXTmFmVHBmU2Z0MDQtX3Vxel90dmVIY3paU2NaUlFPZlVZWHNQS28zaUNjNlhtRzloQVR1QVFmN2RtWTJKUlA4OWc1SEMzeF9MS0pYajNyZG1ab0JzTjFoMlZkM3FnQjEzTWdvUTZtdWpFTHd0WUI1ZFlB?oc=5",
     "source": "news.google.com",
-    "published_at": "2026-12-17T08:00:00+00:00",
+    "published_at": "2026-12-24T18:53:42+00:00",
+    "matched_queries": [
+      "Continental Mitarbeiter Werk",
+      "Continental Reifen Technologie",
+      "Continental Lkw Reifen"
+    ],
+    "score": 200,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": true,
+      "action": false,
+      "nearby": false,
+      "title_factory": true,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|aboutfleet|fahrt|skoda",
+    "event_id": "004d8cdee20520ebe0aef7ef1724cb9190eebf3c",
+    "alternate_sources": []
+  },
+  {
+    "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
+    "summary": "Škoda Epiq fährt ab Werk auf Continental-Reifen &nbsp;&nbsp; AUTO&amp;Wirtschaft",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHQ5MG9sNEV5U202aFdOd2pOWm04OVNYUzVBa2tsNEN4Q2d6aHV1RUJ2azgxWWg3S0ZkU19qZUJGOGxKWXVibmpGcG1mS2N3Y0hqbndabzdObEMtVld2anhWZWpIemJub29BM0RDcDNuWTBaU0tCSi05YXBmbXQtMUdodVRWUQ?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-12-28T12:35:33+00:00",
     "matched_queries": [
       "Continental Korbach Reifen Werk",
       "Continental Korbach Reifen Produktion",
@@ -464,7 +516,7 @@
       "title_action": false,
       "generic_product": false
     },
-    "event_family": "continental|fahrt|reifenpresse|skoda",
+    "event_family": "continental|fahrt|skoda|wirtschaft",
     "event_id": "e8d4252d9776cfeebdbd0f5c2f3a4d8694370142",
     "alternate_sources": [
       {
@@ -475,77 +527,16 @@
       },
       {
         "source": "news.google.com",
-        "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
-        "published_at": "2026-12-17T07:44:54+00:00"
-      }
-    ]
-  },
-  {
-    "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen | - aboutFLEET",
-    "summary": "Škoda Epiq fährt ab Werk auf Continental-Reifen | &nbsp;&nbsp; aboutFLEET",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZml1dVdFc1lXTmFmVHBmU2Z0MDQtX3Vxel90dmVIY3paU2NaUlFPZlVZWHNQS28zaUNjNlhtRzloQVR1QVFmN2RtWTJKUlA4OWc1SEMzeF9MS0pYajNyZG1ab0JzTjFoMlZkM3FnQjEzTWdvUTZtdWpFTHd0WUI1ZFlB?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-24T18:53:42+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Mitarbeiter Werk",
-      "Continental Reifen Test"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|aboutfleet|fahrt|skoda",
-    "event_id": "d4e288222158a05b0e088d7027b7159d9a69ed51",
-    "alternate_sources": [
-      {
-        "source": "news.google.com",
-        "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen | - aboutFLEET",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZml1dVdFc1lXTmFmVHBmU2Z0MDQtX3Vxel90dmVIY3paU2NaUlFPZlVZWHNQS28zaUNjNlhtRzloQVR1QVFmN2RtWTJKUlA4OWc1SEMzeF9MS0pYajNyZG1ab0JzTjFoMlZkM3FnQjEzTWdvUTZtdWpFTHd0WUI1ZFlB?oc=5",
-        "published_at": "2026-12-24T18:53:42+00:00"
+        "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQm1ET2xTbjdTdXhsaE1iQVZsWTJibXlnME9WSkxFaDIyQldQS2ItVVQ3Q0Q3U29MU1lDeHd3d2U5NUg4VU9KcTgxU0ZUVHVJd21uQVU1ZmRjbjVJbUpFREZ0OUpLWnZyVnY3R2dFNHk4WGFJb3pza04wa19ZdDdwQl8xQkNRUXlnaVZv?oc=5",
+        "published_at": "2026-12-21T15:11:08+00:00"
       },
       {
         "source": "news.google.com",
-        "title": "Continental-Reifen für den neuen BMW i3 | - aboutFLEET",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sRFF4cGY5T2NScUlhOENCdm93U3FIYWt2Z2NIV1lneUUyS0dES21tejVOQnliMEpnV1U5RWw0dGgwbUtYbkNPbGM5SXRDdmhxbmZiMDlELVhOd2pBa1cteVVWbS0zZTREa29XbFBCZW1WZDNldmxJ?oc=5",
-        "published_at": "2026-12-10T08:00:00+00:00"
-      }
-    ]
-  },
-  {
-    "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
-    "summary": "Škoda Epiq fährt ab Werk auf Continental-Reifen &nbsp;&nbsp; AUTO&amp;Wirtschaft",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHQ5MG9sNEV5U202aFdOd2pOWm04OVNYUzVBa2tsNEN4Q2d6aHV1RUJ2azgxWWg3S0ZkU19qZUJGOGxKWXVibmpGcG1mS2N3Y0hqbndabzdObEMtVld2anhWZWpIemJub29BM0RDcDNuWTBaU0tCSi05YXBmbXQtMUdodVRWUQ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-28T12:35:33+00:00",
-    "matched_queries": [
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Pkw Reifen"
-    ],
-    "score": 200,
-    "category": "CONTINENTAL_TIRE",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": true,
-      "action": false,
-      "nearby": false,
-      "title_factory": true,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|fahrt|skoda|wirtschaft",
-    "event_id": "63434fd39354ef5d1c454551748a4e2e8565873a",
-    "alternate_sources": [
+        "title": "Der neue Škoda Epiq fährt ab Werk auf Continental-Reifen - Continental AG",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUdEpmMko5V0EwcHgwYWZyMUJoWFJyVmRMSjRaMnBRVkYtR0NEN01IWVdHRENkeHAtX3FNelRoTUNVQ3E2cjBkVzlScDNIZy1PeG9ZNy1kNTZGMFdma2FOa0dUZVF5dERYUzFMTkpMSlpMckN5ZGRyMUFFRQ?oc=5",
+        "published_at": "2026-12-17T08:00:00+00:00"
+      },
       {
         "source": "news.google.com",
         "title": "Škoda Epiq fährt ab Werk auf Continental-Reifen - AUTO&Wirtschaft",
@@ -608,56 +599,6 @@
     },
     "event_family": "continental|abendblatt|gewinnprognose|hamburger|quartal|starkem",
     "event_id": "df271b941afd075e0d0c3eeaaaa0ab143349635b",
-    "alternate_sources": []
-  },
-  {
-    "title": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere - Motorrad & Reisen",
-    "summary": "Royal Enfield auf der EICMA 2026: Himalayan 750 und Continental GT 750 feiern Premiere &nbsp;&nbsp; Motorrad & Reisen",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWjFETFlwYjJpLXJYM2x3SHRJc0dqN0xLbDlqOXR4UThmSVZ4LTgwMTNOdHotRmUxZnpiWE9CUFlZMVJGOXQ4YXhtb0U5RlM2R2JFRy1rRlhNX0pJa1BsNGJQMmhwSElSUkt3ZEVMMlN5UEZVRzlGODJFallaU3pjU1lpT3hMNFpmc21iTkZVZGRvSHN4aFF5bU1RdWJWYUdUMVVkOEJXelJCRVc0YjJKQWRjNXh4NWtmN2pJdS13?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-03T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Neuheit"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|eicma|enfield|feiern|himalayan|motorrad",
-    "event_id": "5cca55f26c266b809db29e41f15e526cedeb41ac",
-    "alternate_sources": []
-  },
-  {
-    "title": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten - 1000PS",
-    "summary": "Royal Enfield Continental GT 750: Neuer Twin, zwei Varianten &nbsp;&nbsp; 1000PS",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMHdvYTJJa21HdUZLUDN1ODNlZW5JcWF3UF9wd3M1bDYxYlduMDA2aTZpTzdoc2dZVXJxMzhsMW0tVTJvbEhEX2l2dFBVTzVtRzZlMGw2SW9LQ1c1R05CUmZUd2k2bDlkbG5VaG4wRDRwN1NvSjBST2stSS11RVk0UDJwWTc4bnotMmtyR3JCR2g5WWVNMEhSMjJwdTQ4OUN3Wmg5NdIBrAFBVV95cUxNR1QyNVI0R0NvT2VhREJFSFZqVm9DM2VWQWFuZzg1dnNnSlAwT3hmTDVlWVZnYXN4RHRRcEVJLTg5eGlEVGdwbmZQUUhXRzNybkc5SUJReWg2cDZaUFVNSnZHT0R2eDlYV1F2UVotNTRNTlVJSFkyN0I2OFRDcUpjcF9IYVhZN1g2Z3dhS3Q1cXk0NWlGQTdlS2JpenAtd2FnX2xvMXZsQkU4RTZJ?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-11-03T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Reifen Neuheit"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|1000ps|enfield|royal|varianten",
-    "event_id": "c20a522a0e78ec01a30d1e9ad95ad4d00e766f0c",
     "alternate_sources": []
   },
   {
