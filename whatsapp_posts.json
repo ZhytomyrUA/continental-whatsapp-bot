@@ -153,6 +153,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Reifenhersteller - Continental hebt nach starkem Quartal Gewinnprognose an - Auto & Mobil - SZ.de - SZ.de",
+    "summary": "Reifenhersteller - Continental hebt nach starkem Quartal Gewinnprognose an - Auto & Mobil - SZ.de &nbsp;&nbsp; SZ.de",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOa2UzUzgtMGFuRnF5SjAwWFU5WGZCRmVVQ3dpaU1weWs5WUJSbXFPMEZqai1uSU1HN0VrR3dOVFBnRWtNTjRGeUQ1WjBmOFR3ck53ZTgxSWw4QWhadjJZV216QkpGZjI1dnJGUjBYTDkzVDJyUHphczJka3kyZXNLa1FXZXd3S1l4cDlmUnBWbmxwNE5ZR0VlNURoVHJUME1tWmE3NEJlTXRzSEFRdHdoaGJpQmsyMTJORjFuZnhxcEFhM2xCcnd5NzlJRnhubEg5Y0lmaFQ4d1VaemhFWHFRdUhPVmdOWDJ4OGxV?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Deutschland Reifenwerk Mitarbeiter"
+    ],
+    "score": 280,
+    "category": "CONTINENTAL_TIRE",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|gewinnprognose|mobil|quartal|reifenhersteller|starkem",
+    "event_id": "e7a1cadafc9ff4c7494ae2c3e9becf48835c01c7",
+    "alternate_sources": []
+  },
+  {
     "title": "Gewinn: Continental Gravity Reifenset - BikeX",
     "summary": "Gewinn: Continental Gravity Reifenset &nbsp;&nbsp; BikeX",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT0JCeF9BSGprR2loUHRLVkVjZmFzUWs3WjFNTlFJVGE5VmxYY29RV2ZKTlBwZU1ZZ29faHVYTThUTnJiWG91aVVjZXR4WURHanNGVlZISXBYSU9WTGJJN0pNQXdNcFA1YVFQby1xbGJKMGd3end0WHZ2ZnZGN0RYUWVWb2p1TUFhQWNGa1NjYXdaaDhpZEE?oc=5",
@@ -635,6 +660,31 @@
     "alternate_sources": []
   },
   {
+    "title": "Continental: Höhere Rendite nach starkem Quartal - trend.at",
+    "summary": "Continental: Höhere Rendite nach starkem Quartal &nbsp;&nbsp; trend.at",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRnFlamZJTXVfdjJpZ2pQZlVVdDg0VDBOSVlFRjRiS20tcU90V19vUklGeWVyUElBSURjcUExUGpJSTRnZEgtcWc3bkxINmxFMjdMTU5zMm41MGNxSkw3cEJZTHpFbmhQMTYwUjltTWIzZkJYWmJHNGNVM08tdDl4MDhoUGI3ZnM?oc=5",
+    "source": "news.google.com",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "matched_queries": [
+      "Continental Reifen Fabrik Deutschland"
+    ],
+    "score": 150,
+    "category": "COMPANY",
+    "korbach_priority": false,
+    "factory_evidence": {
+      "location": false,
+      "factory_noun": false,
+      "action": false,
+      "nearby": false,
+      "title_factory": false,
+      "title_action": false,
+      "generic_product": false
+    },
+    "event_family": "continental|hohere|quartal|rendite|starkem|trend",
+    "event_id": "e6a6fc63c39f922a7c1d6bc880d9c7dedb5f3997",
+    "alternate_sources": []
+  },
+  {
     "title": "Continental ist mit Contitech-Verkauf auf der Zielgeraden - Börsen-Zeitung",
     "summary": "Continental ist mit Contitech-Verkauf auf der Zielgeraden &nbsp;&nbsp; Börsen-Zeitung",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM3F1M09nVmJ5MElQR1d4UVJtWmYzUzVUdU8yZXZxOWthLXhjT3VTNnBVZVhfMTczbmVjam9ERVA2UXVXRkVzWldOaTVjODZYRUN2WnQzV2J0VEhEMUlUVXhxY3dGSXpWeE9jV0tKelZ3Q09JNkJJckJSd1A4RVZaWVJPcWhPdXFMX1JHWHZsc2V4ZkwwZHMzcVp0Si03U3NtZGhzbVBNdjJrd1hVa3c?oc=5",
@@ -784,40 +834,6 @@
     "alternate_sources": []
   },
   {
-    "title": "Continental verbessert sich im CDP-Klimarating auf Note „A“ - busplaner.de",
-    "summary": "Continental verbessert sich im CDP-Klimarating auf Note „A“ &nbsp;&nbsp; busplaner.de",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMkZyOE9FRGVpNElZUVZYTldIelpnbWR1bFNuS1VjV01EWElnLTZPVEtLTnI3MEpTQ3ZaNnBsZUxhYWg0T25OVEhYeE5lazdQY2VWMmVZcWY1LUxuTkVINThRQlg2WVVTWmlkOGJlUzNha1NUSWRpRFVqb1kxQmNicmhNeGpKS1NmbUo1MFZBWDNxUVBOTi1QaFlPckdGaXVDYUE?oc=5",
-    "source": "news.google.com",
-    "published_at": "2026-12-08T08:00:00+00:00",
-    "matched_queries": [
-      "Continental Korbach Reifen Werk",
-      "Continental Korbach Reifen Produktion",
-      "Continental Werk Deutschland Reifen Produktion",
-      "Continental Reifen Test",
-      "Continental Reifen Innovation",
-      "Continental Lkw Reifen",
-      "Continental Nachhaltigkeit",
-      "Continental Korbach Produktion",
-      "Continental Korbach Mitarbeiter",
-      "Continental Korbach Standort"
-    ],
-    "score": 150,
-    "category": "COMPANY",
-    "korbach_priority": false,
-    "factory_evidence": {
-      "location": false,
-      "factory_noun": false,
-      "action": false,
-      "nearby": false,
-      "title_factory": false,
-      "title_action": false,
-      "generic_product": false
-    },
-    "event_family": "continental|busplaner|klimarating|verbessert",
-    "event_id": "93ae994db9260a71eb0edd0698401cc48d4c2c60",
-    "alternate_sources": []
-  },
-  {
     "title": "Continental rückt Gesamtkosten pro Kilometer in den Fokus - TIR transNews",
     "summary": "Continental rückt Gesamtkosten pro Kilometer in den Fokus &nbsp;&nbsp; TIR transNews",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFc1NXY0cVBwNlAzT080eEliQ05fY3JZblAxaC1RV3dtWVF2dFZFaW5pN25nMWFsMmZyRHlSTVExcy1XenRzMTk2TnloYVFsTnhNWnQxOXJZY2Y0SVo3N1ZCcVpqNEJrMzQxREN5a3hZOVdScnh4SVU1TERVcE9Ta3RudnU0YVU3UDJOSWVwU1g5aDR6T0xJZFliNGs?oc=5",
@@ -929,7 +945,8 @@
     "source": "news.google.com",
     "published_at": "2026-12-30T13:59:00+00:00",
     "matched_queries": [
-      "Continental Reifen Technologie"
+      "Continental Reifen Technologie",
+      "Continental Deutschland Reifenwerk Mitarbeiter"
     ],
     "score": 150,
     "category": "COMPANY",
